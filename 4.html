@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 4 — Membuat Jurnal Visual "Ruang Lingkup Kerajinan Tekstil" | Prakarya Kelas 9</title>
+<meta name="description" content="Materi Pertemuan 4: Membuat Jurnal Visual Ruang Lingkup Kerajinan Tekstil — Prakarya Kelas 9, Melsa Oktaviani, S.Pd., Gr.">
+<style>
+  :root{--navy:#12263f;--navy2:#1d3557;--gold:#e8a33d;--terra:#c96f4a;--cream:#faf6ef;--ink:#2b2b2b;--line:#e3ddd2;--green:#2e7d32;--blue:#1565c0;--red:#b71c1c;--amber:#f9a825}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--navy2)}
+  header{position:sticky;top:0;z-index:100;background:var(--navy);box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.2rem;flex-wrap:wrap;gap:.5rem}
+  nav .brand{color:#fff;font-weight:700}
+  nav .brand span{color:var(--gold)}
+  nav ul{display:flex;list-style:none;gap:1rem;flex-wrap:wrap}
+  nav ul a{color:#dfe7f0;text-decoration:none;font-size:.9rem}
+  nav ul a:hover{color:var(--gold)}
+  .ch-hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 55%,#2a4a6b);color:#fff;padding:3.5rem 1.2rem 2.5rem;text-align:center}
+  .ch-hero .badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:.3rem 1rem;border-radius:20px;font-size:.85rem;margin-bottom:1rem}
+  .ch-hero h1{font-size:2rem;line-height:1.3;max-width:800px;margin:0 auto .8rem}
+  .ch-hero p{max-width:700px;margin:0 auto 1.5rem;color:#cfd9e6;font-size:1rem}
+  .ch-hero .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#f0b858}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-amber{background:var(--amber);color:#333}
+  .content{max-width:900px;margin:auto;padding:2.5rem 1.2rem}
+  .content h2{color:var(--navy);font-size:1.5rem;margin:2.2rem 0 1rem;padding-bottom:.4rem;border-bottom:3px solid var(--gold)}
+  .content h3{color:var(--navy2);font-size:1.15rem;margin:1.6rem 0 .7rem}
+  .content h4{color:var(--terra);margin:1.2rem 0 .5rem}
+  .content p{margin-bottom:1rem;text-align:justify}
+  .content ul,.content ol{margin:0 0 1rem 1.6rem}
+  .content li{margin-bottom:.4rem}
+  .box{border-radius:10px;padding:1.2rem 1.4rem;margin:1.4rem 0;border-left:5px solid}
+  .box-key{background:#e3f2fd;border-color:var(--blue)}
+  .box-case{background:#fff3e0;border-color:var(--terra)}
+  .box-tip{background:#e8f5e9;border-color:var(--green)}
+  .box-warn{background:#fce4ec;border-color:var(--red)}
+  .box-ref{background:#f3e5f5;border-color:#7b1fa2}
+  .box h4{margin-top:0}
+  .box-title{font-weight:700;display:flex;align-items:center;gap:.4rem;margin-bottom:.5rem}
+  table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.92rem;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.07);border-radius:8px;overflow:hidden}
+  thead{background:var(--navy2);color:#fff}
+  th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+  tbody tr:hover{background:#f9f4eb}
+  td:first-child{font-weight:600;color:var(--navy)}
+  .video-wrap{margin:1.5rem 0;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+  .video-wrap iframe{width:100%;aspect-ratio:16/9;border:none;display:block}
+  .video-note{font-size:.82rem;color:#777;padding:.5rem .8rem;background:#f5f5f5}
+  .ch-nav{max-width:900px;margin:auto;padding:2rem 1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:2px solid var(--line)}
+  .test-section{background:var(--navy);color:#fff;padding:3rem 1.2rem;margin-top:2rem}
+  .test-inner{max-width:900px;margin:auto}
+  .test-inner h2{color:var(--gold);font-size:1.6rem;text-align:center;margin-bottom:.4rem}
+  .test-inner .test-sub{text-align:center;color:#b9c6d6;margin-bottom:2rem;font-size:.95rem}
+  .test-card{background:#fff;color:var(--ink);border-radius:12px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+  .test-card h3{color:var(--navy);margin-bottom:1rem;font-size:1.1rem}
+  .field{margin-bottom:1rem}
+  .field label{display:block;font-weight:600;margin-bottom:.3rem;font-size:.9rem}
+  .field input,.field select,.field textarea{width:100%;padding:.6rem .8rem;border:2px solid var(--line);border-radius:6px;font-size:.95rem;font-family:inherit;transition:.2s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);outline:none}
+  .field textarea{min-height:100px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .q-item{padding:1rem;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem;background:#fafafa}
+  .q-item .q-num{font-weight:700;color:var(--navy2)}
+  .q-item .opts{margin-top:.6rem}
+  .q-item .opts label{display:block;padding:.35rem .6rem;border-radius:5px;cursor:pointer;font-size:.92rem;transition:.15s}
+  .q-item .opts label:hover{background:#f0e6d6}
+  .q-item .opts input{margin-right:.5rem}
+  .score-box{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;border-radius:12px;padding:1.5rem;text-align:center;margin:1.5rem 0}
+  .score-box .big{font-size:3rem;font-weight:800;color:var(--gold)}
+  .score-box .detail{font-size:.9rem;color:#b9c6d6;margin-top:.4rem}
+  .test-btns{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}
+  .test-btns .btn{font-size:.88rem;padding:.6rem 1.2rem}
+  .req-star{color:var(--red)}
+  .form-msg{padding:1rem;border-radius:8px;margin:1rem 0;font-weight:600;display:none}
+  .form-msg.ok{background:#e8f5e9;color:var(--green);border:1px solid var(--green)}
+  .form-msg.err{background:#fce4ec;color:var(--red);border:1px solid var(--red)}
+  @media(max-width:700px){
+    .grid2{grid-template-columns:1fr}
+    .ch-hero h1{font-size:1.5rem}
+    .test-btns{flex-direction:column;align-items:center}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav>
+    <div class="brand">🧵 Prakarya <span>Kelas 9</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="ch-hero">
+  <span class="badge">Pertemuan 4</span>
+  <h1>Membuat Jurnal Visual "Ruang Lingkup Kerajinan Tekstil"</h1>
+  <p>Mendokumentasikan perjalanan belajar melalui jurnal visual — memadukan sketsa, foto, catatan, dan refleksi untuk merekam pemahaman tentang ruang lingkup kerajinan tekstil secara kreatif dan bermakna.</p>
+  <div class="btns">
+    <a class="btn btn-outline" href="3.html">← Pertemuan 3</a>
+    <a class="btn btn-gold" href="#sub1">Mulai Membaca</a>
+    <a class="btn btn-outline" href="5.html">Pertemuan Berikutnya →</a>
+  </div>
+</div>
+
+<!-- ===== MATERI ===== -->
+<div class="content">
+
+  <h2>Pendahuluan</h2>
+  <p>Setelah tiga pertemuan pertama mempelajari ruang lingkup tekstil, alat pembuatan produk kerajinan, serta fungsi dan contoh kerajinan tekstil Nusantara, kini saatnya siswa <b>mendokumentasikan</b> seluruh pembelajaran tersebut dalam bentuk yang kreatif, personal, dan bermakna: <b>Jurnal Visual</b>.</p>
+  <p>Jurnal visual bukan sekadar "buku gambar" atau "catatan biasa". Ia adalah <b>alat berpikir</b>, <b>media refleksi</b>, dan <b>dokumen proses belajar</b> yang memadukan elemen visual (sketsa, foto, kolase, diagram) dengan teks (catatan, refleksi, kutipan). Dalam konteks pembelajaran Prakarya, jurnal visual menjadi bukti otentik perkembangan pemahaman dan keterampilan siswa.</p>
+  <p>Pertemuan keempat ini bertujuan membimbing siswa membuat jurnal visual bertema <b>"Ruang Lingkup Kerajinan Tekstil"</b> — sebuah karya dokumentasi yang merangkum seluruh materi Bab 1 dengan gaya personal setiap siswa. Jurnal ini juga menjadi fondasi untuk jurnal-jurnal selanjutnya pada Bab 2 (Makrame dan Tie Dye).</p>
+  <p>Menurut <b>Epstein (2010)</b>, jurnal visual adalah "jembatan antara pengamatan dan pemahaman" — alat yang memungkinkan siswa memproses informasi melalui multiple intelligences (visual, verbal, kinestetik). Sementara <b>Schön (1983)</b> menekankan pentingnya <i>reflection-in-action</i> dan <i>reflection-on-action</i> dalam pembelajaran berbasis praktik, yang keduanya dapat difasilitasi melalui jurnal visual.</p>
+
+  <!-- VIDEO -->
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID_4" title="Membuat Jurnal Visual Kerajinan Tekstil" allowfullscreen loading="lazy"></iframe>
+    <div class="video-note">🎬 Video Pengantar: Cara Membuat Jurnal Visual yang Kreatif dan Bermakna — Sumber: YouTube / Kanal Pendidikan</div>
+  </div>
+
+  <!-- KEY CONCEPTS -->
+  <div class="box box-key">
+    <div class="box-title">🔑 Konsep Kunci</div>
+    <p><b>Jurnal Visual (Visual Journal):</b> Buku catatan yang memadukan elemen visual (gambar, sketsa, foto, kolase) dengan teks (catatan, refleksi, kutipan) untuk mendokumentasikan proses belajar, observasi, dan refleksi pribadi.</p>
+    <p><b>Refleksi (Reflection):</b> Proses berpikir kritis tentang pengalaman belajar untuk memahami makna, mengevaluasi kemajuan, dan merencanakan langkah selanjutnya.</p>
+    <p><b>Dokumentasi Proses (Process Documentation):</b> Pencatatan sistematis setiap tahap kegiatan — dari perencanaan, pelaksanaan, hingga evaluasi — sebagai bukti otentik pembelajaran.</p>
+    <p><b>Visual Thinking:</b> Cara berpikir yang menggunakan gambar, diagram, dan simbol untuk memproses informasi dan memecahkan masalah.</p>
+  </div>
+
+  <!-- ===== 4.1 ===== -->
+  <h2 id="sub1">4.1 Pengertian dan Fungsi Jurnal Visual</h2>
+  <p>Jurnal visual (juga disebut <i>sketchbook journal</i>, <i>art journal</i>, atau <i>visual learning log</i>) adalah buku catatan pribadi yang menggunakan kombinasi gambar dan tulisan untuk merekam pengalaman, ide, observasi, dan refleksi. Berbeda dengan buku catatan konvensional yang dominan teks, jurnal visual memberikan ruang setara bagi elemen visual dan verbal.</p>
+
+  <h3>4.1.1 Fungsi Jurnal Visual dalam Pembelajaran Prakarya</h3>
+  <table>
+    <thead><tr><th>Fungsi</th><th>Penjelasan</th><th>Contoh Penerapan</th></tr></thead>
+    <tbody>
+      <tr><td>Dokumentasi Proses</td><td>Merekam setiap tahap kegiatan belajar secara kronologis</td><td>Foto progres pembuatan makrame dari hari ke hari</td></tr>
+      <tr><td>Media Refleksi</td><td>Tempat siswa berpikir kritis tentang pengalaman belajar</td><td>Menulis "Apa yang saya pelajari hari ini? Apa yang masih sulit?"</td></tr>
+      <tr><td>Alat Berpikir Visual</td><td>Membantu memproses informasi melalui gambar dan diagram</td><td>Membuat mind map tentang klasifikasi serat tekstil</td></tr>
+      <tr><td>Portofolio Belajar</td><td>Bukti otentik perkembangan kompetensi siswa</td><td>Kumpulan sketsa desain produk dari pertemuan 1-16</td></tr>
+      <tr><td>Media Kreativitas</td><td>Ruang bereksperimen dengan gaya visual personal</td><td>Mencoba berbagai teknik ilustrasi dan tata letak</td></tr>
+      <tr><td>Alat Evaluasi Diri</td><td>Membantu siswa menilai kemajuan sendiri</td><td>Checklist kompetensi yang sudah/belum dikuasai</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-case">
+    <div class="box-title">📖 Studi Kasus 1: Jurnal Visual sebagai Alat Refleksi</div>
+    <p>Seorang siswa kelas 9 bernama Rina awalnya menganggap jurnal visual sebagai "beban tambahan". Namun, setelah beberapa minggu, ia menyadari bahwa jurnalnya membantu ia mengingat materi dengan lebih baik. Saat UTS, Rina membuka jurnalnya dan menemukan sketsa klasifikasi serat alam yang ia buat sendiri — ia langsung paham karena <b>ia yang membuatnya</b>.</p>
+    <p><b>Pembelajaran:</b> Jurnal visual bukan tugas tambahan, melainkan <b>investasi belajar</b>. Proses membuatnya sama pentingnya dengan hasilnya.</p>
+  </div>
+
+  <!-- ===== 4.2 ===== -->
+  <h2>4.2 Komponen Jurnal Visual</h2>
+  <p>Jurnal visual yang baik terdiri dari beberapa komponen yang saling melengkapi. Tidak semua komponen harus ada di setiap halaman, tetapi secara keseluruhan jurnal harus mencakup elemen-elemen berikut:</p>
+
+  <h3>4.2.1 Komponen Utama</h3>
+  <table>
+    <thead><tr><th>Komponen</th><th>Deskripsi</th><th>Bentuk</th></tr></thead>
+    <tbody>
+      <tr><td>Cover/Halaman Judul</td><td>Halaman depan yang menarik dengan judul, nama, kelas, dan tema</td><td>Ilustrasi, kolase, tipografi kreatif</td></tr>
+      <tr><td>Daftar Isi</td><td>Panduan navigasi isi jurnal</td><td>Teks + nomor halaman</td></tr>
+      <tr><td>Catatan Observasi</td><td>Hasil pengamatan terhadap objek/material</td><td>Sketsa + deskripsi tertulis</td></tr>
+      <tr><td>Dokumentasi Foto</td><td>Foto proses atau produk</td><td>Foto cetak/tempel + caption</td></tr>
+      <tr><td>Sketsa &amp; Diagram</td><td>Gambar tangan untuk menjelaskan konsep</td><td>Sketsa pensil/pulpen, diagram alur</td></tr>
+      <tr><td>Catatan Teks</td><td>Penjelasan tertulis tentang materi</td><td>Teks tangan atau tempelan print</td></tr>
+      <tr><td>Refleksi Pribadi</td><td>Pemikiran dan perasaan tentang pembelajaran</td><td>Teks naratif, bullet points</td></tr>
+      <tr><td>Kutipan &amp; Inspirasi</td><td>Kalimat inspiratif dari sumber lain</td><td>Tipografi dekoratif</td></tr>
+      <tr><td>Evaluasi Diri</td><td>Penilaian terhadap kemajuan sendiri</td><td>Checklist, rating, grafik</td></tr>
+    </tbody>
+  </table>
+
+  <h3>4.2.2 Elemen Visual yang Dapat Digunakan</h3>
+  <table>
+    <thead><tr><th>Elemen</th><th>Teknik</th><th>Alat yang Dibutuhkan</th></tr></thead>
+    <tbody>
+      <tr><td>Sketsa tangan</td><td>Menggambar dengan pensil, pulpen, atau spidol</td><td>Pensil, pulpen, spidol, kertas</td></tr>
+      <tr><td>Kolase</td><td>Menempel potongan kertas, kain, atau material lain</td><td>Gunting, lem, material beragam</td></tr>
+      <tr><td>Foto</td><td>Mencetak dan menempel foto proses/produk</td><td>Kamera/HP, printer, lem</td></tr>
+      <tr><td>Tipografi</td><td>Menulis dengan berbagai gaya huruf</td><td>Spidol, pulpen warna, kuas</td></tr>
+      <tr><td>Diagram &amp; Peta Konsep</td><td>Menyusun informasi secara visual</td><td>Pensil, penggaris, spidol</td></tr>
+      <tr><td>Stiker &amp; Washi Tape</td><td>Dekorasi halaman</td><td>Stiker, washi tape</td></tr>
+      <tr><td>Cat Air/Akrilik</td><td>Mewarnai halaman</td><td>Cat, kuas, palet</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ===== 4.3 ===== -->
+  <h2>4.3 Teknik Pembuatan Jurnal Visual</h2>
+  <p>Ada berbagai teknik yang dapat digunakan untuk membuat jurnal visual. Siswa bebas memilih dan mengombinasikan teknik sesuai gaya personal dan ketersediaan alat.</p>
+
+  <h3>4.3.1 Teknik Dasar</h3>
+  <table>
+    <thead><tr><th>Teknik</th><th>Deskripsi</th><th>Tingkat Kesulitan</th><th>Contoh Aplikasi</th></tr></thead>
+    <tbody>
+      <tr><td>Sketching (Sketsa)</td><td>Menggambar cepat untuk merekam ide atau observasi</td><td>⭐ Mudah</td><td>Sketsa alat-alat tekstil, serat alam</td></tr>
+      <tr><td>Collage (Kolase)</td><td>Menempel potongan material untuk menciptakan komposisi</td><td>⭐⭐ Sedang</td><td>Kolase sampel serat alam pada halaman</td></tr>
+      <tr><td>Mind Mapping</td><td>Diagram radial untuk menghubungkan konsep</td><td>⭐ Mudah</td><td>Peta konsep "Ruang Lingkup Tekstil"</td></tr>
+      <tr><td>Photo Journaling</td><td>Menggunakan foto sebagai elemen utama</td><td>⭐ Mudah</td><td>Foto progres pembuatan produk</td></tr>
+      <tr><td>Lettering</td><td>Menulis dengan gaya dekoratif</td><td>⭐⭐ Sedang</td><td>Judul bab dengan hand lettering</td></tr>
+      <tr><td>Mixed Media</td><td>Mengombinasikan berbagai teknik dan material</td><td>⭐⭐⭐ Lanjut</td><td>Halaman dengan sketsa + kolase + cat</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Memilih Teknik</div>
+    <p>• <b>Pemula:</b> Mulailah dengan sketsa sederhana + catatan teks. Tidak perlu gambar sempurna!</p>
+    <p>• <b>Menengah:</b> Tambahkan kolase dan mind mapping untuk variasi visual.</p>
+    <p>• <b>Lanjut:</b> Eksplorasi mixed media — kombinasikan cat, stiker, foto, dan tulisan tangan.</p>
+    <p>• <b>Kunci utama:</b> <b>Konsistensi</b> lebih penting daripada kesempurnaan. Isi jurnal setiap pertemuan!</p>
+  </div>
+
+  <!-- ===== 4.4 ===== -->
+  <h2>4.4 Langkah-Langkah Membuat Jurnal Visual "Ruang Lingkup Kerajinan Tekstil"</h2>
+  <p>Berikut panduan sistematis untuk membuat jurnal visual yang merangkum materi Bab 1 (Pertemuan 1-4):</p>
+
+  <h3>4.4.1 Tahap Persiapan</h3>
+  <ol>
+    <li><b>Siapkan buku jurnal:</b> Gunakan buku sketsa (sketchbook) A4 atau A5 dengan kertas tebal (minimal 120 gsm) agar tahan cat dan lem.</li>
+    <li><b>Siapkan alat:</b> Pensil, pulpen hitam, spidol warna, penggaris, gunting, lem, dan material dekorasi (washi tape, stiker, sampel kain).</li>
+    <li><b>Kumpulkan materi:</b> Buka kembali catatan dari Pertemuan 1-3, foto-foto yang diambil, dan sampel bahan yang dikumpulkan.</li>
+    <li><b>Tentukan tema visual:</b> Pilih palet warna (misalnya: earth tone untuk tema alam, atau warna-warna cerah untuk tema kreatif) dan gaya yang konsisten.</li>
+  </ol>
+
+  <h3>4.4.2 Tahap Pembuatan</h3>
+  <table>
+    <thead><tr><th>Halaman</th><th>Konten</th><th>Teknik yang Disarankan</th></tr></thead>
+    <tbody>
+      <tr><td>Cover</td><td>Judul "Ruang Lingkup Kerajinan Tekstil", nama, kelas, ilustrasi tema tekstil</td><td>Ilustrasi tangan + lettering</td></tr>
+      <tr><td>Daftar Isi</td><td>Daftar halaman dengan judul setiap bagian</td><td>Teks + nomor halaman</td></tr>
+      <tr><td>Halaman 1-2: Pengertian Tekstil</td><td>Definisi, etimologi, ruang lingkup</td><td>Mind map + sketsa alat tenun</td></tr>
+      <tr><td>Halaman 3-4: Klasifikasi Serat</td><td>Tabel serat alam vs sintetis, contoh</td><td>Kolase sampel serat + tabel</td></tr>
+      <tr><td>Halaman 5-6: Alat Kerajinan Tekstil</td><td>Sketsa alat-alat utama dengan label</td><td>Sketsa detail + anotasi</td></tr>
+      <tr><td>Halaman 7-8: Fungsi &amp; Manfaat</td><td>Diagram fungsi tekstil, contoh produk</td><td>Infografis + foto produk</td></tr>
+      <tr><td>Halaman 9-10: Tekstil Nusantara</td><td>Peta Indonesia + contoh tekstil per daerah</td><td>Peta ilustrasi + kolase motif</td></tr>
+      <tr><td>Halaman 11-12: Refleksi</td><td>Apa yang dipelajari, tantangan, rencana</td><td>Teks naratif + sketsa ekspresif</td></tr>
+    </tbody>
+  </table>
+
+  <h3>4.4.3 Tahap Penyempurnaan</h3>
+  <ol>
+    <li><b>Review konten:</b> Pastikan semua materi Bab 1 tercakup dengan akurat.</li>
+    <li><b>Perbaiki tata letak:</b> Pastikan halaman tidak terlalu padat atau terlalu kosong.</li>
+    <li><b>Tambahkan detail:</b> Label, caption, tanggal, dan nomor halaman.</li>
+    <li><b>Buat konsisten:</b> Gunakan palet warna dan gaya yang seragam di seluruh jurnal.</li>
+    <li><b>Tulis refleksi akhir:</b> Halaman terakhir berisi refleksi menyeluruh tentang pembelajaran Bab 1.</li>
+  </ol>
+
+  <div class="box box-case">
+    <div class="box-title">📖 Studi Kasus 2: Jurnal Visual yang Efektif</div>
+    <p>Siswa bernama Budi membuat jurnal visual dengan pendekatan <b>"storytelling visual"</b>. Setiap halaman menceritakan "perjalanan" ia mengenal tekstil — dari kebingungan awal hingga pemahaman. Ia menggunakan:</p>
+    <ul>
+      <li>Sketsa wajah ekspresif (bingung → paham → senang)</li>
+      <li>Kolase sampel kain kecil yang ia kumpulkan</li>
+      <li>Catatan refleksi dengan bahasa personal ("Hari ini saya baru tahu kalau rami berasal dari batang tanaman!")</li>
+      <li>Diagram alur proses pembuatan tekstil</li>
+    </ul>
+    <p><b>Hasil:</b> Jurnal Budi tidak hanya informatif, tetapi juga <b>personal dan engaging</b>. Guru memberikan nilai tinggi karena jurnal menunjukkan pemahaman mendalam dan refleksi kritis.</p>
+  </div>
+
+  <!-- ===== 4.5 ===== -->
+  <h2>4.5 Contoh Jurnal Visual</h2>
+  <p>Berikut contoh halaman jurnal visual yang dapat menjadi inspirasi:</p>
+
+  <h3>4.5.1 Contoh Halaman: Mind Map Ruang Lingkup Tekstil</h3>
+  <table>
+    <thead><tr><th>Elemen</th><th>Deskripsi</th></tr></thead>
+    <tbody>
+      <tr><td>Pusat</td><td>Lingkaran besar bertuliskan "TEKSTIL" dengan ilustrasi gulungan benang</td></tr>
+      <tr><td>Cabang 1</td><td>"Bahan" → Serat Alam (kapas, sutera, wol) &amp; Serat Sintetis (polyester, nylon)</td></tr>
+      <tr><td>Cabang 2</td><td>"Proses" → Tenun, Rajut, Non-woven, Celup Ikat</td></tr>
+      <tr><td>Cabang 3</td><td>"Produk" → Pakaian, Home Textile, Kerajinan, Technical Textile</td></tr>
+      <tr><td>Cabang 4</td><td>"Budaya" → Batik, Songket, Tenun Ikat, Ulos</td></tr>
+      <tr><td>Dekorasi</td><td>Sketsa kecil alat tenun, jarum, dan gulungan benang di sekitar mind map</td></tr>
+    </tbody>
+  </table>
+
+  <h3>4.5.2 Contoh Halaman: Kolase Serat Alam</h3>
+  <table>
+    <thead><tr><th>Elemen</th><th>Deskripsi</th></tr></thead>
+    <tbody>
+      <tr><td>Judul</td><td>"Serat Alam Nusantara" dengan hand lettering</td></tr>
+      <tr><td>Kolase</td><td>Tempelan sampel kecil: kapas, rami, sabut kelapa, serat nanas (ditempel dengan lem)</td></tr>
+      <tr><td>Label</td><td>Setiap sampel diberi label: nama, asal, karakteristik</td></tr>
+      <tr><td>Catatan</td><td>Teks singkat tentang keunggulan serat alam vs sintetis</td></tr>
+      <tr><td>Refleksi</td><td>"Saya terkejut betapa beragamnya serat alam di Indonesia!"</td></tr>
+    </tbody>
+  </table>
+
+  <h3>4.5.3 Contoh Halaman: Sketsa Alat Kerajinan</h3>
+  <table>
+    <thead><tr><th>Elemen</th><th>Deskripsi</th></tr></thead>
+    <tbody>
+      <tr><td>Judul</td><td>"Alat-Alat Kerajinan Tekstil"</td></tr>
+      <tr><td>Sketsa</td><td>6-8 sketsa alat (gunting, jarum, meteran, papan makrame, dll) dengan detail</td></tr>
+      <tr><td>Anotasi</td><td>Panah + label menunjukkan bagian penting setiap alat</td></tr>
+      <tr><td>Catatan</td><td>Fungsi dan cara penggunaan setiap alat</td></tr>
+      <tr><td>Tips K3</td><td>Kotak kecil berisi tips keselamatan untuk setiap alat</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ===== 4.6 ===== -->
+  <h2>4.6 Kriteria Penilaian Jurnal Visual</h2>
+  <p>Jurnal visual akan dinilai berdasarkan kriteria berikut. Siswa dapat menggunakan rubrik ini sebagai panduan self-assessment:</p>
+
+  <table>
+    <thead><tr><th>Kriteria</th><th>Bobot</th><th>Indikator Sangat Baik (85-100)</th><th>Indikator Baik (70-84)</th><th>Indikator Cukup (60-69)</th><th>Indikator Kurang (<60)</th></tr></thead>
+    <tbody>
+      <tr><td>Kelengkapan Konten</td><td>25%</td><td>Semua materi Bab 1 tercakup dengan akurat dan detail</td><td>Sebagian besar materi tercakup</td><td>Beberapa materi hilang</td><td>Banyak materi hilang</td></tr>
+      <tr><td>Kreativitas Visual</td><td>25%</td><td>Menggunakan berbagai teknik visual dengan orisinalitas tinggi</td><td>Menggunakan beberapa teknik visual</td><td>Teknik visual terbatas</td><td>Minimal elemen visual</td></tr>
+      <tr><td>Kedalaman Refleksi</td><td>20%</td><td>Refleksi kritis, personal, dan menunjukkan pemahaman mendalam</td><td>Refleksi ada namun kurang mendalam</td><td>Refleksi dangkal</td><td>Tidak ada refleksi</td></tr>
+      <tr><td>Kerapian &amp; Estetika</td><td>15%</td><td>Tata letak rapi, konsisten, dan estetis</td><td>Cukup rapi dan konsisten</td><td>Kurang rapi</td><td>Berantakan</td></tr>
+      <tr><td>Orisinalitas</td><td>15%</td><td>Karya sepenuhnya orisinal dengan gaya personal</td><td>Sebagian besar orisinal</td><td>Banyak meniru contoh</td><td>Hanya menyalin</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Mendapat Nilai Tinggi</div>
+    <p>• <b>Jangan hanya menyalin dari buku!</b> Jurnal visual harus menunjukkan pemahaman <i>Anda sendiri</i>.</p>
+    <p>• <b>Gunakan bahasa personal.</b> Tulis dengan gaya Anda sendiri, bukan seperti menyalin definisi.</p>
+    <p>• <b>Tambahkan elemen personal.</b> Foto diri saat belajar, stiker favorit, atau warna kesukaan.</p>
+    <p>• <b>Refleksi yang jujur.</b> Tulis tantangan yang dihadapi dan bagaimana Anda mengatasinya.</p>
+    <p>• <b>Konsistensi.</b> Isi jurnal secara berkala, bukan sekaligus di akhir.</p>
+  </div>
+
+  <!-- ===== 4.7 ===== -->
+  <h2>4.7 Landasan Teori</h2>
+
+  <h3>4.7.1 Teori Belajar Visual (Visual Learning Theory)</h3>
+  <p>Fleming & Mills (1992) mengidentifikasi gaya belajar VAK (Visual, Auditory, Kinesthetic). Jurnal visual mengakomodasi gaya belajar <b>visual</b> dengan menggunakan gambar, diagram, dan warna. Namun, jurnal visual juga melibatkan <b>kinestetik</b> (proses menggambar/menempel) dan <b>verbal</b> (menulis catatan), sehingga menjadi alat belajar multimodal yang efektif.</p>
+
+  <h3>4.7.2 Teori Reflektif (Schön, 1983)</h3>
+  <p>Donald Schön membedakan dua jenis refleksi:</p>
+  <ul>
+    <li><b>Reflection-in-action:</b> Berpikir saat melakukan aktivitas (misalnya: "Mengapa simpul ini tidak rapi? Saya harus menyesuaikan tegangan tali.")</li>
+    <li><b>Reflection-on-action:</b> Berpikir setelah aktivitas selesai (misalnya: "Hari ini saya belajar bahwa kesabaran adalah kunci makrame yang rapi.")</li>
+  </ul>
+  <p>Jurnal visual memfasilitasi kedua jenis refleksi ini melalui catatan proses dan refleksi akhir.</p>
+
+  <h3>4.7.3 Teori Konstruktivisme (Piaget & Vygotsky)</h3>
+  <p>Dalam perspektif konstruktivisme, jurnal visual adalah alat untuk <b>mengkonstruksi pengetahuan</b>. Siswa tidak hanya menerima informasi pasif, tetapi aktif memproses, mengorganisasi, dan merepresentasikan ulang pengetahuan melalui gambar dan tulisan. Proses ini memperkuat pemahaman dan retensi jangka panjang.</p>
+
+  <h3>4.7.4 Teori Multiple Representations (Ainsworth, 2006)</h3>
+  <p>Ainsworth menyatakan bahwa pembelajaran efektif ketika informasi direpresentasikan dalam <b>multiple forms</b> (teks, gambar, diagram). Jurnal visual secara inheren menggunakan multiple representations, sehingga membantu siswa memahami konsep dari berbagai sudut pandang.</p>
+
+  <div class="box box-ref">
+    <div class="box-title">📚 Referensi Teoretis</div>
+    <p>Ainsworth, S. (2006). DeFT: A conceptual framework for considering learning with multiple representations. <i>Learning and Instruction, 16</i>(3), 183-198.</p>
+    <p>Epstein, S. (2010). <i>Visual Journaling: A Guide for Artists and Non-Artists Alike</i>. New York: Watson-Guptill.</p>
+    <p>Fleming, N. D., & Mills, C. (1992). Not another inventory, rather a catalyst for reflection. <i>To Improve the Academy, 11</i>, 137-155.</p>
+    <p>Schön, D. A. (1983). <i>The Reflective Practitioner: How Professionals Think in Action</i>. New York: Basic Books.</p>
+  </div>
+
+  <!-- ===== 4.8 ===== -->
+  <h2>4.8 Manfaat Jurnal Visual dalam Pembelajaran Prakarya</h2>
+  <p>Jurnal visual bukan hanya tugas, melainkan investasi belajar jangka panjang. Berikut manfaat yang akan siswa rasakan:</p>
+
+  <table>
+    <thead><tr><th>Manfaat Jangka Pendek</th><th>Manfaat Jangka Panjang</th></tr></thead>
+    <tbody>
+      <tr><td>Membantu mengingat materi dengan lebih baik</td><td>Menjadi portofolio yang dapat ditunjukkan ke sekolah lanjutan/employer</td></tr>
+      <tr><td>Memudahkan review sebelum ujian</td><td>Mengembangkan kebiasaan dokumentasi profesional</td></tr>
+      <tr><td>Menjadi tempat bertanya tanpa takut salah</td><td>Melatih keterampilan visual communication</td></tr>
+      <tr><td>Menunjukkan progres belajar secara nyata</td><td>Membangun identitas sebagai "pengrajin-pembelajar"</td></tr>
+      <tr><td>Menyalurkan kreativitas dan ekspresi personal</td><td>Menjadi referensi untuk proyek-proyek masa depan</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-warn">
+    <div class="box-title">⚠️ Kesalahan yang Sering Terjadi</div>
+    <p>• <b>Menyalin dari buku tanpa pemrosesan.</b> Jurnal harus menunjukkan pemahaman Anda, bukan copy-paste.</p>
+    <p>• <b>Hanya fokus pada gambar, mengabaikan teks.</b> Keseimbangan visual dan verbal penting.</p>
+    <p>• <b>Tidak ada refleksi.</b> Jurnal tanpa refleksi hanyalah buku gambar, bukan jurnal belajar.</p>
+    <p>• <b>Mengerjakan sekaligus di akhir.</b> Jurnal efektif jika diisi secara berkala.</p>
+    <p>• <b>Takut "jelek".</b> Jurnal visual bukan lomba menggambar — yang penting adalah proses dan makna.</p>
+  </div>
+
+  <!-- ===== KESIMPULAN ===== -->
+  <h2>Kesimpulan</h2>
+  <p>Jurnal visual adalah alat dokumentasi dan refleksi yang memadukan elemen visual dan verbal untuk merekam proses belajar. Dalam konteks pembelajaran Prakarya Kelas 9, jurnal visual bertema "Ruang Lingkup Kerajinan Tekstil" menjadi wadah untuk merangkum seluruh materi Bab 1 dengan gaya personal setiap siswa.</p>
+  <p>Jurnal visual yang baik mencakup: cover yang menarik, catatan observasi, sketsa dan diagram, dokumentasi foto, refleksi pribadi, dan evaluasi diri. Dengan menggunakan berbagai teknik (sketsa, kolase, mind mapping, lettering), siswa dapat menciptakan jurnal yang tidak hanya informatif, tetapi juga kreatif dan bermakna.</p>
+  <p>Landasan teoretis dari visual learning, reflective practice, konstruktivisme, dan multiple representations mendukung efektivitas jurnal visual sebagai alat belajar. Dengan konsistensi dan kejujuran dalam mengisi jurnal, siswa akan merasakan manfaatnya tidak hanya untuk nilai akademik, tetapi juga untuk perkembangan pribadi dan profesional jangka panjang.</p>
+
+  <!-- ===== DAFTAR PUSTAKA ===== -->
+  <h2>📚 Daftar Pustaka</h2>
+  <ol>
+    <li>Ainsworth, S. (2006). DeFT: A conceptual framework for considering learning with multiple representations. <i>Learning and Instruction, 16</i>(3), 183-198.</li>
+    <li>Epstein, S. (2010). <i>Visual Journaling: A Guide for Artists and Non-Artists Alike</i>. New York: Watson-Guptill.</li>
+    <li>Fleming, N. D., & Mills, C. (1992). Not another inventory, rather a catalyst for reflection. <i>To Improve the Academy, 11</i>, 137-155.</li>
+    <li>Schön, D. A. (1983). <i>The Reflective Practitioner: How Professionals Think in Action</i>. New York: Basic Books.</li>
+    <li>Theresia, S. (2018). <i>Teknik Kerajinan Tekstil</i>. Jakarta: Direktorat Pembinaan SMK.</li>
+    <li>Wibowo, A. P. (2020). <i>Kerajinan Tangan dan Kewirausahaan</i>. Bandung: Yrama Widya.</li>
+  </ol>
+
+</div>
+
+<!-- ===== NAV ANTAR PERTEMUAN ===== -->
+<div class="ch-nav">
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="3.html">← Pertemuan 3: Fungsi dan Manfaat Kerajinan Tekstil</a>
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-gold" href="5.html">Pertemuan 5: Referensi Pembuatan Produk →</a>
+</div>
+
+<!-- ============================================================
+     UJI FORMATIF
+============================================================ -->
+<div class="test-section" id="ujian">
+  <div class="test-inner">
+    <h2>📋 Uji Formatif Pertemuan 4</h2>
+    <p class="test-sub">Membuat Jurnal Visual "Ruang Lingkup Kerajinan Tekstil"<br>10 PG (skor 10/soal) + 5 Essay (skor 20/soal) = <b>200 poin</b></p>
+
+    <form id="formUjian" action="https://formsubmit.co/oktavianimelsa26@gmail.com" method="POST">
+      <!-- formSubmit config -->
+      <input type="hidden" name="_subject" value="📩 Hasil Uji Formatif Pertemuan 4 — Prakarya Kelas 9">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" id="nextUrl">
+
+      <!-- DATA SISWA -->
+      <div class="test-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="grid2">
+          <div class="field">
+            <label>Nama Lengkap <span class="req-star">*</span></label>
+            <input type="text" name="Nama" id="nama" required placeholder="Contoh: Ahmad Fauzi">
+          </div>
+          <div class="field">
+            <label>NIS / NISN <span class="req-star">*</span></label>
+            <input type="text" name="NIS" id="nis" required placeholder="Contoh: 2024091234">
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Kelas <span class="req-star">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">— Pilih Kelas —</option>
+              <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+              <option>IX-D</option><option>IX-E</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Semester <span class="req-star">*</span></label>
+            <select name="Semester" required>
+              <option value="">— Pilih Semester —</option>
+              <option>Ganjil</option><option>Genap</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>📅 Tanggal Ujian <span class="req-star">*</span></label>
+            <input type="date" name="Tanggal" required>
+          </div>
+          <div class="field">
+            <label>Institusi</label>
+            <input type="text" name="Institusi" value="SMP IT ABI Center" readonly style="background:#f5f5f5">
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <div class="test-card">
+        <h3>📋 Bagian A – Pilihan Ganda (10 Soal × 10 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Pilih <b>satu</b> jawaban paling tepat untuk setiap soal.</p>
+
+        <div class="q-item"><p><span class="q-num">1.</span> Jurnal visual adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg1" value="a" required> a. Buku yang hanya berisi gambar</label>
+            <label><input type="radio" name="pg1" value="b"> b. Buku catatan yang memadukan elemen visual dan teks untuk mendokumentasikan proses belajar</label>
+            <label><input type="radio" name="pg1" value="c"> c. Buku foto saja</label>
+            <label><input type="radio" name="pg1" value="d"> d. Buku tulis biasa tanpa gambar</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">2.</span> Fungsi utama jurnal visual dalam pembelajaran Prakarya adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg2" value="a" required> a. Hanya untuk hiasan</label>
+            <label><input type="radio" name="pg2" value="b"> b. Dokumentasi proses, media refleksi, dan alat berpikir visual</label>
+            <label><input type="radio" name="pg2" value="c"> c. Menggantikan buku catatan</label>
+            <label><input type="radio" name="pg2" value="d"> d. Tugas tambahan yang tidak penting</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">3.</span> Komponen jurnal visual yang bertujuan membantu siswa berpikir kritis tentang pengalaman belajar disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg3" value="a" required> a. Cover</label>
+            <label><input type="radio" name="pg3" value="b"> b. Daftar isi</label>
+            <label><input type="radio" name="pg3" value="c"> c. Refleksi pribadi</label>
+            <label><input type="radio" name="pg3" value="d"> d. Foto</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">4.</span> Teknik membuat diagram radial untuk menghubungkan konsep disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg4" value="a" required> a. Kolase</label>
+            <label><input type="radio" name="pg4" value="b"> b. Mind mapping</label>
+            <label><input type="radio" name="pg4" value="c"> c. Lettering</label>
+            <label><input type="radio" name="pg4" value="d"> d. Sketsa</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">5.</span> Menurut Schön (1983), refleksi yang terjadi saat melakukan aktivitas disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg5" value="a" required> a. Reflection-on-action</label>
+            <label><input type="radio" name="pg5" value="b"> b. Reflection-in-action</label>
+            <label><input type="radio" name="pg5" value="c"> c. Reflection-before-action</label>
+            <label><input type="radio" name="pg5" value="d"> d. Reflection-after-action</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">6.</span> Teknik menempel potongan material untuk menciptakan komposisi visual disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg6" value="a" required> a. Sketsa</label>
+            <label><input type="radio" name="pg6" value="b"> b. Lettering</label>
+            <label><input type="radio" name="pg6" value="c"> c. Kolase</label>
+            <label><input type="radio" name="pg6" value="d"> d. Mind mapping</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">7.</span> Kriteria penilaian jurnal visual yang berkaitan dengan penggunaan berbagai teknik visual dengan orisinalitas tinggi adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg7" value="a" required> a. Kelengkapan konten</label>
+            <label><input type="radio" name="pg7" value="b"> b. Kreativitas visual</label>
+            <label><input type="radio" name="pg7" value="c"> c. Kerapian</label>
+            <label><input type="radio" name="pg7" value="d"> d. Orisinalitas</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">8.</span> Teori yang menyatakan bahwa pembelajaran efektif ketika informasi direpresentasikan dalam berbagai bentuk (teks, gambar, diagram) dikemukakan oleh...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg8" value="a" required> a. Piaget</label>
+            <label><input type="radio" name="pg8" value="b"> b. Vygotsky</label>
+            <label><input type="radio" name="pg8" value="c"> c. Ainsworth</label>
+            <label><input type="radio" name="pg8" value="d"> d. Keller</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">9.</span> Kesalahan yang sering terjadi dalam membuat jurnal visual adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg9" value="a" required> a. Menambahkan refleksi pribadi</label>
+            <label><input type="radio" name="pg9" value="b"> b. Menyalin dari buku tanpa pemrosesan</label>
+            <label><input type="radio" name="pg9" value="c"> c. Menggunakan berbagai teknik visual</label>
+            <label><input type="radio" name="pg9" value="d"> d. Mengisi jurnal secara berkala</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">10.</span> Manfaat jangka panjang memiliki jurnal visual adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg10" value="a" required> a. Hanya untuk nilai akademik</label>
+            <label><input type="radio" name="pg10" value="b"> b. Menjadi portofolio dan mengembangkan kebiasaan dokumentasi profesional</label>
+            <label><input type="radio" name="pg10" value="c"> c. Menggantikan buku pelajaran</label>
+            <label><input type="radio" name="pg10" value="d"> d. Tidak ada manfaat jangka panjang</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B: ESSAY -->
+      <div class="test-card">
+        <h3>✍️ Bagian B – Essay (5 Soal × 20 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Jawab dengan lengkap, jelas, dan gunakan bahasa sendiri.</p>
+
+        <div class="q-item">
+          <p><span class="q-num">1.</span> Jelaskan pengertian jurnal visual dan uraikan minimal 4 fungsinya dalam pembelajaran Prakarya! Berikan contoh konkret untuk setiap fungsi!</p>
+          <textarea name="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">2.</span> Bandingkan teknik sketsa, kolase, mind mapping, dan mixed media dalam pembuatan jurnal visual! Kapan masing-masing teknik paling tepat digunakan?</p>
+          <textarea name="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">3.</span> Rancang struktur jurnal visual untuk tema "Ruang Lingkup Kerajinan Tekstil" yang mencakup 8-10 halaman! Jelaskan konten dan teknik visual yang akan digunakan untuk setiap halaman!</p>
+          <textarea name="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">4.</span> Analisis bagaimana teori reflektif Schön (reflection-in-action dan reflection-on-action) dapat diimplementasikan dalam jurnal visual! Berikan contoh konkret dari pengalaman belajar Anda!</p>
+          <textarea name="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">5.</span> Identifikasi kesalahan-kesalahan yang sering terjadi dalam membuat jurnal visual dan usulkan solusi untuk mengatasinya! Bagaimana cara memastikan jurnal visual menjadi alat belajar yang efektif?</p>
+          <textarea name="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+      </div>
+
+      <!-- SKOR -->
+      <div class="score-box">
+        <div class="big" id="skorTotal">0</div>
+        <div class="detail" id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100</div>
+        <div class="detail" style="margin-top:.5rem;font-size:.85rem">Skor maksimal: 200 poin</div>
+      </div>
+
+      <div class="form-msg" id="formMsg"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="test-btns">
+        <button type="submit" class="btn btn-gold" id="btnKirim">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+        <button type="button" class="btn btn-blue" onclick="hitungSkor()">📊 Hitung Skor PG</button>
+        <button type="button" class="btn btn-green" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+        <button type="button" class="btn btn-amber" onclick="unduhSkor()">📄 Unduh Skor Saja</button>
+        <button type="button" class="btn btn-red" onclick="resetForm()">🔄 Mulai Ulang</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:var(--navy);color:#b9c6d6;text-align:center;padding:2rem 1.2rem;font-size:.9rem">
+  © 2026 Melsa Oktaviani, S.Pd., Gr. — SMP IT ABI Center<br>
+  📧 <a href="mailto:oktavianimelsa26@gmail.com" style="color:var(--gold)">oktavianimelsa26@gmail.com</a> |
+  <a href="index.html" style="color:var(--gold)">Beranda</a> |
+  <a href="respon-pembaca.html" target="_blank" style="color:var(--gold)">Respon Pembaca</a>
+  <p style="font-style:italic;margin-top:.8rem;color:#8fa3b8">"Jurnal visual adalah cermin proses belajar — setiap halaman adalah jejak pertumbuhan."</p>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT: SKORING, PDF, FORM
+============================================================ -->
+<script>
+// Kunci jawaban PG
+const kunci = {pg1:'b',pg2:'b',pg3:'c',pg4:'b',pg5:'b',pg6:'c',pg7:'b',pg8:'c',pg9:'b',pg10:'b'};
+
+function hitungSkor(){
+  let skorA = 0;
+  for(let i=1;i<=10;i++){
+    const sel = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(sel && sel.value === kunci['pg'+i]) skorA += 10;
+  }
+  let skorB = 0;
+  const total = skorA + skorB;
+  document.getElementById('skorTotal').textContent = total;
+  document.getElementById('skorDetail').textContent =
+    `Bagian A (PG): ${skorA}/100 | Bagian B (Essay): ${skorB}/100 (dinilai guru)`;
+  return total;
+}
+
+function resetForm(){
+  if(!confirm('Yakin ingin mengosongkan semua jawaban?')) return;
+  document.getElementById('formUjian').reset();
+  document.getElementById('skorTotal').textContent = '0';
+  document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): 0/100';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  const total = hitungSkor();
+  const nama = document.getElementById('nama').value || '(Belum diisi)';
+  const nis  = document.getElementById('nis').value  || '(Belum diisi)';
+  const kelas= document.getElementById('kelas').value|| '(Belum diisi)';
+  const blob = new Blob([
+    `HASIL UJI FORMATIF — PERTEMUAN 4\n` +
+    `Prakarya Kelas 9: Membuat Jurnal Visual "Ruang Lingkup Kerajinan Tekstil"\n` +
+    `============================================\n` +
+    `Nama    : ${nama}\n` +
+    `NIS     : ${nis}\n` +
+    `Kelas   : ${kelas}\n` +
+    `Tanggal : ${new Date().toLocaleDateString('id-ID')}\n` +
+    `--------------------------------------------\n` +
+    `Skor PG (Bagian A)    : ${total}/100\n` +
+    `Skor Essay (Bagian B) : Dinilai guru\n` +
+    `Total                 : ${total} + essay\n` +
+    `============================================\n` +
+    `Catatan: Skor essay akan dinilai oleh Ibu Melsa Oktaviani, S.Pd., Gr.\n`
+  ], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `Skor_Uji_Formatif_Pertemuan4_${nama.replace(/\s+/g,'_')}.txt`;
+  a.click();
+}
+
+document.getElementById('formUjian').addEventListener('submit', function(e){
+  document.getElementById('nextUrl').value = location.href;
+
+  let pgLengkap = true;
+  for(let i=1;i<=10;i++){
+    if(!document.querySelector(`input[name="pg${i}"]:checked`)){pgLengkap=false;break;}
+  }
+  if(!pgLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 10 soal pilihan ganda terlebih dahulu!');
+    return;
+  }
+  let essayLengkap = true;
+  for(let i=1;i<=5;i++){
+    const ta = document.querySelector(`textarea[name="essay${i}"]`);
+    if(!ta || ta.value.trim().length < 10){essayLengkap=false;break;}
+  }
+  if(!essayLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon isi semua 5 soal essay dengan jawaban yang memadai (min. 10 karakter)!');
+    return;
+  }
+  hitungSkor();
+  const skorInput = document.createElement('input');
+  skorInput.type = 'hidden';
+  skorInput.name = 'Skor_PG_Otomatis';
+  skorInput.value = document.getElementById('skorTotal').textContent + ' / 100 (PG)';
+  this.appendChild(skorInput);
+});
+</script>
+
+</body>
+</html>

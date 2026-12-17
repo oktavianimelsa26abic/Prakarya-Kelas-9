@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2 — Alat Pembuatan Produk Kerajinan Tekstil | Prakarya Kelas 9</title>
+<meta name="description" content="Materi Pertemuan 2: Alat Pembuatan Produk Kerajinan Tekstil — Prakarya Kelas 9, Melsa Oktaviani, S.Pd., Gr.">
+<style>
+  :root{--navy:#12263f;--navy2:#1d3557;--gold:#e8a33d;--terra:#c96f4a;--cream:#faf6ef;--ink:#2b2b2b;--line:#e3ddd2;--green:#2e7d32;--blue:#1565c0;--red:#b71c1c;--amber:#f9a825}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--navy2)}
+  header{position:sticky;top:0;z-index:100;background:var(--navy);box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.2rem;flex-wrap:wrap;gap:.5rem}
+  nav .brand{color:#fff;font-weight:700}
+  nav .brand span{color:var(--gold)}
+  nav ul{display:flex;list-style:none;gap:1rem;flex-wrap:wrap}
+  nav ul a{color:#dfe7f0;text-decoration:none;font-size:.9rem}
+  nav ul a:hover{color:var(--gold)}
+  .ch-hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 55%,#2a4a6b);color:#fff;padding:3.5rem 1.2rem 2.5rem;text-align:center}
+  .ch-hero .badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:.3rem 1rem;border-radius:20px;font-size:.85rem;margin-bottom:1rem}
+  .ch-hero h1{font-size:2rem;line-height:1.3;max-width:800px;margin:0 auto .8rem}
+  .ch-hero p{max-width:700px;margin:0 auto 1.5rem;color:#cfd9e6;font-size:1rem}
+  .ch-hero .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#f0b858}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-amber{background:var(--amber);color:#333}
+  .content{max-width:900px;margin:auto;padding:2.5rem 1.2rem}
+  .content h2{color:var(--navy);font-size:1.5rem;margin:2.2rem 0 1rem;padding-bottom:.4rem;border-bottom:3px solid var(--gold)}
+  .content h3{color:var(--navy2);font-size:1.15rem;margin:1.6rem 0 .7rem}
+  .content h4{color:var(--terra);margin:1.2rem 0 .5rem}
+  .content p{margin-bottom:1rem;text-align:justify}
+  .content ul,.content ol{margin:0 0 1rem 1.6rem}
+  .content li{margin-bottom:.4rem}
+  .box{border-radius:10px;padding:1.2rem 1.4rem;margin:1.4rem 0;border-left:5px solid}
+  .box-key{background:#e3f2fd;border-color:var(--blue)}
+  .box-case{background:#fff3e0;border-color:var(--terra)}
+  .box-tip{background:#e8f5e9;border-color:var(--green)}
+  .box-warn{background:#fce4ec;border-color:var(--red)}
+  .box-ref{background:#f3e5f5;border-color:#7b1fa2}
+  .box h4{margin-top:0}
+  .box-title{font-weight:700;display:flex;align-items:center;gap:.4rem;margin-bottom:.5rem}
+  table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.92rem;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.07);border-radius:8px;overflow:hidden}
+  thead{background:var(--navy2);color:#fff}
+  th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+  tbody tr:hover{background:#f9f4eb}
+  td:first-child{font-weight:600;color:var(--navy)}
+  .video-wrap{margin:1.5rem 0;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+  .video-wrap iframe{width:100%;aspect-ratio:16/9;border:none;display:block}
+  .video-note{font-size:.82rem;color:#777;padding:.5rem .8rem;background:#f5f5f5}
+  .ch-nav{max-width:900px;margin:auto;padding:2rem 1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:2px solid var(--line)}
+  .test-section{background:var(--navy);color:#fff;padding:3rem 1.2rem;margin-top:2rem}
+  .test-inner{max-width:900px;margin:auto}
+  .test-inner h2{color:var(--gold);font-size:1.6rem;text-align:center;margin-bottom:.4rem}
+  .test-inner .test-sub{text-align:center;color:#b9c6d6;margin-bottom:2rem;font-size:.95rem}
+  .test-card{background:#fff;color:var(--ink);border-radius:12px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+  .test-card h3{color:var(--navy);margin-bottom:1rem;font-size:1.1rem}
+  .field{margin-bottom:1rem}
+  .field label{display:block;font-weight:600;margin-bottom:.3rem;font-size:.9rem}
+  .field input,.field select,.field textarea{width:100%;padding:.6rem .8rem;border:2px solid var(--line);border-radius:6px;font-size:.95rem;font-family:inherit;transition:.2s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);outline:none}
+  .field textarea{min-height:100px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .q-item{padding:1rem;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem;background:#fafafa}
+  .q-item .q-num{font-weight:700;color:var(--navy2)}
+  .q-item .opts{margin-top:.6rem}
+  .q-item .opts label{display:block;padding:.35rem .6rem;border-radius:5px;cursor:pointer;font-size:.92rem;transition:.15s}
+  .q-item .opts label:hover{background:#f0e6d6}
+  .q-item .opts input{margin-right:.5rem}
+  .score-box{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;border-radius:12px;padding:1.5rem;text-align:center;margin:1.5rem 0}
+  .score-box .big{font-size:3rem;font-weight:800;color:var(--gold)}
+  .score-box .detail{font-size:.9rem;color:#b9c6d6;margin-top:.4rem}
+  .test-btns{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}
+  .test-btns .btn{font-size:.88rem;padding:.6rem 1.2rem}
+  .req-star{color:var(--red)}
+  .form-msg{padding:1rem;border-radius:8px;margin:1rem 0;font-weight:600;display:none}
+  .form-msg.ok{background:#e8f5e9;color:var(--green);border:1px solid var(--green)}
+  .form-msg.err{background:#fce4ec;color:var(--red);border:1px solid var(--red)}
+  @media(max-width:700px){
+    .grid2{grid-template-columns:1fr}
+    .ch-hero h1{font-size:1.5rem}
+    .test-btns{flex-direction:column;align-items:center}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav>
+    <div class="brand">🧵 Prakarya <span>Kelas 9</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="ch-hero">
+  <span class="badge">Pertemuan 2</span>
+  <h1>Alat Pembuatan Produk Kerajinan Tekstil</h1>
+  <p>Mengenal, memilih, dan menggunakan alat-alat pembuatan produk kerajinan tekstil dengan tepat, aman, dan bertanggung jawab — fondasi keterampilan sebelum siswa berkarya.</p>
+  <div class="btns">
+    <a class="btn btn-outline" href="1.html">← Pertemuan 1</a>
+    <a class="btn btn-gold" href="#sub1">Mulai Membaca</a>
+    <a class="btn btn-outline" href="3.html">Pertemuan Berikutnya →</a>
+  </div>
+</div>
+
+<!-- ===== MATERI ===== -->
+<div class="content">
+
+  <h2>Pendahuluan</h2>
+  <p>Setelah memahami ruang lingkup tekstil dan produk kerajinan pada pertemuan sebelumnya, langkah selanjutnya adalah mengenal <b>alat-alat</b> yang digunakan untuk mengolah bahan tekstil menjadi produk jadi. Alat adalah perpanjangan tangan pengrajin — ketepatan memilih dan menggunakan alat menentukan kualitas, efisiensi, dan keselamatan kerja.</p>
+  <p>Dalam konteks pembelajaran Prakarya Kelas 9, siswa akan berfokus pada alat-alat yang relevan dengan dua proyek utama semester ini: <b>Makrame Tali Katun</b> dan <b>Tie Dye</b>. Namun, pengenalan alat secara umum tetap penting agar siswa memiliki wawasan luas tentang dunia kerajinan tekstil.</p>
+  <p>Menurut <b>Wibowo (2020)</b>, penguasaan alat merupakan bagian dari <i>domain psikomotorik</i> dalam taksonomi Bloom, yang harus dilatih secara bertahap dari alat sederhana hingga kompleks. Sementara <b>Departemen K3 Indonesia (2021)</b> menekankan bahwa penggunaan alat yang aman adalah hak dan kewajiban setiap peserta didik.</p>
+
+  <!-- VIDEO -->
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" title="Alat Pembuatan Produk Kerajinan Tekstil" allowfullscreen loading="lazy"></iframe>
+    <div class="video-note">🎬 Video Pengantar: Mengenal Alat-Alat Dasar Kerajinan Tekstil — Sumber: YouTube / Kanal Pendidikan</div>
+  </div>
+
+  <!-- KEY CONCEPTS -->
+  <div class="box box-key">
+    <div class="box-title">🔑 Konsep Kunci</div>
+    <p><b>Alat (Tools):</b> Benda atau perangkat yang digunakan untuk memproses, membentuk, atau menyelesaikan bahan menjadi produk. Berbeda dengan <i>mesin</i> yang digerakkan tenaga mekanik, alat kerajinan umumnya digerakkan tangan (hand tools).</p>
+    <p><b>K3 (Keselamatan dan Kesehatan Kerja):</b> Upaya preventif untuk mencegah kecelakaan kerja dan penyakit akibat kerja saat menggunakan alat.</p>
+    <p><b>Ergonomi:</b> Ilmu yang mempelajari kesesuaian antara alat dengan tubuh pengguna agar nyaman, aman, dan efisien.</p>
+  </div>
+
+  <!-- ===== 2.1 ===== -->
+  <h2 id="sub1">2.1 Klasifikasi Alat Pembuatan Produk Kerajinan Tekstil</h2>
+  <p>Alat kerajinan tekstil dapat diklasifikasikan berdasarkan <b>fungsi</b> dan <b>tingkat kompleksitas</b>. Pemahaman klasifikasi ini membantu siswa memilih alat yang tepat untuk setiap tahap produksi.</p>
+
+  <h3>2.1.1 Berdasarkan Fungsi</h3>
+  <table>
+    <thead><tr><th>Kategori</th><th>Fungsi</th><th>Contoh Alat</th></tr></thead>
+    <tbody>
+      <tr><td>Alat Ukur &amp; Tanda</td><td>Mengukur dimensi dan menandai pola</td><td>Mistar, meteran pita, kapur jahit, penggaris siku, pola kertas</td></tr>
+      <tr><td>Alat Potong</td><td>Memotong bahan tekstil</td><td>Gunting kain, gunting zig-zag, cutter, pisau rol</td></tr>
+      <tr><td>Alat Jahit &amp; Sambung</td><td>Menyambung atau menghias kain</td><td>Jarum tangan, jarum mesin, benang, thimble (pelindung jari)</td></tr>
+      <tr><td>Alat Pewarnaan</td><td>Mencelup atau mewarnai bahan</td><td>Ember plastik, panci stainless, kompor, sendok kayu, sarung tangan</td></tr>
+      <tr><td>Alat Pengikat &amp; Pembentuk</td><td>Mengikat, menyimpul, membentuk</td><td>Tali katun, klip, karet gelang, papan makrame, paku</td></tr>
+      <tr><td>Alat Finishing</td><td>Menyelesaikan produk</td><td>Setrika, lem tekstil, kuas, amplas halus</td></tr>
+    </tbody>
+  </table>
+
+  <h3>2.1.2 Berdasarkan Tingkat Kompleksitas</h3>
+  <table>
+    <thead><tr><th>Tingkat</th><th>Deskripsi</th><th>Contoh</th></tr></thead>
+    <tbody>
+      <tr><td>Alat Sederhana</td><td>Digerakkan tangan, mudah digunakan, murah</td><td>Gunting, jarum, mistar</td></tr>
+      <tr><td>Alat Semi-Mekanis</td><td>Memerlukan tenaga tangan + mekanisme sederhana</td><td>Mesin jahit manual, alat pemintal</td></tr>
+      <tr><td>Alat Mekanis/Elektris</td><td>Digerakkan listrik, untuk produksi massal</td><td>Mesin jahit listrik, mesin obras, mesin sablon</td></tr>
+      <tr><td>Alat Digital</td><td>Dikontrol komputer, presisi tinggi</td><td>Mesin bordir komputer, printer tekstil, laser cutter</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ===== 2.2 ===== -->
+  <h2>2.2 Alat Ukur dan Tanda</h2>
+  <p>Tahap pertama dalam pembuatan produk tekstil adalah <b>pengukuran dan penandaan</b>. Ketepatan pada tahap ini menentukan akurasi produk akhir.</p>
+
+  <table>
+    <thead><tr><th>Alat</th><th>Fungsi</th><th>Cara Penggunaan</th><th>Tips</th></tr></thead>
+    <tbody>
+      <tr><td>Mistar besi/plastik (30 cm)</td><td>Mengukur panjang pendek &amp; menarik garis lurus</td><td>Tempelkan pada kain, tarik garis dengan kapur</td><td>Pilih yang transparan agar terlihat pola di bawahnya</td></tr>
+      <tr><td>Meteran pita (150 cm)</td><td>Mengukur lingkar tubuh &amp; panjang kain</td><td>Lilitkan pada objek, baca angka</td><td>Jangan ditarik terlalu kencang agar tidak melar</td></tr>
+      <tr><td>Penggaris siku</td><td>Membuat sudut 90°</td><td>Tempelkan pada tepi kain</td><td>Penting untuk pola kotak/persegi</td></tr>
+      <tr><td>Kapur jahit (tailor's chalk)</td><td>Menandai pola pada kain</td><td>Goreskan tipis pada kain</td><td>Pilih warna kontras dengan kain; hilang saat dicuci</td></tr>
+      <tr><td>Pensil kain (fabric pencil)</td><td>Menandai kain gelap</td><td>Tulis seperti pensil biasa</td><td>Lebih permanen dari kapur, butuh penghapus khusus</td></tr>
+      <tr><td>Pola kertas</td><td>Template bentuk produk</td><td>Letakkan di atas kain, jiplak</td><td>Simpan untuk produksi ulang</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Praktis: Mengukur yang Benar</div>
+    <p>• Selalu ukur <b>dua kali</b>, potong <b>satu kali</b> (<i>measure twice, cut once</i>).</p>
+    <p>• Gunakan meteran pita yang <b>tidak melar</b> — cek dengan membandingkan pada mistar standar.</p>
+    <p>• Untuk kain yang mudah bergeser (sifon, sutera), gunakan <b>jarum pentul</b> untuk menahan pola sebelum menandai.</p>
+    <p>• Catat semua ukuran di <b>buku catatan</b> — ini bagian dari dokumentasi proyek.</p>
+  </div>
+
+  <!-- ===== 2.3 ===== -->
+  <h2>2.3 Alat Potong</h2>
+  <p>Alat potong adalah salah satu alat paling kritis dalam kerajinan tekstil. Pemilihan alat potong yang salah dapat merusak bahan, mengurangi presisi, bahkan menyebabkan kecelakaan.</p>
+
+  <table>
+    <thead><tr><th>Alat</th><th>Fungsi</th><th>Bahan yang Cocok</th><th>Perawatan</th></tr></thead>
+    <tbody>
+      <tr><td>Gunting kain (fabric scissors)</td><td>Memotong kain lurus &amp; melengkung</td><td>Kapas, linen, rami, wol</td><td>Jangan gunakan untuk kertas; asah berkala</td></tr>
+      <tr><td>Gunting zig-zag (pinking shears)</td><td>Memotong dengan tepi bergerigi (mencegah unravel)</td><td>Kain tenun yang mudah urai</td><td>Simpan di tempat kering agar tidak berkarat</td></tr>
+      <tr><td>Gunting benang (thread snips)</td><td>Memotong benang kecil</td><td>Benang jahit, benang makrame</td><td>Ringan, mudah digenggam satu tangan</td></tr>
+      <tr><td>Cutter/rotary cutter</td><td>Memotong lurus presisi tinggi</td><td>Kain tebal, multiple layer</td><td>Gunakan dengan cutting mat; simpan dengan blade tertutup</td></tr>
+      <tr><td>Pisau rol (rolling knife)</td><td>Memotong kain tebal berlapis</td><td>Kain denim, kanvas</td><td>Untuk produksi massal; butuh pelatihan khusus</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-warn">
+    <div class="box-title">⚠️ Keselamatan Alat Potong</div>
+    <p>• <b>Jangan pernah</b> menggunakan gunting kain untuk memotong kertas — mata gunting akan tumpul.</p>
+    <p>• Saat menggunakan cutter, selalu gunakan <b>cutting mat</b> dan <b>penggaris besi</b> sebagai panduan.</p>
+    <p>• Simpan alat potong di <b>tempat khusus</b> (holster atau kotak) — jangan tergeletak di meja.</p>
+    <p>• Jika mata gunting tumpul, <b>asah dengan batu asah</b> atau bawa ke tukang asah profesional.</p>
+    <p>• Gunakan <b>pelindung jari (thimble)</b> saat memotong bahan tebal dengan pisau rol.</p>
+  </div>
+
+  <!-- ===== 2.4 ===== -->
+  <h2>2.4 Alat Jahit dan Sambung</h2>
+  <p>Menjahit adalah keterampilan fundamental dalam kerajinan tekstil. Meskipun pada proyek makrame dan tie dye teknik jahit tidak dominan, pemahaman dasar tetap penting untuk finishing produk.</p>
+
+  <table>
+    <thead><tr><th>Alat</th><th>Fungsi</th><th>Jenis/Varian</th></tr></thead>
+    <tbody>
+      <tr><td>Jarum tangan (hand needle)</td><td>Menjahit manual</td><td>Sharps (umum), betweens (quilting), embroidery (bordir)</td></tr>
+      <tr><td>Jarum mesin (machine needle)</td><td>Untuk mesin jahit</td><td>Universal, denim, stretch, embroidery</td></tr>
+      <tr><td>Benang jahit</td><td>Menyambung kain</td><td>Polyester (kuat), cotton (natural), nylon (elastis)</td></tr>
+      <tr><td>Thimble (pelindung jari)</td><td>Melindungi jari saat mendorong jarum</td><td>Logam, plastik, karet</td></tr>
+      <tr><td>Pembuka jahitan (seam ripper)</td><td>Membuka jahitan yang salah</td><td>Pisau kecil bercabang dua</td></tr>
+      <tr><td>Jarum pentul (pins)</td><td>Menahan lapisan kain</td><td>Stainless steel, glass head (tahan setrika)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-case">
+    <div class="box-title">📖 Studi Kasus 1: Pemilihan Jarum yang Tepat</div>
+    <p>Seorang siswa kelas 9 mencoba menjahit kain denim tebal dengan jarum embroidery (ujung runcing kecil). Hasilnya: jarum patah di tengah kain, kain robek, dan siswa hampir terluka. Setelah diganti dengan <b>jarum denim (size 90/14)</b>, jahitan rapi dan kuat.</p>
+    <p><b>Pembelajaran:</b> Setiap jenis kain memerlukan jarum dengan ukuran dan bentuk ujung yang berbeda. Siswa harus memahami <i>needle-fabric compatibility</i> sebelum mulai menjahit.</p>
+  </div>
+
+  <!-- ===== 2.5 ===== -->
+  <h2>2.5 Alat Pewarnaan (Khusus Tie Dye)</h2>
+  <p>Proyek tie dye pada pertemuan 11–15 memerlukan peralatan khusus untuk pewarnaan. Berikut alat-alat yang akan digunakan:</p>
+
+  <table>
+    <thead><tr><th>Alat</th><th>Fungsi</th><th>Spesifikasi</th><th>Alternatif</th></tr></thead>
+    <tbody>
+      <tr><td>Ember plastik</td><td>Wadah celup warna</td><td>Volume 5–10 liter, tahan kimia</td><td>Baskom besar</td></tr>
+      <tr><td>Panci stainless</td><td>Memaskan larutan pewarna</td><td>Tidak bereaksi dengan zat warna</td><td>Panci enamel (jangan aluminium)</td></tr>
+      <tr><td>Kompor portable</td><td>Memaskan larutan</td><td>Kompor gas mini</td><td>Kompor listrik</td></tr>
+      <tr><td>Sendok kayu</td><td>Mengaduk larutan</td><td>Panjang 30 cm</td><td>Sumpit bambu</td></tr>
+      <tr><td>Sarung tangan karet</td><td>Melindungi tangan dari pewarna</td><td>Latex atau nitrile</td><td>Plastik tebal</td></tr>
+      <tr><td>Masker</td><td>Melindungi dari uap pewarna</td><td>Masker karbon aktif</td><td>Masker kain 3 lapis</td></tr>
+      <tr><td>Celemek/apron</td><td>Melindungi pakaian</td><td>Plastik atau kain tebal</td><td>Kaos lama</td></tr>
+      <tr><td>Timbangan digital</td><td>Mengukur zat warna &amp; fiksatif</td><td>Akurasi 1 gram</td><td>Sendok takar</td></tr>
+      <tr><td>Termometer</td><td>Mengukur suhu larutan</td><td>0–100°C</td><td>Perkiraan (tidak disarankan)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Pewarnaan Aman</div>
+    <p>• Selalu gunakan <b>sarung tangan dan masker</b> saat menangani zat warna sintetis (reactive dye, direct dye).</p>
+    <p>• Untuk pewarna alam (daun jambu, kunyit, secang), risiko lebih rendah, tetapi tetap gunakan sarung tangan.</p>
+    <p>• Siapkan <b>area kerja terpisah</b> untuk pewarnaan — jangan di ruang kelas biasa.</p>
+    <p>• Buang limbah pewarna sesuai aturan — <b>jangan langsung ke saluran air</b> tanpa netralisasi.</p>
+  </div>
+
+  <!-- ===== 2.6 ===== -->
+  <h2>2.6 Alat Khusus Makrame Tali Katun</h2>
+  <p>Proyek makrame pada pertemuan 6–10 memerlukan peralatan yang relatif sederhana namun spesifik:</p>
+
+  <table>
+    <thead><tr><th>Alat</th><th>Fungsi</th><th>Spesifikasi Rekomendasi</th></tr></thead>
+    <tbody>
+      <tr><td>Tali katun (cotton cord)</td><td>Bahan utama makrame</td><td>Diameter 3–5 mm, twisted atau single strand</td></tr>
+      <tr><td>Papan makrame (macrame board)</td><td>Tempat menancapkan paku untuk menahan tali</td><td>Styrofoam tebal atau papan kayu + kain flanel</td></tr>
+      <tr><td>Paku/tusuk konde</td><td>Menancapkan tali ke papan</td><td>Paku payung atau tusuk konde kepala besar</td></tr>
+      <tr><td>Gunting tajam</td><td>Memotong tali</td><td>Gunting kain atau gunting serbaguna</td></tr>
+      <tr><td>Meteran pita</td><td>Mengukur panjang tali</td><td>150 cm</td></tr>
+      <tr><td>Sisir/brush</td><td>Mengurai serat tali untuk efek fringe</td><td>Sisir logam bergigi rapat</td></tr>
+      <tr><td>Lem tekstil (opsional)</td><td>Mengunci simpul akhir</td><td>Lem UHU atau lem khusus kain</td></tr>
+      <tr><td>Cincin kayu/logam</td><td>Penyangga gantungan</td><td>Diameter 10–30 cm</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-case">
+    <div class="box-title">📖 Studi Kasus 2: Memilih Tali Katun untuk Makrame</div>
+    <p>Siswa A membeli tali katun diameter 2 mm — terlalu kecil, simpul tidak terlihat jelas, produk rapuh. Siswa B membeli tali diameter 8 mm — terlalu besar, sulit disimpul, tangan cepat lelah. Siswa C membeli tali diameter <b>4 mm twisted cotton</b> — pas, simpul rapi, nyaman di tangan.</p>
+    <p><b>Pembelajaran:</b> Diameter tali mempengaruhi estetika, kekuatan, dan kenyamanan kerja. Untuk pemula, diameter 3–5 mm adalah pilihan ideal.</p>
+  </div>
+
+  <!-- ===== 2.7 ===== -->
+  <h2>2.7 Keselamatan dan Kesehatan Kerja (K3) dalam Penggunaan Alat</h2>
+  <p>K3 adalah aspek non-negosiable dalam pembelajaran prakarya. Setiap siswa wajib memahami dan menerapkan prinsip K3 sebelum menggunakan alat apa pun.</p>
+
+  <h3>2.7.1 Prinsip Dasar K3</h3>
+  <ol>
+    <li><b>Kenali alat sebelum menggunakan:</b> Baca instruksi, tanyakan guru, praktikkan dengan bimbingan.</li>
+    <li><b>Gunakan APD (Alat Pelindung Diri):</b> Sarung tangan, masker, celemek, kacamata pelindung (jika perlu).</li>
+    <li><b>Periksa kondisi alat:</b> Pastikan tidak rusak, tumpul, atau berkarat sebelum digunakan.</li>
+    <li><b>Gunakan alat sesuai fungsi:</b> Jangan memotong kawat dengan gunting kain, jangan menggunakan jarum untuk mengungkit.</li>
+    <li><b>Simpan alat dengan benar:</b> Setelah digunakan, bersihkan dan simpan di tempat khusus.</li>
+    <li><b>Laporkan kerusakan:</b> Jika alat rusak, segera laporkan ke guru — jangan继续使用.</li>
+  </ol>
+
+  <h3>2.7.2 APD yang Diperlukan per Kegiatan</h3>
+  <table>
+    <thead><tr><th>Kegiatan</th><th>APD Wajib</th><th>APD Anjuran</th></tr></thead>
+    <tbody>
+      <tr><td>Pemotongan kain</td><td>—</td><td>Sarung tangan kain (opsional)</td></tr>
+      <tr><td>Penjahitan manual</td><td>Thimble</td><td>—</td></tr>
+      <tr><td>Pewarnaan tie dye</td><td>Sarung tangan, masker, celemek</td><td>Kacamata pelindung</td></tr>
+      <tr><td>Pemanasan larutan</td><td>Sarung tangan tahan panas</td><td>Celemek, kacamata</td></tr>
+      <tr><td>Penggunaan mesin jahit</td><td>—</td><td>Pelindung jari, kacamata</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-warn">
+    <div class="box-title">⚠️ Prosedur Darurat</div>
+    <p>• <b>Luka iris/tersayat:</b> Cuci dengan air mengalir, beri antiseptik, tutup dengan plester. Jika dalam, segera ke UKS.</p>
+    <p>• <b>Terpapar pewarna:</b> Cuci dengan air sabun selama 15 menit. Jika masuk mata, bilas dengan air mengalir 15 menit dan ke UKS.</p>
+    <p>• <b>Terhirup uap pewarna:</b> Pindahkan ke udara segar, beri minum air hangat. Jika sesak, segera ke UKS.</p>
+    <p>• <b>Kebakaran kecil:</b> Gunakan APAR atau selimut api. Jangan gunakan air untuk api listrik/kimia.</p>
+  </div>
+
+  <!-- ===== 2.8 ===== -->
+  <h2>2.8 Perawatan dan Penyimpanan Alat</h2>
+  <p>Alat yang dirawat dengan baik akan awet, aman, dan selalu siap digunakan. Berikut panduan perawatan dasar:</p>
+
+  <table>
+    <thead><tr><th>Jenis Alat</th><th>Perawatan</th><th>Penyimpanan</th></tr></thead>
+    <tbody>
+      <tr><td>Gunting &amp; cutter</td><td>Bersihkan setelah pakai, asah berkala, beri minyak pelumas</td><td>Simpan dalam sarung/holster, di tempat kering</td></tr>
+      <tr><td>Jarum</td><td>Cuci dengan alkohol setelah pakai, cek ujung apakah bengkok</td><td>Simpan di bantal jarum atau kotak magnetik</td></tr>
+      <tr><td>Meteran pita</td><td>Lap dengan kain kering, jangan ditarik berlebihan</td><td>Gulung rapi, simpan di kotak</td></tr>
+      <tr><td>Ember &amp; panci pewarna</td><td>Cuci bersih setelah pakai, rendam dengan cuka jika ada noda</td><td>Simpan terbalik agar tidak berdebu</td></tr>
+      <tr><td>Papan makrame</td><td>Cabut semua paku, lap permukaan</td><td>Simpan datar atau digantung</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Merawat Alat</div>
+    <p>• Buat <b>jadwal perawatan</b> — misalnya setiap akhir pertemuan, semua alat dibersihkan bersama-sama.</p>
+    <p>• Beri <b>label nama</b> pada alat pribadi (gunting, jarum) agar tidak tertukar.</p>
+    <p>• Simpan <b>catatan kondisi alat</b> — jika ada yang rusak, segera laporkan.</p>
+    <p>• Jangan menyimpan alat di tempat lembap — akan berkarat.</p>
+  </div>
+
+  <!-- ===== 2.9 ===== -->
+  <h2>2.9 Landasan Teori: Ergonomi dan Taksonomi Psikomotorik</h2>
+
+  <h3>2.9.1 Teori Ergonomi (Sanders & McCormick)</h3>
+  <p>Ergonomi adalah ilmu yang mempelajari kesesuaian antara manusia dengan alat dan lingkungan kerjanya. Dalam konteks kerajinan tekstil, ergonomi berarti:</p>
+  <ul>
+    <li><b>Alat yang nyaman digenggam:</b> Pegangan gunting harus pas dengan ukuran tangan siswa.</li>
+    <li><b>Posisi kerja yang benar:</b> Duduk tegak, jarak mata ke objek 30–40 cm, pencahayaan cukup.</li>
+    <li><b>Pengurangan kelelahan:</b> Alat yang tajam mengurangi tenaga yang dibutuhkan, sehingga tangan tidak cepat lelah.</li>
+  </ul>
+
+  <h3>2.9.2 Taksonomi Psikomotorik (Dave, 1970)</h3>
+  <p>Dave mengidentifikasi lima tingkat keterampilan psikomotorik:</p>
+  <ol>
+    <li><b>Imitation (Meniru):</b> Siswa meniru cara guru menggunakan alat.</li>
+    <li><b>Manipulation (Manipulasi):</b> Siswa menggunakan alat dengan panduan instruksi.</li>
+    <li><b>Precision (Presisi):</b> Siswa menggunakan alat dengan akurat tanpa bantuan.</li>
+    <li><b>Articulation (Artikulasi):</b> Siswa mengombinasikan beberapa alat secara terkoordinasi.</li>
+    <li><b>Naturalization (Naturalisasi):</b> Penggunaan alat menjadi otomatis, seperti refleks.</li>
+  </ol>
+  <p>Dalam 16 pertemuan ini, siswa akan bergerak dari tingkat <i>imitation</i> (pertemuan 1–4) menuju <i>precision</i> (pertemuan 5–15) dan diharapkan mencapai <i>articulation</i> pada proyek akhir.</p>
+
+  <div class="box box-ref">
+    <div class="box-title">📚 Referensi Teoretis</div>
+    <p>Dave, R. H. (1970). <i>Psychomotor Levels</i>. In R. J. Armstrong (Ed.), Developing and Writing Behavioral Objectives. Tucson: Educational Innovators Press.</p>
+    <p>Departemen K3 Indonesia. (2021). <i>Pedoman Keselamatan Kerja di Sekolah</i>. Jakarta: Kemendikbud.</p>
+    <p>Sanders, M. S., & McCormick, E. J. (1993). <i>Human Factors in Engineering and Design</i> (7th ed.). New York: McGraw-Hill.</p>
+    <p>Wibowo, A. P. (2020). <i>Kerajinan Tangan dan Kewirausahaan</i>. Bandung: Yrama Widya.</p>
+  </div>
+
+  <!-- ===== KESIMPULAN ===== -->
+  <h2>Kesimpulan</h2>
+  <p>Alat pembuatan produk kerajinan tekstil mencakup berbagai kategori: alat ukur & tanda, alat potong, alat jahit & sambung, alat pewarnaan, dan alat khusus seperti untuk makrame dan tie dye. Pemilihan alat yang tepat, penggunaan yang aman sesuai K3, serta perawatan yang baik adalah keterampilan fundamental yang harus dikuasai siswa sebelum memasuki tahap produksi.</p>
+  <p>Pemahaman ergonomi dan taksonomi psikomotorik membantu guru merancang pembelajaran yang bertahap, dari meniru hingga mahir. Dengan penguasaan alat yang baik, siswa tidak hanya menjadi pengrajin yang terampil, tetapi juga <b>pekerja yang aman, efisien, dan bertanggung jawab</b>.</p>
+
+  <!-- ===== DAFTAR PUSTAKA ===== -->
+  <h2>📚 Daftar Pustaka</h2>
+  <ol>
+    <li>Dave, R. H. (1970). <i>Psychomotor Levels</i>. In R. J. Armstrong (Ed.), Developing and Writing Behavioral Objectives. Tucson: Educational Innovators Press.</li>
+    <li>Departemen K3 Indonesia. (2021). <i>Pedoman Keselamatan Kerja di Sekolah</i>. Jakarta: Kemendikbud.</li>
+    <li>Sanders, M. S., & McCormick, E. J. (1993). <i>Human Factors in Engineering and Design</i> (7th ed.). New York: McGraw-Hill.</li>
+    <li>Theresia, S. (2018). <i>Teknik Kerajinan Tekstil</i>. Jakarta: Direktorat Pembinaan SMK.</li>
+    <li>Wibowo, A. P. (2020). <i>Kerajinan Tangan dan Kewirausahaan</i>. Bandung: Yrama Widya.</li>
+  </ol>
+
+</div>
+
+<!-- ===== NAV ANTAR PERTEMUAN ===== -->
+<div class="ch-nav">
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="1.html">← Pertemuan 1: Ruang Lingkup Tekstil</a>
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-gold" href="3.html">Pertemuan 3: Fungsi dan Manfaat Kerajinan Tekstil →</a>
+</div>
+
+<!-- ============================================================
+     UJI FORMATIF
+============================================================ -->
+<div class="test-section" id="ujian">
+  <div class="test-inner">
+    <h2>📋 Uji Formatif Pertemuan 2</h2>
+    <p class="test-sub">Alat Pembuatan Produk Kerajinan Tekstil<br>10 PG (skor 10/soal) + 5 Essay (skor 20/soal) = <b>200 poin</b></p>
+
+    <form id="formUjian" action="https://formsubmit.co/oktavianimelsa26@gmail.com" method="POST">
+      <!-- formSubmit config -->
+      <input type="hidden" name="_subject" value="📩 Hasil Uji Formatif Pertemuan 2 — Prakarya Kelas 9">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" id="nextUrl">
+
+      <!-- DATA SISWA -->
+      <div class="test-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="grid2">
+          <div class="field">
+            <label>Nama Lengkap <span class="req-star">*</span></label>
+            <input type="text" name="Nama" id="nama" required placeholder="Contoh: Ahmad Fauzi">
+          </div>
+          <div class="field">
+            <label>NIS / NISN <span class="req-star">*</span></label>
+            <input type="text" name="NIS" id="nis" required placeholder="Contoh: 2024091234">
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Kelas <span class="req-star">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">— Pilih Kelas —</option>
+              <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+              <option>IX-D</option><option>IX-E</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Semester <span class="req-star">*</span></label>
+            <select name="Semester" required>
+              <option value="">— Pilih Semester —</option>
+              <option>Ganjil</option><option>Genap</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>📅 Tanggal Ujian <span class="req-star">*</span></label>
+            <input type="date" name="Tanggal" required>
+          </div>
+          <div class="field">
+            <label>Institusi</label>
+            <input type="text" name="Institusi" value="SMP IT ABI Center" readonly style="background:#f5f5f5">
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <div class="test-card">
+        <h3>📋 Bagian A – Pilihan Ganda (10 Soal × 10 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Pilih <b>satu</b> jawaban paling tepat untuk setiap soal.</p>
+
+        <div class="q-item"><p><span class="q-num">1.</span> Alat yang digunakan untuk mengukur lingkar tubuh dan panjang kain adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg1" value="a" required> a. Mistar besi</label>
+            <label><input type="radio" name="pg1" value="b"> b. Meteran pita</label>
+            <label><input type="radio" name="pg1" value="c"> c. Penggaris siku</label>
+            <label><input type="radio" name="pg1" value="d"> d. Jangka sorong</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">2.</span> Gunting kain sebaiknya TIDAK digunakan untuk memotong kertas karena...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg2" value="a" required> a. Kertas akan robek</label>
+            <label><input type="radio" name="pg2" value="b"> b. Mata gunting akan tumpul</label>
+            <label><input type="radio" name="pg2" value="c"> c. Kertas akan menempel di gunting</label>
+            <label><input type="radio" name="pg2" value="d"> d. Gunting akan berkarat</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">3.</span> Alat yang digunakan untuk membuat tepi kain bergerigi agar tidak mudah urai disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg3" value="a" required> a. Gunting lurus</label>
+            <label><input type="radio" name="pg3" value="b"> b. Gunting zig-zag (pinking shears)</label>
+            <label><input type="radio" name="pg3" value="c"> c. Cutter</label>
+            <label><input type="radio" name="pg3" value="d"> d. Pisau rol</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">4.</span> Dalam proyek tie dye, alat yang berfungsi melindungi tangan dari pewarna adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg4" value="a" required> a. Celemek</label>
+            <label><input type="radio" name="pg4" value="b"> b. Masker</label>
+            <label><input type="radio" name="pg4" value="c"> c. Sarung tangan karet</label>
+            <label><input type="radio" name="pg4" value="d"> d. Kacamata pelindung</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">5.</span> Diameter tali katun yang ideal untuk pemula dalam membuat makrame adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg5" value="a" required> a. 1–2 mm</label>
+            <label><input type="radio" name="pg5" value="b"> b. 3–5 mm</label>
+            <label><input type="radio" name="pg5" value="c"> c. 8–10 mm</label>
+            <label><input type="radio" name="pg5" value="d"> d. 15–20 mm</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">6.</span> Menurut taksonomi psikomotorik Dave, tingkat di mana siswa dapat menggunakan alat secara akurat tanpa bantuan disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg6" value="a" required> a. Imitation</label>
+            <label><input type="radio" name="pg6" value="b"> b. Manipulation</label>
+            <label><input type="radio" name="pg6" value="c"> c. Precision</label>
+            <label><input type="radio" name="pg6" value="d"> d. Naturalization</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">7.</span> APD (Alat Pelindung Diri) yang wajib digunakan saat melakukan pewarnaan tie dye adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg7" value="a" required> a. Hanya sarung tangan</label>
+            <label><input type="radio" name="pg7" value="b"> b. Sarung tangan, masker, dan celemek</label>
+            <label><input type="radio" name="pg7" value="c"> c. Hanya masker</label>
+            <label><input type="radio" name="pg7" value="d"> d. Tidak perlu APD</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">8.</span> Alat yang digunakan untuk mengurai serat tali makrame agar menghasilkan efek fringe adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg8" value="a" required> a. Gunting</label>
+            <label><input type="radio" name="pg8" value="b"> b. Sisir/brush</label>
+            <label><input type="radio" name="pg8" value="c"> c. Jarum</label>
+            <label><input type="radio" name="pg8" value="d"> d. Pemuka jahitan</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">9.</span> Prinsip K3 yang menyatakan bahwa alat harus digunakan sesuai fungsinya berarti...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg9" value="a" required> a. Boleh menggunakan alat apa saja untuk tugas apa saja</label>
+            <label><input type="radio" name="pg9" value="b"> b. Setiap alat memiliki fungsi spesifik dan tidak boleh disalahgunakan</label>
+            <label><input type="radio" name="pg9" value="c"> c. Alat yang mahal pasti lebih baik</label>
+            <label><input type="radio" name="pg9" value="d"> d. Alat bisa dipinjam tanpa izin</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">10.</span> Cara merawat gunting kain agar awet adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg10" value="a" required> a. Simpan di tempat lembap</label>
+            <label><input type="radio" name="pg10" value="b"> b. Gunakan untuk memotong kertas</label>
+            <label><input type="radio" name="pg10" value="c"> c. Bersihkan setelah pakai, asah berkala, simpan di tempat kering</label>
+            <label><input type="radio" name="pg10" value="d"> d. Rendam dalam air setiap hari</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B: ESSAY -->
+      <div class="test-card">
+        <h3>✍️ Bagian B – Essay (5 Soal × 20 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Jawab dengan lengkap, jelas, dan gunakan bahasa sendiri.</p>
+
+        <div class="q-item">
+          <p><span class="q-num">1.</span> Jelaskan klasifikasi alat pembuatan produk kerajinan tekstil berdasarkan fungsi! Berikan minimal 3 contoh alat untuk setiap kategori beserta fungsinya!</p>
+          <textarea name="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">2.</span> Bandingkan karakteristik dan penggunaan gunting kain, gunting zig-zag, dan cutter! Kapan masing-masing alat tersebut paling tepat digunakan?</p>
+          <textarea name="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">3.</span> Analisis pentingnya penerapan K3 dalam penggunaan alat kerajinan tekstil! Berikan contoh konkret kecelakaan yang bisa terjadi jika K3 diabaikan dan cara mencegahnya!</p>
+          <textarea name="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">4.</span> Jelaskan bagaimana teori ergonomi dan taksonomi psikomotorik Dave relevan dengan pembelajaran penggunaan alat kerajinan tekstil di SMP! Berikan contoh penerapannya!</p>
+          <textarea name="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">5.</span> Rancang sebuah prosedur perawatan dan penyimpanan alat kerajinan tekstil yang akan digunakan dalam proyek makrame dan tie dye! Jelaskan mengapa setiap langkah perawatan tersebut penting!</p>
+          <textarea name="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+      </div>
+
+      <!-- SKOR -->
+      <div class="score-box">
+        <div class="big" id="skorTotal">0</div>
+        <div class="detail" id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100</div>
+        <div class="detail" style="margin-top:.5rem;font-size:.85rem">Skor maksimal: 200 poin</div>
+      </div>
+
+      <div class="form-msg" id="formMsg"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="test-btns">
+        <button type="submit" class="btn btn-gold" id="btnKirim">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+        <button type="button" class="btn btn-blue" onclick="hitungSkor()">📊 Hitung Skor PG</button>
+        <button type="button" class="btn btn-green" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+        <button type="button" class="btn btn-amber" onclick="unduhSkor()">📄 Unduh Skor Saja</button>
+        <button type="button" class="btn btn-red" onclick="resetForm()">🔄 Mulai Ulang</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:var(--navy);color:#b9c6d6;text-align:center;padding:2rem 1.2rem;font-size:.9rem">
+  © 2026 Melsa Oktaviani, S.Pd., Gr. — SMP IT ABI Center<br>
+  📧 <a href="mailto:oktavianimelsa26@gmail.com" style="color:var(--gold)">oktavianimelsa26@gmail.com</a> |
+  <a href="index.html" style="color:var(--gold)">Beranda</a> |
+  <a href="respon-pembaca.html" target="_blank" style="color:var(--gold)">Respon Pembaca</a>
+  <p style="font-style:italic;margin-top:.8rem;color:#8fa3b8">"Alat yang tepat di tangan yang terampil menghasilkan karya yang abadi."</p>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT: SKORING, PDF, FORM
+============================================================ -->
+<script>
+// Kunci jawaban PG
+const kunci = {pg1:'b',pg2:'b',pg3:'b',pg4:'c',pg5:'b',pg6:'c',pg7:'b',pg8:'b',pg9:'b',pg10:'c'};
+
+function hitungSkor(){
+  let skorA = 0;
+  for(let i=1;i<=10;i++){
+    const sel = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(sel && sel.value === kunci['pg'+i]) skorA += 10;
+  }
+  let skorB = 0;
+  const total = skorA + skorB;
+  document.getElementById('skorTotal').textContent = total;
+  document.getElementById('skorDetail').textContent =
+    `Bagian A (PG): ${skorA}/100 | Bagian B (Essay): ${skorB}/100 (dinilai guru)`;
+  return total;
+}
+
+function resetForm(){
+  if(!confirm('Yakin ingin mengosongkan semua jawaban?')) return;
+  document.getElementById('formUjian').reset();
+  document.getElementById('skorTotal').textContent = '0';
+  document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): 0/100';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  const total = hitungSkor();
+  const nama = document.getElementById('nama').value || '(Belum diisi)';
+  const nis  = document.getElementById('nis').value  || '(Belum diisi)';
+  const kelas= document.getElementById('kelas').value|| '(Belum diisi)';
+  const blob = new Blob([
+    `HASIL UJI FORMATIF — PERTEMUAN 2\n` +
+    `Prakarya Kelas 9: Alat Pembuatan Produk Kerajinan Tekstil\n` +
+    `============================================\n` +
+    `Nama    : ${nama}\n` +
+    `NIS     : ${nis}\n` +
+    `Kelas   : ${kelas}\n` +
+    `Tanggal : ${new Date().toLocaleDateString('id-ID')}\n` +
+    `--------------------------------------------\n` +
+    `Skor PG (Bagian A)    : ${total}/100\n` +
+    `Skor Essay (Bagian B) : Dinilai guru\n` +
+    `Total                 : ${total} + essay\n` +
+    `============================================\n` +
+    `Catatan: Skor essay akan dinilai oleh Ibu Melsa Oktaviani, S.Pd., Gr.\n`
+  ], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `Skor_Uji_Formatif_Pertemuan2_${nama.replace(/\s+/g,'_')}.txt`;
+  a.click();
+}
+
+document.getElementById('formUjian').addEventListener('submit', function(e){
+  document.getElementById('nextUrl').value = location.href;
+
+  let pgLengkap = true;
+  for(let i=1;i<=10;i++){
+    if(!document.querySelector(`input[name="pg${i}"]:checked`)){pgLengkap=false;break;}
+  }
+  if(!pgLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 10 soal pilihan ganda terlebih dahulu!');
+    return;
+  }
+  let essayLengkap = true;
+  for(let i=1;i<=5;i++){
+    const ta = document.querySelector(`textarea[name="essay${i}"]`);
+    if(!ta || ta.value.trim().length < 10){essayLengkap=false;break;}
+  }
+  if(!essayLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon isi semua 5 soal essay dengan jawaban yang memadai (min. 10 karakter)!');
+    return;
+  }
+  hitungSkor();
+  const skorInput = document.createElement('input');
+  skorInput.type = 'hidden';
+  skorInput.name = 'Skor_PG_Otomatis';
+  skorInput.value = document.getElementById('skorTotal').textContent + ' / 100 (PG)';
+  this.appendChild(skorInput);
+});
+</script>
+
+</body>
+</html>

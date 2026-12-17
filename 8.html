@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian Tengah Semester — Prakarya Kelas 9</title>
+<meta name="description" content="Ujian Tengah Semester Prakarya Kelas 9: Materi Pertemuan 1-7 (Bab 1-2) — Melsa Oktaviani, S.Pd., Gr.">
+<style>
+  :root{--navy:#12263f;--navy2:#1d3557;--gold:#e8a33d;--terra:#c96f4a;--cream:#faf6ef;--ink:#2b2b2b;--line:#e3ddd2;--green:#2e7d32;--blue:#1565c0;--red:#b71c1c;--amber:#f9a825}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--navy2)}
+  header{position:sticky;top:0;z-index:100;background:var(--navy);box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.2rem;flex-wrap:wrap;gap:.5rem}
+  nav .brand{color:#fff;font-weight:700}
+  nav .brand span{color:var(--gold)}
+  nav ul{display:flex;list-style:none;gap:1rem;flex-wrap:wrap}
+  nav ul a{color:#dfe7f0;text-decoration:none;font-size:.9rem}
+  nav ul a:hover{color:var(--gold)}
+  .ch-hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 55%,#2a4a6b);color:#fff;padding:3.5rem 1.2rem 2.5rem;text-align:center}
+  .ch-hero .badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:.3rem 1rem;border-radius:20px;font-size:.85rem;margin-bottom:1rem}
+  .ch-hero h1{font-size:2rem;line-height:1.3;max-width:800px;margin:0 auto .8rem}
+  .ch-hero p{max-width:700px;margin:0 auto 1.5rem;color:#cfd9e6;font-size:1rem}
+  .ch-hero .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#f0b858}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-amber{background:var(--amber);color:#333}
+  .content{max-width:900px;margin:auto;padding:2.5rem 1.2rem}
+  .test-section{background:var(--navy);color:#fff;padding:3rem 1.2rem}
+  .test-inner{max-width:900px;margin:auto}
+  .test-inner h2{color:var(--gold);font-size:1.6rem;text-align:center;margin-bottom:.4rem}
+  .test-inner .test-sub{text-align:center;color:#b9c6d6;margin-bottom:2rem;font-size:.95rem}
+  .test-card{background:#fff;color:var(--ink);border-radius:12px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+  .test-card h3{color:var(--navy);margin-bottom:1rem;font-size:1.1rem}
+  .field{margin-bottom:1rem}
+  .field label{display:block;font-weight:600;margin-bottom:.3rem;font-size:.9rem}
+  .field input,.field select,.field textarea{width:100%;padding:.6rem .8rem;border:2px solid var(--line);border-radius:6px;font-size:.95rem;font-family:inherit;transition:.2s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);outline:none}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .q-item{padding:1rem;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem;background:#fafafa}
+  .q-item .q-num{font-weight:700;color:var(--navy2)}
+  .q-item .opts{margin-top:.6rem}
+  .q-item .opts label{display:block;padding:.35rem .6rem;border-radius:5px;cursor:pointer;font-size:.92rem;transition:.15s}
+  .q-item .opts label:hover{background:#f0e6d6}
+  .q-item .opts input{margin-right:.5rem}
+  .score-box{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;border-radius:12px;padding:1.5rem;text-align:center;margin:1.5rem 0}
+  .score-box .big{font-size:3rem;font-weight:800;color:var(--gold)}
+  .score-box .detail{font-size:.9rem;color:#b9c6d6;margin-top:.4rem}
+  .test-btns{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}
+  .test-btns .btn{font-size:.88rem;padding:.6rem 1.2rem}
+  .req-star{color:var(--red)}
+  .matching-item{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:.8rem;padding:.8rem;background:#f5f5f5;border-radius:6px}
+  .matching-item select{width:100%;padding:.5rem;border:2px solid var(--line);border-radius:6px}
+  @media(max-width:700px){
+    .grid2{grid-template-columns:1fr}
+    .ch-hero h1{font-size:1.5rem}
+    .test-btns{flex-direction:column;align-items:center}
+    .matching-item{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav>
+    <div class="brand">🧵 Prakarya <span>Kelas 9</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="ch-hero">
+  <span class="badge">Ujian Tengah Semester</span>
+  <h1>Ujian Tengah Semester (UTS)</h1>
+  <p>Materi: Pertemuan 1-7 (Bab 1-2) — Ruang Lingkup Tekstil, Alat, Fungsi & Manfaat, Jurnal Visual, Referensi & Pengolahan Bahan, Desain & Produksi Makrame</p>
+  <div class="btns">
+    <a class="btn btn-outline" href="7.html">← Pertemuan 7</a>
+    <a class="btn btn-gold" href="#ujian">Mulai Ujian</a>
+    <a class="btn btn-outline" href="9.html">Pertemuan Berikutnya →</a>
+  </div>
+</div>
+
+<!-- ===== UJIAN ===== -->
+<div class="test-section" id="ujian">
+  <div class="test-inner">
+    <h2>📋 Ujian Tengah Semester</h2>
+    <p class="test-sub">Prakarya Kelas 9 — Materi Pertemuan 1-7<br>20 PG + 10 PG Kompleks + 5 Benar/Salah + 5 Menjodohkan = <b>40 soal</b></p>
+
+    <form id="formUjian" action="https://formsubmit.co/oktavianimelsa26@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="📩 Hasil UTS — Prakarya Kelas 9">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" id="nextUrl">
+
+      <!-- DATA SISWA -->
+      <div class="test-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="grid2">
+          <div class="field">
+            <label>Nama Lengkap <span class="req-star">*</span></label>
+            <input type="text" name="Nama" id="nama" required placeholder="Contoh: Ahmad Fauzi">
+          </div>
+          <div class="field">
+            <label>NIS / NISN <span class="req-star">*</span></label>
+            <input type="text" name="NIS" id="nis" required placeholder="Contoh: 2024091234">
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Kelas <span class="req-star">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">— Pilih Kelas —</option>
+              <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+              <option>IX-D</option><option>IX-E</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Semester <span class="req-star">*</span></label>
+            <select name="Semester" required>
+              <option value="">— Pilih Semester —</option>
+              <option>Ganjil</option><option>Genap</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>📅 Tanggal Ujian <span class="req-star">*</span></label>
+            <input type="date" name="Tanggal" required>
+          </div>
+          <div class="field">
+            <label>Institusi</label>
+            <input type="text" name="Institusi" value="SMP IT ABI Center" readonly style="background:#f5f5f5">
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA (20 soal) -->
+      <div class="test-card">
+        <h3>📋 Bagian A – Pilihan Ganda (20 Soal × 2 poin = 40 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Pilih <b>satu</b> jawaban paling tepat untuk setiap soal.</p>
+
+        <div class="q-item"><p><span class="q-num">1.</span> Secara etimologis, kata "tekstil" berasal dari bahasa Latin <i>texere</i> yang berarti...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg1" value="a" required> a. Menganyam</label>
+            <label><input type="radio" name="pg1" value="b"> b. Menenun</label>
+            <label><input type="radio" name="pg1" value="c"> c. Mewarnai</label>
+            <label><input type="radio" name="pg1" value="d"> d. Memotong</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">2.</span> Berikut ini yang termasuk serat alam nabati (selulosa) adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg2" value="a" required> a. Wol dan Sutera</label>
+            <label><input type="radio" name="pg2" value="b"> b. Polyester dan Nylon</label>
+            <label><input type="radio" name="pg2" value="c"> c. Kapas dan Rami</label>
+            <label><input type="radio" name="pg2" value="d"> d. Rayon dan Spandex</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">3.</span> Teknik pembuatan tekstil yang menyilangkan benang lungsi dan pakan disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg3" value="a" required> a. Rajut (Knitting)</label>
+            <label><input type="radio" name="pg3" value="b"> b. Non-woven</label>
+            <label><input type="radio" name="pg3" value="c"> c. Tenun (Woven)</label>
+            <label><input type="radio" name="pg3" value="d"> d. Felt</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">4.</span> Alat yang digunakan untuk mengukur lingkar tubuh dan panjang kain adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg4" value="a" required> a. Mistar besi</label>
+            <label><input type="radio" name="pg4" value="b"> b. Meteran pita</label>
+            <label><input type="radio" name="pg4" value="c"> c. Penggaris siku</label>
+            <label><input type="radio" name="pg4" value="d"> d. Jangka sorong</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">5.</span> Gunting kain sebaiknya TIDAK digunakan untuk memotong kertas karena...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg5" value="a" required> a. Kertas akan robek</label>
+            <label><input type="radio" name="pg5" value="b"> b. Mata gunting akan tumpul</label>
+            <label><input type="radio" name="pg5" value="c"> c. Kertas akan menempel di gunting</label>
+            <label><input type="radio" name="pg5" value="d"> d. Gunting akan berkarat</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">6.</span> Dalam proyek tie dye, alat yang berfungsi melindungi tangan dari pewarna adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg6" value="a" required> a. Celemek</label>
+            <label><input type="radio" name="pg6" value="b"> b. Masker</label>
+            <label><input type="radio" name="pg6" value="c"> c. Sarung tangan karet</label>
+            <label><input type="radio" name="pg6" value="d"> d. Kacamata pelindung</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">7.</span> Batik diakui UNESCO sebagai Warisan Budaya Takbenda pada tanggal...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg7" value="a" required> a. 2 Oktober 2008</label>
+            <label><input type="radio" name="pg7" value="b"> b. 2 Oktober 2009</label>
+            <label><input type="radio" name="pg7" value="c"> c. 17 Agustus 2009</label>
+            <label><input type="radio" name="pg7" value="d"> d. 21 April 2010</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">8.</span> Kerajinan tekstil yang menggunakan teknik menyisipkan benang emas atau perak ke dalam kain disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg8" value="a" required> a. Batik</label>
+            <label><input type="radio" name="pg8" value="b"> b. Sasirangan</label>
+            <label><input type="radio" name="pg8" value="c"> c. Songket</label>
+            <label><input type="radio" name="pg8" value="d"> d. Gringsing</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">9.</span> Ulos adalah kerajinan tekstil tradisional dari daerah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg9" value="a" required> a. Jawa Tengah</label>
+            <label><input type="radio" name="pg9" value="b"> b. Sumatera Utara (Batak)</label>
+            <label><input type="radio" name="pg9" value="c"> c. Kalimantan Selatan</label>
+            <label><input type="radio" name="pg9" value="d"> d. Bali</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">10.</span> Jurnal visual adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg10" value="a" required> a. Buku yang hanya berisi gambar</label>
+            <label><input type="radio" name="pg10" value="b"> b. Buku catatan yang memadukan elemen visual dan teks untuk mendokumentasikan proses belajar</label>
+            <label><input type="radio" name="pg10" value="c"> c. Buku foto saja</label>
+            <label><input type="radio" name="pg10" value="d"> d. Buku tulis biasa tanpa gambar</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">11.</span> Teknik membuat diagram radial untuk menghubungkan konsep disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg11" value="a" required> a. Kolase</label>
+            <label><input type="radio" name="pg11" value="b"> b. Mind mapping</label>
+            <label><input type="radio" name="pg11" value="c"> c. Lettering</label>
+            <label><input type="radio" name="pg11" value="d"> d. Sketsa</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">12.</span> Dalam konteks kerajinan, "referensi" berarti...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg12" value="a" required> a. Menyalin karya orang lain secara utuh</label>
+            <label><input type="radio" name="pg12" value="b"> b. Sumber acuan untuk inspirasi dan pedoman dalam merancang produk</label>
+            <label><input type="radio" name="pg12" value="c"> c. Buku teks pelajaran saja</label>
+            <label><input type="radio" name="pg12" value="d"> d. Gambar dari internet tanpa tujuan</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">13.</span> Tahap pertama dalam pengolahan bahan alam menjadi bahan siap pakai untuk kerajinan adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg13" value="a" required> a. Pemintalan</label>
+            <label><input type="radio" name="pg13" value="b"> b. Panen / Pengumpulan</label>
+            <label><input type="radio" name="pg13" value="c"> c. Pewarnaan</label>
+            <label><input type="radio" name="pg13" value="d"> d. Penggulungan</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">14.</span> Kata "makrame" berasal dari bahasa Arab "miqrama" yang berarti...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg14" value="a" required> a. Tali kuat</label>
+            <label><input type="radio" name="pg14" value="b"> b. Sulaman berenda / kain berenda</label>
+            <label><input type="radio" name="pg14" value="c"> c. Simpul indah</label>
+            <label><input type="radio" name="pg14" value="d"> d. Hiasan dinding</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">15.</span> Jenis tali katun yang paling cocok untuk pemula dalam membuat makrame adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg15" value="a" required> a. Single strand 2mm</label>
+            <label><input type="radio" name="pg15" value="b"> b. Twisted cotton 4mm</label>
+            <label><input type="radio" name="pg15" value="c"> c. Twisted cotton 10mm</label>
+            <label><input type="radio" name="pg15" value="d"> d. Nylon 4mm</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">16.</span> Tahap yang harus dilakukan setelah mendapatkan referensi dan sebelum memotong tali adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg16" value="a" required> a. Langsung menyimpul</label>
+            <label><input type="radio" name="pg16" value="b"> b. Membuat sketsa dan blueprint</label>
+            <label><input type="radio" name="pg16" value="c"> c. Membeli alat baru</label>
+            <label><input type="radio" name="pg16" value="d"> d. Mengecat tali</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">17.</span> Simpul dasar yang digunakan untuk menambatkan tali ke ring kayu atau dowel disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg17" value="a" required> a. Lark's Head Knot</label>
+            <label><input type="radio" name="pg17" value="b"> b. Square Knot</label>
+            <label><input type="radio" name="pg17" value="c"> c. Half Knot</label>
+            <label><input type="radio" name="pg17" value="d"> d. Gathering Knot</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">18.</span> Simpul yang menghasilkan pola spiral jika diulang terus-menerus ke satu arah adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg18" value="a" required> a. Square Knot</label>
+            <label><input type="radio" name="pg18" value="b"> b. Half Knot</label>
+            <label><input type="radio" name="pg18" value="c"> c. Lark's Head Knot</label>
+            <label><input type="radio" name="pg18" value="d"> d. Overhand Knot</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">19.</span> Berapa helai tali yang dibutuhkan untuk membuat satu buah Square Knot?</p>
+          <div class="opts">
+            <label><input type="radio" name="pg19" value="a" required> a. 2 helai</label>
+            <label><input type="radio" name="pg19" value="b"> b. 3 helai</label>
+            <label><input type="radio" name="pg19" value="c"> c. 4 helai</label>
+            <label><input type="radio" name="pg19" value="d"> d. 6 helai</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">20.</span> Simpul yang digunakan untuk mengikat erat sekelompok tali di bagian bawah sebagai pengunci fringe adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg20" value="a" required> a. Square Knot</label>
+            <label><input type="radio" name="pg20" value="b"> b. Half Knot</label>
+            <label><input type="radio" name="pg20" value="c"> c. Gathering / Wrapping Knot</label>
+            <label><input type="radio" name="pg20" value="d"> d. Overhand Knot</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B: PILIHAN GANDA KOMPLEKS (10 soal) -->
+      <div class="test-card">
+        <h3>📋 Bagian B – Pilihan Ganda Kompleks (10 Soal × 3 poin = 30 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Pilih <b>lebih dari satu</b> jawaban yang benar untuk setiap soal.</p>
+
+        <div class="q-item"><p><span class="q-num">21.</span> Manakah yang termasuk serat alam? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk21" value="a"> a. Kapas</label>
+            <label><input type="checkbox" name="pgk21" value="b"> b. Polyester</label>
+            <label><input type="checkbox" name="pgk21" value="c"> c. Sutera</label>
+            <label><input type="checkbox" name="pgk21" value="d"> d. Wol</label>
+            <label><input type="checkbox" name="pgk21" value="e"> e. Nylon</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">22.</span> Manakah yang termasuk fungsi kerajinan tekstil? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk22" value="a"> a. Fungsi praktis</label>
+            <label><input type="checkbox" name="pgk22" value="b"> b. Fungsi estetis</label>
+            <label><input type="checkbox" name="pgk22" value="c"> c. Fungsi simbolis</label>
+            <label><input type="checkbox" name="pgk22" value="d"> d. Fungsi merusak lingkungan</label>
+            <label><input type="checkbox" name="pgk22" value="e"> e. Fungsi ekonomis</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">23.</span> Manakah yang termasuk alat ukur dalam kerajinan tekstil? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk23" value="a"> a. Mistar</label>
+            <label><input type="checkbox" name="pgk23" value="b"> b. Gunting</label>
+            <label><input type="checkbox" name="pgk23" value="c"> c. Meteran pita</label>
+            <label><input type="checkbox" name="pgk23" value="d"> d. Kapur jahit</label>
+            <label><input type="checkbox" name="pgk23" value="e"> e. Jarum</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">24.</span> Manakah yang termasuk kerajinan tekstil Nusantara? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk24" value="a"> a. Batik</label>
+            <label><input type="checkbox" name="pgk24" value="b"> b. Songket</label>
+            <label><input type="checkbox" name="pgk24" value="c"> c. Origami</label>
+            <label><input type="checkbox" name="pgk24" value="d"> d. Tenun Ikat</label>
+            <label><input type="checkbox" name="pgk24" value="e"> e. Ulos</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">25.</span> Manakah yang termasuk komponen jurnal visual? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk25" value="a"> a. Sketsa</label>
+            <label><input type="checkbox" name="pgk25" value="b"> b. Catatan teks</label>
+            <label><input type="checkbox" name="pgk25" value="c"> c. Refleksi pribadi</label>
+            <label><input type="checkbox" name="pgk25" value="d"> d. Foto proses</label>
+            <label><input type="checkbox" name="pgk25" value="e"> e. Hanya gambar tanpa teks</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">26.</span> Manakah yang termasuk tahapan pengolahan bahan alam? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk26" value="a"> a. Panen</label>
+            <label><input type="checkbox" name="pgk26" value="b"> b. Pembersihan</label>
+            <label><input type="checkbox" name="pgk26" value="c"> c. Pengeringan</label>
+            <label><input type="checkbox" name="pgk26" value="d"> d. Pemintalan</label>
+            <label><input type="checkbox" name="pgk26" value="e"> e. Pembakaran</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">27.</span> Manakah yang termasuk simpul dasar makrame? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk27" value="a"> a. Lark's Head Knot</label>
+            <label><input type="checkbox" name="pgk27" value="b"> b. Square Knot</label>
+            <label><input type="checkbox" name="pgk27" value="c"> c. Half Knot</label>
+            <label><input type="checkbox" name="pgk27" value="d"> d. Gathering Knot</label>
+            <label><input type="checkbox" name="pgk27" value="e"> e. Bowline Knot</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">28.</span> Manakah yang termasuk prinsip estetika dalam desain makrame? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk28" value="a"> a. Balance (Keseimbangan)</label>
+            <label><input type="checkbox" name="pgk28" value="b"> b. Proportion (Proporsi)</label>
+            <label><input type="checkbox" name="pgk28" value="c"> c. Rhythm (Irama)</label>
+            <label><input type="checkbox" name="pgk28" value="d"> d. Chaos (Kekacauan)</label>
+            <label><input type="checkbox" name="pgk28" value="e"> e. Unity (Kesatuan)</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">29.</span> Manakah yang termasuk aspek K3 dalam produksi makrame? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk29" value="a"> a. Menggunakan gunting dengan aman</label>
+            <label><input type="checkbox" name="pgk29" value="b"> b. Menjaga ergonomi posisi duduk</label>
+            <label><input type="checkbox" name="pgk29" value="c"> c. Menyimpan alat di tempat aman</label>
+            <label><input type="checkbox" name="pgk29" value="d"> d. Bekerja tanpa pencahayaan</label>
+            <label><input type="checkbox" name="pgk29" value="e"> e. Membersihkan serabut tali secara berkala</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">30.</span> Manakah yang termasuk teknik dalam pembuatan jurnal visual? (Pilih semua yang benar)</p>
+          <div class="opts">
+            <label><input type="checkbox" name="pgk30" value="a"> a. Sketsa</label>
+            <label><input type="checkbox" name="pgk30" value="b"> b. Kolase</label>
+            <label><input type="checkbox" name="pgk30" value="c"> c. Mind mapping</label>
+            <label><input type="checkbox" name="pgk30" value="d"> d. Lettering</label>
+            <label><input type="checkbox" name="pgk30" value="e"> e. Hanya mengetik di komputer</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN C: BENAR/SALAH (5 soal) -->
+      <div class="test-card">
+        <h3>📋 Bagian C – Benar/Salah (5 Soal × 2 poin = 10 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Pilih <b>Benar</b> atau <b>Salah</b> untuk setiap pernyataan.</p>
+
+        <div class="q-item"><p><span class="q-num">31.</span> Serat sintetis seperti polyester dan nylon berasal dari bahan alam.</p>
+          <div class="opts">
+            <label><input type="radio" name="bs31" value="benar" required> Benar</label>
+            <label><input type="radio" name="bs31" value="salah"> Salah</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">32.</span> Gunting kain dapat digunakan untuk memotong kertas tanpa masalah.</p>
+          <div class="opts">
+            <label><input type="radio" name="bs32" value="benar" required> Benar</label>
+            <label><input type="radio" name="bs32" value="salah"> Salah</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">33.</span> Batik Indonesia diakui UNESCO sebagai Warisan Budaya Takbenda pada tahun 2009.</p>
+          <div class="opts">
+            <label><input type="radio" name="bs33" value="benar" required> Benar</label>
+            <label><input type="radio" name="bs33" value="salah"> Salah</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">34.</span> Dalam membuat makrame, panjang tali awal harus sama dengan panjang produk akhir.</p>
+          <div class="opts">
+            <label><input type="radio" name="bs34" value="benar" required> Benar</label>
+            <label><input type="radio" name="bs34" value="salah"> Salah</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">35.</span> Finishing dan Quality Control (QC) penting untuk memastikan produk makrame layak pakai dan estetis.</p>
+          <div class="opts">
+            <label><input type="radio" name="bs35" value="benar" required> Benar</label>
+            <label><input type="radio" name="bs35" value="salah"> Salah</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN D: MENJODOHKAN (5 soal) -->
+      <div class="test-card">
+        <h3>📋 Bagian D – Menjodohkan (5 Soal × 4 poin = 20 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Jodohkan pernyataan di kiri dengan jawaban yang tepat di kanan.</p>
+
+        <div class="q-item">
+          <p><b>Pernyataan:</b></p>
+          <div class="matching-item">
+            <div>36. Teknik menyilangkan benang lungsi dan pakan</div>
+            <select name="match36" required>
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">Tenun</option>
+              <option value="b">Rajut</option>
+              <option value="c">Batik</option>
+              <option value="d">Makrame</option>
+              <option value="e">Tie Dye</option>
+            </select>
+          </div>
+          <div class="matching-item">
+            <div>37. Kerajinan tekstil dari Sumatera Utara (Batak)</div>
+            <select name="match37" required>
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">Batik</option>
+              <option value="b">Songket</option>
+              <option value="c">Ulos</option>
+              <option value="d">Sasirangan</option>
+              <option value="e">Gringsing</option>
+            </select>
+          </div>
+          <div class="matching-item">
+            <div>38. Simpul untuk menambatkan tali ke ring kayu</div>
+            <select name="match38" required>
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">Square Knot</option>
+              <option value="b">Half Knot</option>
+              <option value="c">Gathering Knot</option>
+              <option value="d">Lark's Head Knot</option>
+              <option value="e">Overhand Knot</option>
+            </select>
+          </div>
+          <div class="matching-item">
+            <div>39. Buku catatan yang memadukan visual dan teks</div>
+            <select name="match39" required>
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">Blueprint</option>
+              <option value="b">Jurnal Visual</option>
+              <option value="c">Bill of Materials</option>
+              <option value="d">Sketsa</option>
+              <option value="e">Mind Map</option>
+            </select>
+          </div>
+          <div class="matching-item">
+            <div>40. Tahap akhir merapikan produk makrame</div>
+            <select name="match40" required>
+              <option value="">— Pilih Jawaban —</option>
+              <option value="a">Ideasi</option>
+              <option value="b">Prototyping</option>
+              <option value="c">Finishing</option>
+              <option value="d">Testing</option>
+              <option value="e">Planning</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- SKOR -->
+      <div class="score-box">
+        <div class="big" id="skorTotal">0</div>
+        <div class="detail" id="skorDetail">Bagian A (PG): 0/40 | Bagian B (PGK): 0/30 | Bagian C (B/S): 0/10 | Bagian D (Jodoh): 0/20</div>
+        <div class="detail" style="margin-top:.5rem;font-size:.85rem">Skor maksimal: 100 poin</div>
+      </div>
+
+      <div class="form-msg" id="formMsg"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="test-btns">
+        <button type="submit" class="btn btn-gold" id="btnKirim">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+        <button type="button" class="btn btn-blue" onclick="hitungSkor()">📊 Hitung Skor</button>
+        <button type="button" class="btn btn-green" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+        <button type="button" class="btn btn-amber" onclick="unduhSkor()">📄 Unduh Skor Saja</button>
+        <button type="button" class="btn btn-red" onclick="resetForm()">🔄 Mulai Ulang</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:var(--navy);color:#b9c6d6;text-align:center;padding:2rem 1.2rem;font-size:.9rem">
+  © 2026 Melsa Oktaviani, S.Pd., Gr. — SMP IT ABI Center<br>
+  📧 <a href="mailto:oktavianimelsa26@gmail.com" style="color:var(--gold)">oktavianimelsa26@gmail.com</a> |
+  <a href="index.html" style="color:var(--gold)">Beranda</a> |
+  <a href="respon-pembaca.html" target="_blank" style="color:var(--gold)">Respon Pembaca</a>
+  <p style="font-style:italic;margin-top:.8rem;color:#8fa3b8">"Ujian adalah cermin pembelajaran — setiap jawaban adalah refleksi pemahaman."</p>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT: SKORING, PDF, FORM
+============================================================ -->
+<script>
+// Kunci jawaban PG (20 soal)
+const kunciPG = {
+  pg1:'b',pg2:'c',pg3:'c',pg4:'b',pg5:'b',pg6:'c',pg7:'b',pg8:'c',pg9:'b',pg10:'b',
+  pg11:'b',pg12:'b',pg13:'b',pg14:'b',pg15:'b',pg16:'b',pg17:'a',pg18:'b',pg19:'c',pg20:'c'
+};
+
+// Kunci jawaban PG Kompleks (10 soal)
+const kunciPGK = {
+  pgk21:['a','c','d'],
+  pgk22:['a','b','c','e'],
+  pgk23:['a','c','d'],
+  pgk24:['a','b','d','e'],
+  pgk25:['a','b','c','d'],
+  pgk26:['a','b','c','d'],
+  pgk27:['a','b','c','d'],
+  pgk28:['a','b','c','e'],
+  pgk29:['a','b','c','e'],
+  pgk30:['a','b','c','d']
+};
+
+// Kunci jawaban Benar/Salah (5 soal)
+const kunciBS = {bs31:'salah',bs32:'salah',bs33:'benar',bs34:'salah',bs35:'benar'};
+
+// Kunci jawaban Menjodohkan (5 soal)
+const kunciMatch = {match36:'a',match37:'c',match38:'d',match39:'b',match40:'c'};
+
+function hitungSkor(){
+  // Bagian A: PG (20 soal × 2 poin = 40 poin)
+  let skorA = 0;
+  for(let i=1;i<=20;i++){
+    const sel = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(sel && sel.value === kunciPG['pg'+i]) skorA += 2;
+  }
+
+  // Bagian B: PG Kompleks (10 soal × 3 poin = 30 poin)
+  let skorB = 0;
+  for(let i=21;i<=30;i++){
+    const selected = Array.from(document.querySelectorAll(`input[name="pgk${i}"]:checked`)).map(cb => cb.value);
+    const correct = kunciPGK['pgk'+i];
+    const isCorrect = selected.length === correct.length && selected.every(val => correct.includes(val));
+    if(isCorrect) skorB += 3;
+  }
+
+  // Bagian C: Benar/Salah (5 soal × 2 poin = 10 poin)
+  let skorC = 0;
+  for(let i=31;i<=35;i++){
+    const sel = document.querySelector(`input[name="bs${i}"]:checked`);
+    if(sel && sel.value === kunciBS['bs'+i]) skorC += 2;
+  }
+
+  // Bagian D: Menjodohkan (5 soal × 4 poin = 20 poin)
+  let skorD = 0;
+  for(let i=36;i<=40;i++){
+    const sel = document.querySelector(`select[name="match${i}"]`);
+    if(sel && sel.value === kunciMatch['match'+i]) skorD += 4;
+  }
+
+  const total = skorA + skorB + skorC + skorD;
+  document.getElementById('skorTotal').textContent = total;
+  document.getElementById('skorDetail').textContent =
+    `Bagian A (PG): ${skorA}/40 | Bagian B (PGK): ${skorB}/30 | Bagian C (B/S): ${skorC}/10 | Bagian D (Jodoh): ${skorD}/20`;
+  return total;
+}
+
+function resetForm(){
+  if(!confirm('Yakin ingin mengosongkan semua jawaban?')) return;
+  document.getElementById('formUjian').reset();
+  document.getElementById('skorTotal').textContent = '0';
+  document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/40 | Bagian B (PGK): 0/30 | Bagian C (B/S): 0/10 | Bagian D (Jodoh): 0/20';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  const total = hitungSkor();
+  const nama = document.getElementById('nama').value || '(Belum diisi)';
+  const nis  = document.getElementById('nis').value  || '(Belum diisi)';
+  const kelas= document.getElementById('kelas').value|| '(Belum diisi)';
+  const blob = new Blob([
+    `HASIL UJIAN TENGAH SEMESTER (UTS)\n` +
+    `Prakarya Kelas 9 — Materi Pertemuan 1-7\n` +
+    `============================================\n` +
+    `Nama    : ${nama}\n` +
+    `NIS     : ${nis}\n` +
+    `Kelas   : ${kelas}\n` +
+    `Tanggal : ${new Date().toLocaleDateString('id-ID')}\n` +
+    `--------------------------------------------\n` +
+    `Bagian A (Pilihan Ganda)      : ${document.getElementById('skorDetail').textContent.split('|')[0].trim().split(':')[1].trim()}\n` +
+    `Bagian B (PG Kompleks)        : ${document.getElementById('skorDetail').textContent.split('|')[1].trim().split(':')[1].trim()}\n` +
+    `Bagian C (Benar/Salah)        : ${document.getElementById('skorDetail').textContent.split('|')[2].trim().split(':')[1].trim()}\n` +
+    `Bagian D (Menjodohkan)        : ${document.getElementById('skorDetail').textContent.split('|')[3].trim().split(':')[1].trim()}\n` +
+    `Total Skor                    : ${total}/100\n` +
+    `============================================\n` +
+    `Catatan: UTS ini mencakup materi Pertemuan 1-7 (Bab 1-2)\n`
+  ], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `Skor_UTS_Pertemuan1-7_${nama.replace(/\s+/g,'_')}.txt`;
+  a.click();
+}
+
+document.getElementById('formUjian').addEventListener('submit', function(e){
+  document.getElementById('nextUrl').value = location.href;
+
+  // Cek PG terisi semua
+  let pgLengkap = true;
+  for(let i=1;i<=20;i++){
+    if(!document.querySelector(`input[name="pg${i}"]:checked`)){pgLengkap=false;break;}
+  }
+  if(!pgLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 20 soal pilihan ganda terlebih dahulu!');
+    return;
+  }
+
+  // Cek PG Kompleks terisi semua
+  let pgkLengkap = true;
+  for(let i=21;i<=30;i++){
+    if(document.querySelectorAll(`input[name="pgk${i}"]:checked`).length === 0){pgkLengkap=false;break;}
+  }
+  if(!pgkLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 10 soal pilihan ganda kompleks terlebih dahulu!');
+    return;
+  }
+
+  // Cek B/S terisi semua
+  let bsLengkap = true;
+  for(let i=31;i<=35;i++){
+    if(!document.querySelector(`input[name="bs${i}"]:checked`)){bsLengkap=false;break;}
+  }
+  if(!bsLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 5 soal benar/salah terlebih dahulu!');
+    return;
+  }
+
+  // Cek Menjodohkan terisi semua
+  let matchLengkap = true;
+  for(let i=36;i<=40;i++){
+    const sel = document.querySelector(`select[name="match${i}"]`);
+    if(!sel || sel.value === ''){matchLengkap=false;break;}
+  }
+  if(!matchLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 5 soal menjodohkan terlebih dahulu!');
+    return;
+  }
+
+  // Hitung skor sebelum submit
+  hitungSkor();
+  
+  // Tambahkan skor ke form
+  const skorInput = document.createElement('input');
+  skorInput.type = 'hidden';
+  skorInput.name = 'Skor_UTS_Otomatis';
+  skorInput.value = document.getElementById('skorTotal').textContent + ' / 100';
+  this.appendChild(skorInput);
+});
+</script>
+
+</body>
+</html>

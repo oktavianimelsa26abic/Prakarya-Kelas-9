@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 1 — Ruang Lingkup Tekstil & Produk Kerajinan Tekstil Bahan Alam | Prakarya Kelas 9</title>
+<meta name="description" content="Materi Pertemuan 1: Ruang Lingkup Tekstil dan Produk Kerajinan Tekstil Bahan Alam — Prakarya Kelas 9, Melsa Oktaviani, S.Pd., Gr.">
+<style>
+  :root{--navy:#12263f;--navy2:#1d3557;--gold:#e8a33d;--terra:#c96f4a;--cream:#faf6ef;--ink:#2b2b2b;--line:#e3ddd2;--green:#2e7d32;--blue:#1565c0;--red:#b71c1c;--amber:#f9a825}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--navy2)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:100;background:var(--navy);box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.2rem;flex-wrap:wrap;gap:.5rem}
+  nav .brand{color:#fff;font-weight:700}
+  nav .brand span{color:var(--gold)}
+  nav ul{display:flex;list-style:none;gap:1rem;flex-wrap:wrap}
+  nav ul a{color:#dfe7f0;text-decoration:none;font-size:.9rem}
+  nav ul a:hover{color:var(--gold)}
+
+  /* HERO CHAPTER */
+  .ch-hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 55%,#2a4a6b);color:#fff;padding:3.5rem 1.2rem 2.5rem;text-align:center}
+  .ch-hero .badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:.3rem 1rem;border-radius:20px;font-size:.85rem;margin-bottom:1rem}
+  .ch-hero h1{font-size:2rem;line-height:1.3;max-width:800px;margin:0 auto .8rem}
+  .ch-hero p{max-width:700px;margin:0 auto 1.5rem;color:#cfd9e6;font-size:1rem}
+  .ch-hero .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#f0b858}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-amber{background:var(--amber);color:#333}
+
+  /* CONTENT */
+  .content{max-width:900px;margin:auto;padding:2.5rem 1.2rem}
+  .content h2{color:var(--navy);font-size:1.5rem;margin:2.2rem 0 1rem;padding-bottom:.4rem;border-bottom:3px solid var(--gold)}
+  .content h3{color:var(--navy2);font-size:1.15rem;margin:1.6rem 0 .7rem}
+  .content h4{color:var(--terra);margin:1.2rem 0 .5rem}
+  .content p{margin-bottom:1rem;text-align:justify}
+  .content ul,.content ol{margin:0 0 1rem 1.6rem}
+  .content li{margin-bottom:.4rem}
+
+  /* BOXES */
+  .box{border-radius:10px;padding:1.2rem 1.4rem;margin:1.4rem 0;border-left:5px solid}
+  .box-key{background:#e3f2fd;border-color:var(--blue)}
+  .box-case{background:#fff3e0;border-color:var(--terra)}
+  .box-tip{background:#e8f5e9;border-color:var(--green)}
+  .box-warn{background:#fce4ec;border-color:var(--red)}
+  .box-ref{background:#f3e5f5;border-color:#7b1fa2}
+  .box h4{margin-top:0}
+  .box-title{font-weight:700;display:flex;align-items:center;gap:.4rem;margin-bottom:.5rem}
+
+  /* TABLES */
+  table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.92rem;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.07);border-radius:8px;overflow:hidden}
+  thead{background:var(--navy2);color:#fff}
+  th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+  tbody tr:hover{background:#f9f4eb}
+  td:first-child{font-weight:600;color:var(--navy)}
+
+  /* VIDEO */
+  .video-wrap{margin:1.5rem 0;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+  .video-wrap iframe{width:100%;aspect-ratio:16/9;border:none;display:block}
+  .video-note{font-size:.82rem;color:#777;padding:.5rem .8rem;background:#f5f5f5}
+
+  /* NAV FOOTER */
+  .ch-nav{max-width:900px;margin:auto;padding:2rem 1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:2px solid var(--line)}
+
+  /* TEST */
+  .test-section{background:var(--navy);color:#fff;padding:3rem 1.2rem;margin-top:2rem}
+  .test-inner{max-width:900px;margin:auto}
+  .test-inner h2{color:var(--gold);font-size:1.6rem;text-align:center;margin-bottom:.4rem}
+  .test-inner .test-sub{text-align:center;color:#b9c6d6;margin-bottom:2rem;font-size:.95rem}
+  .test-card{background:#fff;color:var(--ink);border-radius:12px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+  .test-card h3{color:var(--navy);margin-bottom:1rem;font-size:1.1rem}
+  .field{margin-bottom:1rem}
+  .field label{display:block;font-weight:600;margin-bottom:.3rem;font-size:.9rem}
+  .field input,.field select,.field textarea{width:100%;padding:.6rem .8rem;border:2px solid var(--line);border-radius:6px;font-size:.95rem;font-family:inherit;transition:.2s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);outline:none}
+  .field textarea{min-height:100px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .q-item{padding:1rem;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem;background:#fafafa}
+  .q-item .q-num{font-weight:700;color:var(--navy2)}
+  .q-item .opts{margin-top:.6rem}
+  .q-item .opts label{display:block;padding:.35rem .6rem;border-radius:5px;cursor:pointer;font-size:.92rem;transition:.15s}
+  .q-item .opts label:hover{background:#f0e6d6}
+  .q-item .opts input{margin-right:.5rem}
+  .score-box{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;border-radius:12px;padding:1.5rem;text-align:center;margin:1.5rem 0}
+  .score-box .big{font-size:3rem;font-weight:800;color:var(--gold)}
+  .score-box .detail{font-size:.9rem;color:#b9c6d6;margin-top:.4rem}
+  .test-btns{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}
+  .test-btns .btn{font-size:.88rem;padding:.6rem 1.2rem}
+  .hidden{display:none}
+  .req-star{color:var(--red)}
+  .form-msg{padding:1rem;border-radius:8px;margin:1rem 0;font-weight:600;display:none}
+  .form-msg.ok{background:#e8f5e9;color:var(--green);border:1px solid var(--green)}
+  .form-msg.err{background:#fce4ec;color:var(--red);border:1px solid var(--red)}
+
+  @media(max-width:700px){
+    .grid2{grid-template-columns:1fr}
+    .ch-hero h1{font-size:1.5rem}
+    .test-btns{flex-direction:column;align-items:center}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav>
+    <div class="brand">🧵 Prakarya <span>Kelas 9</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="ch-hero">
+  <span class="badge">Pertemuan 1</span>
+  <h1>Ruang Lingkup Tekstil dan Produk Kerajinan Tekstil Bahan Alam</h1>
+  <p>Memahami hakikat tekstil, ragam serat alam, serta ruang lingkup produk kerajinan tekstil yang menjadi warisan budaya Nusantara sekaligus peluang ekonomi kreatif.</p>
+  <div class="btns">
+    <a class="btn btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+    <a class="btn btn-gold" href="#sub1">Mulai Membaca</a>
+    <a class="btn btn-outline" href="2.html">Pertemuan Berikutnya →</a>
+  </div>
+</div>
+
+<!-- ===== MATERI ===== -->
+<div class="content">
+
+  <h2>Pendahuluan</h2>
+  <p>Tekstil adalah salah satu penemuan tertua peradaban manusia. Sejak ribuan tahun lalu, nenek moyang kita telah mengolah serat alam — kapas, rami, sutera, dan wol — menjadi kain yang melindungi tubuh, menghias ruang, dan mengekspresikan identitas budaya. Di Indonesia, tekstil bukan sekadar bahan; ia adalah bahasa simbolik yang hidup dalam tenun ikat Sumba, songket Minang, batik Jawa, hingga ulos Batak.</p>
+  <p>Pertemuan pertama ini mengajak siswa menelusuri <b>ruang lingkup tekstil</b>: apa itu tekstil, dari mana bahan bakunya, bagaimana ia diolah, dan produk kerajinan apa saja yang dapat dihasilkan dari bahan alam. Pemahaman ini menjadi fondasi sebelum siswa melangkah ke praktik membuat produk pada pertemuan-pertemuan berikutnya.</p>
+  <p>Menurut <b>Budiyanto (2019)</b>, pembelajaran prakarya tekstil di tingkat SMP bertujuan menumbuhkan kepekaan estetis, keterampilan motorik halus, serta kesadaran melestarikan budaya lokal melalui karya tangan. Sementara <b>Soeparno (2015)</b> menegaskan bahwa pengenalan bahan alam sejak dini membentuk pola pikir <i>sustainable design</i> pada generasi muda.</p>
+
+  <!-- VIDEO -->
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" title="Ruang Lingkup Tekstil" allowfullscreen loading="lazy"></iframe>
+    <div class="video-note">🎬 Video Pengantar: Apa Itu Tekstil? — Sumber: YouTube / Kanal Pendidikan</div>
+  </div>
+
+  <!-- KEY CONCEPTS -->
+  <div class="box box-key">
+    <div class="box-title">🔑 Konsep Kunci</div>
+    <p><b>Tekstil:</b> Lembaran kain atau bahan anyaman yang dihasilkan dari serat (fiber) melalui proses tenun, rajut, non-woven, atau jaring. Berasal dari bahasa Latin <i>texere</i> (menenun).</p>
+    <p><b>Bahan Alam (Natural Fiber):</b> Serat yang berasal dari tumbuhan (selulosa: kapas, rami, linin, sabut), hewan (protein: sutera, wol), atau mineral (asbes) — bukan hasil sintesis kimia.</p>
+    <p><b>Produk Kerajinan Tekstil:</b> Barang jadi atau setengah jadi berbahan tekstil yang dibuat dengan keterampilan tangan, memiliki nilai fungsi dan/atau estetika.</p>
+  </div>
+
+  <!-- ===== 1.1 ===== -->
+  <h2 id="sub1">1.1 Pengertian dan Ruang Lingkup Tekstil</h2>
+  <p>Secara etimologis, <i>tekstil</i> berasal dari kata Latin <b>"texere"</b> yang berarti menenun. Dalam Kamus Besar Bahasa Indonesia (KBBI), tekstil didefinisikan sebagai <i>segala sesuatu yang berkaitan dengan kain; benang-benang yang dianyam atau ditenun menjadi kain</i>.</p>
+  <p>Ruang lingkup tekstil sangat luas dan mencakup beberapa dimensi:</p>
+  <ol>
+    <li><b>Dimensi Bahan:</b> serat alam, serat sintetis, serat buatan, dan serat campuran.</li>
+    <li><b>Dimensi Proses:</b> spinning (pemintalan), weaving (penenunan), knitting (perajutan), dyeing (pewarnaan), printing (pencetakan), dan finishing (penyelesaian).</li>
+    <li><b>Dimensi Produk:</b> kain lembaran, garmen, home textile (sprei, taplak, gorden), technical textile (geotextile, medical textile), dan kerajinan (tas, hiasan dinding, aksesoris).</li>
+    <li><b>Dimensi Budaya:</b> motif tradisional, makna simbolis, dan kearifan lokal dalam pengolahan.</li>
+  </ol>
+
+  <h3>1.1.1 Klasifikasi Tekstil Berdasarkan Asal Serat</h3>
+  <table>
+    <thead><tr><th>Kategori</th><th>Sub-kategori</th><th>Contoh</th><th>Karakteristik Utama</th></tr></thead>
+    <tbody>
+      <tr><td>Serat Alam</td><td>Nabati (selulosa)</td><td>Kapas, Rami, Linen, Sabut Kelapa, Nanas</td><td>Menyerap air, kuat, mudah diwarnai</td></tr>
+      <tr><td>Serat Alam</td><td>Hewani (protein)</td><td>Sutera, Wol, Bulu</td><td>Lembut, elastis, isolator panas baik</td></tr>
+      <tr><td>Serat Alam</td><td>Mineral</td><td>Asbes</td><td>Tahan api, tidak menyerap air</td></tr>
+      <tr><td>Serat Sintetis</td><td>Polimer buatan</td><td>Polyester, Nylon, Rayon, Spandex</td><td>Kuat, tahan kerut, cepat kering</td></tr>
+      <tr><td>Serat Campuran</td><td>Blended</td><td>TC (Tetoron-Cotton), CVC</td><td>Menggabungkan keunggulan dua serat</td></tr>
+    </tbody>
+  </table>
+
+  <h3>1.1.2 Klasifikasi Tekstil Berdasarkan Proses Pembuatan</h3>
+  <table>
+    <thead><tr><th>Metode</th><th>Penjelasan</th><th>Contoh Produk</th></tr></thead>
+    <tbody>
+      <tr><td>Tenun (Woven)</td><td>Benang lungsi dan pakan disilangkan</td><td>Songket, Batik tulis, Kain lurik</td></tr>
+      <tr><td>Rajut (Knitted)</td><td>Benang dibentuk loop secara berantai</td><td>Sweater, Kaos, Topi</td></tr>
+      <tr><td>Non-Woven</td><td>Serat dipress/laminasi tanpa dianyam</td><td>Masker, Kain flanel, Geotextile</td></tr>
+      <tr><td>Jaring (Netting)</td><td>Benang diikat membentuk mata jaring</td><td>Jaring ikan, Makrame</td></tr>
+      <tr><td>Felt</td><td>Serat di-rasa (matting) dengan panas &amp; tekanan</td><td>Topi felt, Hiasan</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ===== 1.2 ===== -->
+  <h2>1.2 Serat Alam Nusantara: Kekayaan yang Perlu Dikenal</h2>
+  <p>Indonesia memiliki kekayaan serat alam yang luar biasa. Setiap daerah memiliki sumber daya lokal yang telah diolah turun-temurun. Berikut beberapa serat alam utama yang relevan dengan kerajinan tekstil:</p>
+
+  <table>
+    <thead><tr><th>Serat</th><th>Asal</th><th>Daerah Populer</th><th>Kegunaan Kerajinan</th></tr></thead>
+    <tbody>
+      <tr><td>Kapas (Cotton)</td><td>Biji kapas</td><td>NTT, Sulawesi, Jawa</td><td>Tenun ikat, batik, makrame, tie dye</td></tr>
+      <tr><td>Rami</td><td>Kulit batang rami</td><td>Jawa Barat, Kalimantan</td><td>Tas, hiasan dinding, kain tenun</td></tr>
+      <tr><td>Sabut Kelapa</td><td>Buah kelapa</td><td>Seluruh pesisir Nusantara</td><td>Keset, pot gantung, tali</td></tr>
+      <tr><td>Serat Nanas</td><td>Daun nanas</td><td>Sumatera Utara, Jawa Barat</td><td>Selendang, kain halus</td></tr>
+      <tr><td>Sutera</td><td>Larva ulat sutera</td><td>Sulawesi Selatan, Jawa Barat</td><td>Songket, kebaya, hiasan</td></tr>
+      <tr><td>Wol</td><td>Bulu domba</td><td>Impor / peternakan lokal</td><td>Selendang, felt, hiasan</td></tr>
+      <tr><td>Abaka (Manila Hemp)</td><td>Batang pisang hutan</td><td>Sumatera, Kalimantan</td><td>Tas, topi, anyaman</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-case">
+    <div class="box-title">📖 Studi Kasus 1: Kapas NTT dan Tenun Ikat</div>
+    <p>Di Kabupaten Timor Tengah Selatan (NTT), petani kapas tradisional masih membudidayakan <i>Gossypium herbaceum</i> varietas lokal. Serat yang dihasilkan dipintal menjadi benang tangan (<i>hand-spun yarn</i>) lalu ditenun menjadi kain ikat dengan motif natural. Harga per lembar kain tenun ikat NTT berkisar Rp 500.000 – Rp 5.000.000 tergantung kerumitan motif dan pewarna alam.</p>
+    <p><b>Pembelajaran:</b> Rantai nilai tekstil bahan alam dimulai dari hulu (pertanian serat) hingga hilir (produk kerajinan bernilai tinggi). Siswa perlu memahami bahwa setiap helai benang memiliki cerita.</p>
+  </div>
+
+  <!-- ===== 1.3 ===== -->
+  <h2>1.3 Produk Kerajinan Tekstil Bahan Alam: Ragam dan Karakteristik</h2>
+  <p>Produk kerajinan tekstil bahan alam adalah karya yang memanfaatkan serat alam sebagai bahan utama, diproses dengan keterampilan tangan (handicraft), dan memiliki nilai <b>fungsi</b>, <b>estetika</b>, dan/atau <b>budaya</b>.</p>
+
+  <h3>1.3.1 Berdasarkan Fungsi</h3>
+  <table>
+    <thead><tr><th>Fungsi</th><th>Penjelasan</th><th>Contoh Produk</th></tr></thead>
+    <tbody>
+      <tr><td>Fungsional (Praktis)</td><td>Digunakan untuk keperluan sehari-hari</td><td>Tas rami, taplak kapas, keset sabut, gantungan kunci makrame</td></tr>
+      <tr><td>Estetis (Hiasan)</td><td>Untuk memperindah ruang</td><td>Hiasan dinding tenun, wall hanging makrame, dream catcher</td></tr>
+      <tr><td>Simbolis / Ritual</td><td>Memiliki makna budaya</td><td>Ulos Batak, Songket Palembang, Kain Poleng Bali</td></tr>
+      <tr><td>Edukatif</td><td>Untuk pembelajaran</td><td>Jurnal visual, sampel serat, alat peraga</td></tr>
+    </tbody>
+  </table>
+
+  <h3>1.3.2 Berdasarkan Teknik Pengolahan</h3>
+  <table>
+    <thead><tr><th>Teknik</th><th>Penjelasan</th><th>Contoh</th></tr></thead>
+    <tbody>
+      <tr><td>Tenun</td><td>Menyilangkan benang lungsi &amp; pakan</td><td>Songket, Ulos, Sarung</td></tr>
+      <tr><td>Batik</td><td>Menggambar motif dengan lilin panas pada kain</td><td>Batik tulis, Batik cap</td></tr>
+      <tr><td>Celup Ikat (Tie Dye)</td><td>Mengikat kain lalu mencelup warna</td><td>Kain jumputan, Tritik</td></tr>
+      <tr><td>Simpul (Makrame)</td><td>Menyimpul tali/katun membentuk pola</td><td>Gantungan pot, Hiasan dinding</td></tr>
+      <tr><td>Rajut / Crochet</td><td>Mengait benang dengan jarum</td><td>Scarf, Taplak, Amigurumi</td></tr>
+      <tr><td>Anyam</td><td>Menyilangkan bahan lembaran</td><td>Tas pandan, Topi rotan</td></tr>
+      <tr><td>Sulam / Bordir</td><td>Menambah motif pada kain dengan benang</td><td>Baju adat, Hiasan bantal</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Praktis</div>
+    <p>• Kenali serat dengan <b>uji bakar</b>: kapas (abu halus, bau kertas), sutera (bulu terbakar, bau protein), sintetis (meleleh, bau kimia).</p>
+    <p>• Untuk pemula, <b>tali katun</b> adalah bahan paling ramah: mudah didapat, murah, tidak licin, dan cocok untuk makrame.</p>
+    <p>• Selalu catat sumber bahan alam yang digunakan — ini bagian dari <i>traceability</i> produk kerajinan.</p>
+  </div>
+
+  <!-- ===== 1.4 ===== -->
+  <h2>1.4 Landasan Teori: Mengapa Belajar Tekstil Bahan Alam?</h2>
+
+  <h3>1.4.1 Teori Belajar Konstruktivisme (Piaget & Vygotsky)</h3>
+  <p>Piaget (1950) menekankan bahwa anak belajar melalui interaksi langsung dengan objek (<i>learning by doing</i>). Memegang serat kapas, mencium pewarna alam, dan menyimpul tali katun adalah pengalaman konkret yang membangun skema kognitif siswa tentang material.</p>
+  <p>Vygotsky (1978) menambahkan konsep <b>Zone of Proximal Development (ZPD)</b>: siswa belajar keterampilan makrame atau tie dye lebih efektif dengan scaffolding dari guru atau teman sebaya yang lebih mahir. Dalam konteks Prakarya, guru berperan sebagai fasilitator yang mendampingi proses berkarya.</p>
+
+  <h3>1.4.2 Teori Kecerdasan Majemuk (Howard Gardner)</h3>
+  <p>Gardner (1983) mengidentifikasi minimal 8 kecerdasan. Pembelajaran kerajinan tekstil mengaktifkan:</p>
+  <ul>
+    <li><b>Kinestetik-jasmani:</b> keterampilan motorik halus dalam menyimpul, menenun, mengikat.</li>
+    <li><b>Spasial:</b> membayangkan pola, komposisi, dan bentuk produk 3D.</li>
+    <li><b>Interpersonal:</b> kerja kelompok dalam proyek makrame.</li>
+    <li><b>Intrapersonal:</b> refleksi melalui jurnal visual.</li>
+    <li><b>Naturalis:</b> mengenal dan menghargai bahan alam.</li>
+  </ul>
+
+  <h3>1.4.3 Teori Kreativitas (Amabile)</h3>
+  <p>Amabile (1996) menyatakan kreativitas membutuhkan tiga komponen: <b>domain-relevant skills</b> (pengetahuan tekstil), <b>creativity-relevant processes</b> (kemampuan berpikir divergen dalam desain), dan <b>task motivation</b> (minat intrinsik siswa). Buku ini dirancang untuk mengaktifkan ketiganya secara bertahap dalam 16 pertemuan.</p>
+
+  <div class="box box-ref">
+    <div class="box-title">📚 Referensi Teoretis</div>
+    <p>Amabile, T. M. (1996). <i>Creativity in Context</i>. Boulder: Westview Press.</p>
+    <p>Budiyanto, A. (2019). <i>Dasar-Dasar Kerajinan</i>. Yogyakarta: Pustaka Pelajar.</p>
+    <p>Gardner, H. (1983). <i>Frames of Mind: The Theory of Multiple Intelligences</i>. New York: Basic Books.</p>
+    <p>Piaget, J. (1950). <i>The Psychology of Intelligence</i>. London: Routledge.</p>
+    <p>Soeparno. (2015). <i>Strategi Pembelajaran Prakarya</i>. Jakarta: Bumi Aksara.</p>
+    <p>Vygotsky, L. S. (1978). <i>Mind in Society</i>. Cambridge: Harvard University Press.</p>
+  </div>
+
+  <!-- ===== 1.5 ===== -->
+  <h2>1.5 Nilai Budaya, Ekonomi, dan Keberlanjutan</h2>
+  <p>Kerajinan tekstil bahan alam bukan hanya keterampilan tangan, tetapi juga:</p>
+  <ul>
+    <li><b>Nilai Budaya:</b> Setiap motif tenun, songket, atau batik menyimpan filosofi — misalnya motif <i>Pucuk Rebung</i> (Minangkabau) melambangkan harapan tumbuh, <i>Sido Mukti</i> (Solo) berarti kemuliaan.</li>
+    <li><b>Nilai Ekonomi:</b> Menurut BPS (2023), sektor kerajinan Indonesia menyumbang ± Rp 800 triliun terhadap PDB dengan serapan tenaga kerja > 5 juta orang. Produk tekstil bahan alam (makrame, tie dye) menjadi tren global di pasar Etsy, Instagram, dan marketplace lokal.</li>
+    <li><b>Nilai Keberlanjutan (Sustainability):</b> Serat alam terurai biologis (<i>biodegradable</i>), proses pewarnaan alam mengurangi limbah kimia, dan praktik <i>zero-waste craft</i> mengedukasi siswa tentang tanggung jawab lingkungan.</li>
+  </ul>
+
+  <div class="box box-warn">
+    <div class="box-title">⚠️ Kesalahan yang Sering Terjadi</div>
+    <p>• Menganggap "kerajinan" = "tidak ilmiah" — padahal ada sains material di balik setiap serat.</p>
+    <p>• Menggunakan bahan sintetis tanpa penjelasan perbandingan dampak lingkungan.</p>
+    <p>• Meniru motif budaya tanpa memahami makna dan etika penggunaan.</p>
+    <p>• Mengabaikan keselamatan kerja (K3) saat menggunakan alat potong atau pewarna.</p>
+  </div>
+
+  <!-- ===== 1.6 ===== -->
+  <h2>1.6 Peran Tekstil Bahan Alam dalam Kurikulum Merdeka</h2>
+  <p>Dalam Kurikulum Merdeka, mata pelajaran Prakarya di Fase D (SMP) bertujuan mengembangkan <b>kompetensi kreatif</b> dan <b>kearifan lokal</b>. Pertemuan 1 ini selaras dengan:</p>
+  <ul>
+    <li><b>Elemen:</b> Kerajinan (Craft)</li>
+    <li><b>Capaian Pembelajaran:</b> Peserta didik mampu mengidentifikasi bahan, alat, dan teknik pembuatan produk kerajinan tekstil serta memahami nilai fungsi dan estetika produk.</li>
+    <li><b>Profil Pelajar Pancasila:</b> Kreatif, Bernalar Kritis, dan Berkebinekaan Global.</li>
+  </ul>
+
+  <!-- ===== KESIMPULAN ===== -->
+  <h2>Kesimpulan</h2>
+  <p>Tekstil adalah sistem kompleks yang mencakup bahan, proses, produk, dan makna budaya. Ruang lingkup tekstil bahan alam meliputi serat nabati, hewani, dan mineral yang diolah menjadi produk kerajinan melalui teknik tenun, simpul, celup, rajut, dan lainnya. Pemahaman ini menjadi fondasi kritis bagi siswa sebelum memasuki tahap perancangan dan produksi pada pertemuan-pertemuan berikutnya.</p>
+  <p>Dengan memahami <i>asal-usul</i> bahan, siswa tidak hanya menjadi pengrajin yang terampil, tetapi juga <b>penghargai alam</b>, <b>pelestari budaya</b>, dan <b>calon wirausahawan</b> yang sadar keberlanjutan.</p>
+
+  <!-- ===== DAFTAR PUSTAKA ===== -->
+  <h2>📚 Daftar Pustaka</h2>
+  <ol>
+    <li>Amabile, T. M. (1996). <i>Creativity in Context</i>. Boulder: Westview Press.</li>
+    <li>Budiyanto, A. (2019). <i>Dasar-Dasar Kerajinan</i>. Yogyakarta: Pustaka Pelajar.</li>
+    <li>Gardner, H. (1983). <i>Frames of Mind</i>. New York: Basic Books.</li>
+    <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <i>Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran</i>. Jakarta: Kemendikbudristek.</li>
+    <li>Piaget, J. (1950). <i>The Psychology of Intelligence</i>. London: Routledge.</li>
+    <li>Soeparno. (2015). <i>Strategi Pembelajaran Prakarya</i>. Jakarta: Bumi Aksara.</li>
+    <li>Theresia, S. (2018). <i>Teknik Kerajinan Tekstil</i>. Jakarta: Direktorat Pembinaan SMK.</li>
+    <li>Vygotsky, L. S. (1978). <i>Mind in Society</i>. Cambridge: Harvard University Press.</li>
+    <li>Wibowo, A. P. (2020). <i>Kerajinan Tangan dan Kewirausahaan</i>. Bandung: Yrama Widya.</li>
+  </ol>
+
+</div>
+
+<!-- ===== NAV ANTAR PERTEMUAN ===== -->
+<div class="ch-nav">
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="index.html">← Kembali ke Daftar Bab</a>
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-gold" href="2.html">Pertemuan 2: Alat Pembuatan Produk Kerajinan Tekstil →</a>
+</div>
+
+<!-- ============================================================
+     UJI FORMATIF
+============================================================ -->
+<div class="test-section" id="ujian">
+  <div class="test-inner">
+    <h2>📋 Uji Formatif Pertemuan 1</h2>
+    <p class="test-sub">Ruang Lingkup Tekstil &amp; Produk Kerajinan Tekstil Bahan Alam<br>10 PG (skor 10/soal) + 5 Essay (skor 20/soal) = <b>200 poin</b></p>
+
+    <form id="formUjian" action="https://formsubmit.co/oktavianimelsa26@gmail.com" method="POST">
+      <!-- formSubmit config -->
+      <input type="hidden" name="_subject" value="📩 Hasil Uji Formatif Pertemuan 1 — Prakarya Kelas 9">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" id="nextUrl">
+
+      <!-- DATA SISWA -->
+      <div class="test-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="grid2">
+          <div class="field">
+            <label>Nama Lengkap <span class="req-star">*</span></label>
+            <input type="text" name="Nama" id="nama" required placeholder="Contoh: Ahmad Fauzi">
+          </div>
+          <div class="field">
+            <label>NIS / NISN <span class="req-star">*</span></label>
+            <input type="text" name="NIS" id="nis" required placeholder="Contoh: 2024091234">
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Kelas <span class="req-star">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">— Pilih Kelas —</option>
+              <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+              <option>IX-D</option><option>IX-E</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Semester <span class="req-star">*</span></label>
+            <select name="Semester" required>
+              <option value="">— Pilih Semester —</option>
+              <option>Ganjil</option><option>Genap</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>📅 Tanggal Ujian <span class="req-star">*</span></label>
+            <input type="date" name="Tanggal" required>
+          </div>
+          <div class="field">
+            <label>Institusi</label>
+            <input type="text" name="Institusi" value="SMP IT ABI Center" readonly style="background:#f5f5f5">
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <div class="test-card">
+        <h3>📋 Bagian A – Pilihan Ganda (10 Soal × 10 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Pilih <b>satu</b> jawaban paling tepat untuk setiap soal.</p>
+
+        <div class="q-item"><p><span class="q-num">1.</span> Secara etimologis, kata "tekstil" berasal dari bahasa Latin <i>texere</i> yang berarti...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg1" value="a" required> a. Menganyam</label>
+            <label><input type="radio" name="pg1" value="b"> b. Menenun</label>
+            <label><input type="radio" name="pg1" value="c"> c. Mewarnai</label>
+            <label><input type="radio" name="pg1" value="d"> d. Memotong</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">2.</span> Berikut ini yang termasuk serat alam nabati (selulosa) adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg2" value="a" required> a. Wol dan Sutera</label>
+            <label><input type="radio" name="pg2" value="b"> b. Polyester dan Nylon</label>
+            <label><input type="radio" name="pg2" value="c"> c. Kapas dan Rami</label>
+            <label><input type="radio" name="pg2" value="d"> d. Rayon dan Spandex</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">3.</span> Teknik pembuatan tekstil yang menyilangkan benang lungsi dan pakan disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg3" value="a" required> a. Rajut (Knitting)</label>
+            <label><input type="radio" name="pg3" value="b"> b. Non-woven</label>
+            <label><input type="radio" name="pg3" value="c"> c. Tenun (Woven)</label>
+            <label><input type="radio" name="pg3" value="d"> d. Felt</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">4.</span> Serat yang berasal dari kulit batang tanaman dan banyak digunakan untuk tas serta hiasan dinding adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg4" value="a" required> a. Kapas</label>
+            <label><input type="radio" name="pg4" value="b"> b. Rami</label>
+            <label><input type="radio" name="pg4" value="c"> c. Sutera</label>
+            <label><input type="radio" name="pg4" value="d"> d. Wol</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">5.</span> Menurut teori Piaget, siswa belajar keterampilan tekstil paling efektif melalui...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg5" value="a" required> a. Membaca buku saja</label>
+            <label><input type="radio" name="pg5" value="b"> b. Interaksi langsung dengan objek (learning by doing)</label>
+            <label><input type="radio" name="pg5" value="c"> c. Mendengarkan ceramah guru</label>
+            <label><input type="radio" name="pg5" value="d"> d. Menonton video tanpa praktik</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">6.</span> Konsep <i>Zone of Proximal Development</i> (ZPD) dikemukakan oleh...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg6" value="a" required> a. Howard Gardner</label>
+            <label><input type="radio" name="pg6" value="b"> b. Jean Piaget</label>
+            <label><input type="radio" name="pg6" value="c"> c. Lev Vygotsky</label>
+            <label><input type="radio" name="pg6" value="d"> d. Robert Gagné</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">7.</span> Produk kerajinan tekstil yang dibuat dengan mengikat kain lalu mencelup warna disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg7" value="a" required> a. Batik tulis</label>
+            <label><input type="radio" name="pg7" value="b"> b. Songket</label>
+            <label><input type="radio" name="pg7" value="c"> c. Celup Ikat (Tie Dye)</label>
+            <label><input type="radio" name="pg7" value="d"> d. Makrame</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">8.</span> Uji bakar untuk mengidentifikasi serat kapas menghasilkan ciri...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg8" value="a" required> a. Meleleh dan bau kimia</label>
+            <label><input type="radio" name="pg8" value="b"> b. Abu halus dan bau kertas terbakar</label>
+            <label><input type="radio" name="pg8" value="c"> c. Bulu terbakar dan bau protein</label>
+            <label><input type="radio" name="pg8" value="d"> d. Tidak terbakar sama sekali</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">9.</span> Dalam Kurikulum Merdeka, Prakarya Fase D bertujuan mengembangkan kompetensi...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg9" value="a" required> a. Akademik murni</label>
+            <label><input type="radio" name="pg9" value="b"> b. Kreatif dan kearifan lokal</label>
+            <label><input type="radio" name="pg9" value="c"> c. Olahraga dan seni musik</label>
+            <label><input type="radio" name="pg9" value="d"> d. Teknologi informasi saja</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">10.</span> Motif tenun "Pucuk Rebung" dari Minangkabau melambangkan...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg10" value="a" required> a. Kemewahan dan kekayaan</label>
+            <label><input type="radio" name="pg10" value="b"> b. Harapan untuk tumbuh</label>
+            <label><input type="radio" name="pg10" value="c"> c. Kesedihan dan kehilangan</label>
+            <label><input type="radio" name="pg10" value="d"> d. Perang dan keberanian</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B: ESSAY -->
+      <div class="test-card">
+        <h3>✍️ Bagian B – Essay (5 Soal × 20 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Jawab dengan lengkap, jelas, dan gunakan bahasa sendiri.</p>
+
+        <div class="q-item">
+          <p><span class="q-num">1.</span> Jelaskan pengertian tekstil dan uraikan ruang lingkupnya berdasarkan empat dimensi (bahan, proses, produk, budaya)!</p>
+          <textarea name="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">2.</span> Bandingkan karakteristik serat nabati (kapas, rami) dengan serat hewani (sutera, wol) dalam hal sumber, sifat fisik, dan kegunaannya untuk kerajinan!</p>
+          <textarea name="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">3.</span> Bagaimana teori konstruktivisme Piaget dan Vygotsky relevan dengan pembelajaran kerajinan tekstil di SMP? Berikan contoh konkret penerapannya!</p>
+          <textarea name="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">4.</span> Analisis peran kerajinan tekstil bahan alam dalam tiga aspek: nilai budaya, nilai ekonomi, dan keberlanjutan lingkungan. Berikan contoh produk nyata dari daerah Anda!</p>
+          <textarea name="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">5.</span> Rancang sebuah ide produk kerajinan tekstil bahan alam sederhana yang dapat dibuat siswa kelas 9. Jelaskan bahan, teknik, fungsi, dan nilai estetikanya!</p>
+          <textarea name="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+      </div>
+
+      <!-- SKOR -->
+      <div class="score-box">
+        <div class="big" id="skorTotal">0</div>
+        <div class="detail" id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100</div>
+        <div class="detail" style="margin-top:.5rem;font-size:.85rem">Skor maksimal: 200 poin</div>
+      </div>
+
+      <div class="form-msg" id="formMsg"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="test-btns">
+        <button type="submit" class="btn btn-gold" id="btnKirim">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+        <button type="button" class="btn btn-blue" onclick="hitungSkor()">📊 Hitung Skor PG</button>
+        <button type="button" class="btn btn-green" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+        <button type="button" class="btn btn-amber" onclick="unduhSkor()">📄 Unduh Skor Saja</button>
+        <button type="button" class="btn btn-red" onclick="resetForm()">🔄 Mulai Ulang</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:var(--navy);color:#b9c6d6;text-align:center;padding:2rem 1.2rem;font-size:.9rem">
+  © 2026 Melsa Oktaviani, S.Pd., Gr. — SMP IT ABI Center<br>
+  📧 <a href="mailto:oktavianimelsa26@gmail.com" style="color:var(--gold)">oktavianimelsa26@gmail.com</a> |
+  <a href="index.html" style="color:var(--gold)">Beranda</a> |
+  <a href="respon-pembaca.html" target="_blank" style="color:var(--gold)">Respon Pembaca</a>
+  <p style="font-style:italic;margin-top:.8rem;color:#8fa3b8">"Setiap helai benang adalah doa yang dianyam dengan tangan."</p>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT: SKORING, PDF, FORM
+============================================================ -->
+<script>
+// Kunci jawaban PG (a=0, b=1, c=2, d=3)
+const kunci = {pg1:'b',pg2:'c',pg3:'c',pg4:'b',pg5:'b',pg6:'c',pg7:'c',pg8:'b',pg9:'b',pg10:'b'};
+
+function hitungSkor(){
+  let skorA = 0;
+  for(let i=1;i<=10;i++){
+    const sel = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(sel && sel.value === kunci['pg'+i]) skorA += 10;
+  }
+  // Essay: guru menilai manual, sementara dihitung 0
+  let skorB = 0;
+  const total = skorA + skorB;
+  document.getElementById('skorTotal').textContent = total;
+  document.getElementById('skorDetail').textContent =
+    `Bagian A (PG): ${skorA}/100 | Bagian B (Essay): ${skorB}/100 (dinilai guru)`;
+  return total;
+}
+
+function resetForm(){
+  if(!confirm('Yakin ingin mengosongkan semua jawaban?')) return;
+  document.getElementById('formUjian').reset();
+  document.getElementById('skorTotal').textContent = '0';
+  document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): 0/100';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// Unduh PDF lengkap (mencetak seluruh halaman)
+function unduhPDF(){
+  window.print();
+}
+
+// Unduh skor saja (TXT)
+function unduhSkor(){
+  const total = hitungSkor();
+  const nama = document.getElementById('nama').value || '(Belum diisi)';
+  const nis  = document.getElementById('nis').value  || '(Belum diisi)';
+  const kelas= document.getElementById('kelas').value|| '(Belum diisi)';
+  const blob = new Blob([
+    `HASIL UJI FORMATIF — PERTEMUAN 1\n` +
+    `Prakarya Kelas 9: Ruang Lingkup Tekstil & Produk Kerajinan Tekstil Bahan Alam\n` +
+    `============================================\n` +
+    `Nama    : ${nama}\n` +
+    `NIS     : ${nis}\n` +
+    `Kelas   : ${kelas}\n` +
+    `Tanggal : ${new Date().toLocaleDateString('id-ID')}\n` +
+    `--------------------------------------------\n` +
+    `Skor PG (Bagian A)    : ${total}/100\n` +
+    `Skor Essay (Bagian B) : Dinilai guru\n` +
+    `Total                 : ${total} + essay\n` +
+    `============================================\n` +
+    `Catatan: Skor essay akan dinilai oleh Ibu Melsa Oktaviani, S.Pd., Gr.\n`
+  ], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `Skor_Uji_Formatif_Pertemuan1_${nama.replace(/\s+/g,'_')}.txt`;
+  a.click();
+}
+
+// Validasi & submit
+document.getElementById('formUjian').addEventListener('submit', function(e){
+  // Set _next ke halaman ini agar user kembali setelah submit
+  document.getElementById('nextUrl').value = location.href;
+
+  // Cek PG terisi semua
+  let pgLengkap = true;
+  for(let i=1;i<=10;i++){
+    if(!document.querySelector(`input[name="pg${i}"]:checked`)){pgLengkap=false;break;}
+  }
+  if(!pgLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 10 soal pilihan ganda terlebih dahulu!');
+    return;
+  }
+  // Cek essay terisi
+  let essayLengkap = true;
+  for(let i=1;i<=5;i++){
+    const ta = document.querySelector(`textarea[name="essay${i}"]`);
+    if(!ta || ta.value.trim().length < 10){essayLengkap=false;break;}
+  }
+  if(!essayLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon isi semua 5 soal essay dengan jawaban yang memadai (min. 10 karakter)!');
+    return;
+  }
+  // Hitung skor PG sebelum submit
+  hitungSkor();
+  // Tambahkan skor ke form
+  const skorInput = document.createElement('input');
+  skorInput.type = 'hidden';
+  skorInput.name = 'Skor_PG_Otomatis';
+  skorInput.value = document.getElementById('skorTotal').textContent + ' / 100 (PG)';
+  this.appendChild(skorInput);
+  // Izinkan submit
+});
+</script>
+
+</body>
+</html>

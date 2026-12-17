@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 6 — Membuat Desain Produk Makrame Tali Katun | Prakarya Kelas 9</title>
+<meta name="description" content="Materi Pertemuan 6: Membuat Desain Produk dan Kerajinan Pengolahan Bahan – Makrame Tali Katun — Prakarya Kelas 9, Melsa Oktaviani, S.Pd., Gr.">
+<style>
+  :root{--navy:#12263f;--navy2:#1d3557;--gold:#e8a33d;--terra:#c96f4a;--cream:#faf6ef;--ink:#2b2b2b;--line:#e3ddd2;--green:#2e7d32;--blue:#1565c0;--red:#b71c1c;--amber:#f9a825}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--navy2)}
+  header{position:sticky;top:0;z-index:100;background:var(--navy);box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.2rem;flex-wrap:wrap;gap:.5rem}
+  nav .brand{color:#fff;font-weight:700}
+  nav .brand span{color:var(--gold)}
+  nav ul{display:flex;list-style:none;gap:1rem;flex-wrap:wrap}
+  nav ul a{color:#dfe7f0;text-decoration:none;font-size:.9rem}
+  nav ul a:hover{color:var(--gold)}
+  .ch-hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 55%,#2a4a6b);color:#fff;padding:3.5rem 1.2rem 2.5rem;text-align:center}
+  .ch-hero .badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:.3rem 1rem;border-radius:20px;font-size:.85rem;margin-bottom:1rem}
+  .ch-hero h1{font-size:2rem;line-height:1.3;max-width:800px;margin:0 auto .8rem}
+  .ch-hero p{max-width:700px;margin:0 auto 1.5rem;color:#cfd9e6;font-size:1rem}
+  .ch-hero .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#f0b858}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-amber{background:var(--amber);color:#333}
+  .content{max-width:900px;margin:auto;padding:2.5rem 1.2rem}
+  .content h2{color:var(--navy);font-size:1.5rem;margin:2.2rem 0 1rem;padding-bottom:.4rem;border-bottom:3px solid var(--gold)}
+  .content h3{color:var(--navy2);font-size:1.15rem;margin:1.6rem 0 .7rem}
+  .content h4{color:var(--terra);margin:1.2rem 0 .5rem}
+  .content p{margin-bottom:1rem;text-align:justify}
+  .content ul,.content ol{margin:0 0 1rem 1.6rem}
+  .content li{margin-bottom:.4rem}
+  .box{border-radius:10px;padding:1.2rem 1.4rem;margin:1.4rem 0;border-left:5px solid}
+  .box-key{background:#e3f2fd;border-color:var(--blue)}
+  .box-case{background:#fff3e0;border-color:var(--terra)}
+  .box-tip{background:#e8f5e9;border-color:var(--green)}
+  .box-warn{background:#fce4ec;border-color:var(--red)}
+  .box-ref{background:#f3e5f5;border-color:#7b1fa2}
+  .box h4{margin-top:0}
+  .box-title{font-weight:700;display:flex;align-items:center;gap:.4rem;margin-bottom:.5rem}
+  table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.92rem;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.07);border-radius:8px;overflow:hidden}
+  thead{background:var(--navy2);color:#fff}
+  th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+  tbody tr:hover{background:#f9f4eb}
+  td:first-child{font-weight:600;color:var(--navy)}
+  .video-wrap{margin:1.5rem 0;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+  .video-wrap iframe{width:100%;aspect-ratio:16/9;border:none;display:block}
+  .video-note{font-size:.82rem;color:#777;padding:.5rem .8rem;background:#f5f5f5}
+  .ch-nav{max-width:900px;margin:auto;padding:2rem 1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:2px solid var(--line)}
+  .test-section{background:var(--navy);color:#fff;padding:3rem 1.2rem;margin-top:2rem}
+  .test-inner{max-width:900px;margin:auto}
+  .test-inner h2{color:var(--gold);font-size:1.6rem;text-align:center;margin-bottom:.4rem}
+  .test-inner .test-sub{text-align:center;color:#b9c6d6;margin-bottom:2rem;font-size:.95rem}
+  .test-card{background:#fff;color:var(--ink);border-radius:12px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+  .test-card h3{color:var(--navy);margin-bottom:1rem;font-size:1.1rem}
+  .field{margin-bottom:1rem}
+  .field label{display:block;font-weight:600;margin-bottom:.3rem;font-size:.9rem}
+  .field input,.field select,.field textarea{width:100%;padding:.6rem .8rem;border:2px solid var(--line);border-radius:6px;font-size:.95rem;font-family:inherit;transition:.2s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);outline:none}
+  .field textarea{min-height:100px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .q-item{padding:1rem;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem;background:#fafafa}
+  .q-item .q-num{font-weight:700;color:var(--navy2)}
+  .q-item .opts{margin-top:.6rem}
+  .q-item .opts label{display:block;padding:.35rem .6rem;border-radius:5px;cursor:pointer;font-size:.92rem;transition:.15s}
+  .q-item .opts label:hover{background:#f0e6d6}
+  .q-item .opts input{margin-right:.5rem}
+  .score-box{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;border-radius:12px;padding:1.5rem;text-align:center;margin:1.5rem 0}
+  .score-box .big{font-size:3rem;font-weight:800;color:var(--gold)}
+  .score-box .detail{font-size:.9rem;color:#b9c6d6;margin-top:.4rem}
+  .test-btns{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}
+  .test-btns .btn{font-size:.88rem;padding:.6rem 1.2rem}
+  .req-star{color:var(--red)}
+  .form-msg{padding:1rem;border-radius:8px;margin:1rem 0;font-weight:600;display:none}
+  .form-msg.ok{background:#e8f5e9;color:var(--green);border:1px solid var(--green)}
+  .form-msg.err{background:#fce4ec;color:var(--red);border:1px solid var(--red)}
+  @media(max-width:700px){
+    .grid2{grid-template-columns:1fr}
+    .ch-hero h1{font-size:1.5rem}
+    .test-btns{flex-direction:column;align-items:center}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav>
+    <div class="brand">🧵 Prakarya <span>Kelas 9</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="ch-hero">
+  <span class="badge">Pertemuan 6 — Bab 2</span>
+  <h1>Membuat Desain Produk dan Kerajinan Pengolahan Bahan – Makrame Tali Katun</h1>
+  <p>Menerjemahkan inspirasi menjadi rencana kerja nyata: merancang sketsa, membaca blueprint makrame, menghitung kebutuhan bahan, dan memilih simpul dasar sebelum tangan mulai berkarya.</p>
+  <div class="btns">
+    <a class="btn btn-outline" href="5.html">← Pertemuan 5</a>
+    <a class="btn btn-gold" href="#sub1">Mulai Membaca</a>
+    <a class="btn btn-outline" href="7.html">Pertemuan Berikutnya →</a>
+  </div>
+</div>
+
+<!-- ===== MATERI ===== -->
+<div class="content">
+
+  <h2>Pendahuluan</h2>
+  <p>Pada pertemuan sebelumnya, siswa telah mempelajari cara mencari dan menganalisis referensi serta memahami pengolahan bahan. Kini, di Pertemuan 6, siswa memasuki tahap krusial dalam proses desain: <b>merancang produk</b>. Dalam dunia kerajinan profesional, tidak ada pengrajin yang langsung bekerja tanpa rencana. Mereka selalu memulai dengan <b>sketsa</b>, <b>blueprint</b> (pola simpul), dan <b>perhitungan bahan</b>.</p>
+  <p>Pertemuan ini berfokus pada proyek <b>Makrame Tali Katun</b>. Siswa akan belajar menerjemahkan ide menjadi gambar teknis, mengenal <b>simbol-simbol simpul dasar</b>, serta menghitung berapa meter tali yang dibutuhkan agar tidak kekurangan atau terbuang sia-sia. Tahap ini melatih ketelitian, logika, dan rasa estetika sebelum eksekusi fisik pada Pertemuan 7.</p>
+  <p>Menurut <b>Lawson (2005)</b> dalam bukunya <i>How Designers Think</i>, proses desain adalah siklus iteratif antara berpikir (merancang) dan membuat (prototipe). Sementara <b>Wong (2016)</b> menekankan bahwa prinsip estetika seperti keseimbangan (balance) dan proporsi harus direncanakan sejak tahap sketsa agar produk akhir terlihat harmonis.</p>
+
+  <!-- VIDEO -->
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID_6" title="Desain Produk dan Simpul Dasar Makrame" allowfullscreen loading="lazy"></iframe>
+    <div class="video-note">🎬 Video Pengantar: Cara Membuat Sketsa dan Blueprint Makrame untuk Pemula — Sumber: YouTube / Kanal Pendidikan</div>
+  </div>
+
+  <!-- KEY CONCEPTS -->
+  <div class="box box-key">
+    <div class="box-title">🔑 Konsep Kunci</div>
+    <p><b>Desain Produk:</b> Rencana visual dan teknis tentang bentuk, ukuran, bahan, dan cara pembuatan suatu produk kerajinan.</p>
+    <p><b>Blueprint / Pattern Diagram:</b> Gambar teknis bersimbol yang menunjukkan urutan dan jenis simpul makrame dari atas ke bawah.</p>
+    <p><b>Bill of Materials (BOM):</b> Daftar rinci bahan dan alat yang dibutuhkan beserta ukurannya untuk menyelesaikan satu produk.</p>
+    <p><b>Simpul Dasar (Basic Knots):</b> Teknik mengikat tali fundamental dalam makrame (Lark's Head, Square Knot, Half Knot, Gathering Knot).</p>
+  </div>
+
+  <!-- ===== 6.1 ===== -->
+  <h2 id="sub1">6.1 Tahapan Merancang Produk Kerajinan Makrame</h2>
+  <p>Merancang produk makrame tidak bisa dilakukan secara acak. Ada alur sistematis yang harus dilalui agar produk yang dihasilkan sesuai dengan fungsi, estetika, dan anggaran bahan. Berikut adalah 5 tahapan merancang produk makrame:</p>
+
+  <table>
+    <thead><tr><th>Tahap</th><th>Aktivitas</th><th>Output</th></tr></thead>
+    <tbody>
+      <tr><td>1. Ideasi</td><td>Menentukan jenis produk (gantungan pot, wall hanging, tas) dan gaya (bohemian, minimalis, modern)</td><td>Konsep awal produk</td></tr>
+      <tr><td>2. Sketsa Visual</td><td>Menggambar bentuk akhir produk secara 3D atau perspektif</td><td>Sketsa tangan berwarna</td></tr>
+      <tr><td>3. Blueprint / Pola Simpul</td><td>Menggambar diagram 2D dengan simbol simpul dari atas ke bawah</td><td>Pola makrame (cording diagram)</td></tr>
+      <tr><td>4. Perhitungan Bahan</td><td>Menghitung panjang dan jumlah tali berdasarkan blueprint</td><td>Bill of Materials (BOM)</td></tr>
+      <tr><td>5. Prototipe Mini</td><td>Membuat versi kecil dengan tali murah untuk menguji pola</td><td>Prototipe skala 1:4 atau 1:2</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-case">
+    <div class="box-title">📖 Studi Kasus 1: Pentingnya Blueprint</div>
+    <p>Siswa bernama Raka langsung memotong tali dan menyimpul tanpa membuat blueprint. Di tengah jalan, ia lupa urutan simpul yang digunakan di baris sebelumnya. Hasilnya, pola makrame-nya tidak simetris dan ia harus membongkar ulang 2 jam pekerjaannya. Setelah kejadian itu, Raka selalu membuat <b>blueprint di kertas kotak-kotak</b> sebelum memotong tali.</p>
+    <p><b>Pembelajaran:</b> Blueprint adalah "peta" yang mencegah pengrajin tersesat di tengah proses berkarya. Waktu 15 menit untuk merancang bisa menghemat 2 jam kerja sia-sia.</p>
+  </div>
+
+  <!-- ===== 6.2 ===== -->
+  <h2>6.2 Mengenal Simpul Dasar Makrame</h2>
+  <p>Sebelum merancang, siswa harus mengenal "kosakata" makrame, yaitu simpul-simpul dasar. Hampir semua produk makrame di dunia dibangun dari kombinasi 4 simpul utama ini:</p>
+
+  <h3>6.2.1 Empat Simpul Utama</h3>
+  <table>
+    <thead><tr><th>Nama Simpul</th><th>Nama Inggris</th><th>Fungsi</th><th>Karakteristik Visual</th></tr></thead>
+    <tbody>
+      <tr><td>Simpul Kepala</td><td>Lark's Head Knot</td><td>Menambatkan tali ke ring, dowel, atau tali utama</td><td>Berbentuk seperti huruf "V" terbalik atau kepala burung</td></tr>
+      <tr><td>Simpul Mati / Kotak</td><td>Square Knot</td><td>Membuat pola datar, lebar, dan kuat</td><td>Berbentuk kotak/rectangular, simetris kiri-kanan</td></tr>
+      <tr><td>Simpul Setengah</td><td>Half Knot</td><td>Membuat pola spiral atau heliks</td><td>Berpilin seperti tali telepon atau spiral</td></tr>
+      <tr><td>Simpul Gantung / Pembungkus</td><td>Gathering / Wrapping Knot</td><td>Mengikat erat sekumpulan tali di bagian bawah (fringe)</td><td>Berbentuk tabung kecil yang mengunci tali</td></tr>
+    </tbody>
+  </table>
+
+  <h3>6.2.2 Simbol dalam Blueprint Makrame</h3>
+  <p>Dalam gambar teknis (blueprint), setiap simpul memiliki simbol standar internasional agar mudah dibaca oleh pengrajin di seluruh dunia:</p>
+  <ul>
+    <li><b>Lark's Head:</b> Digambarkan sebagai lingkaran kecil di atas garis horizontal (tali tumpuan).</li>
+    <li><b>Square Knot:</b> Digambarkan sebagai dua busur berlawanan arah yang bertemu di tengah (seperti kepang datar).</li>
+    <li><b>Half Knot:</b> Digambarkan sebagai satu busur berulang ke arah yang sama (menunjukkan spiral).</li>
+    <li><b>Gathering Knot:</b> Digambarkan sebagai elips atau tabung yang melilit sekelompok garis vertikal.</li>
+  </ul>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Menghafal Simpul</div>
+    <p>• <b>Lark's Head</b> = "Kepalan tangan" yang mencengkeram ring.</p>
+    <p>• <b>Square Knot</b> = "Kiri atas, kanan bawah; kanan atas, kiri bawah" (pantun simpul).</p>
+    <p>• <b>Half Knot</b> = Square knot yang hanya dilakukan satu sisi berulang-ulang.</p>
+    <p>• <b>Gathering Knot</b> = "Pelukan erat" untuk mengakhiri karya.</p>
+  </div>
+
+  <!-- ===== 6.3 ===== -->
+  <h2>6.3 Membuat Sketsa dan Blueprint</h2>
+  <p>Setelah memahami simpul, siswa mulai menggambar. Ada dua jenis gambar yang harus dibuat: <b>sketsa visual</b> (untuk melihat bentuk akhir) dan <b>blueprint</b> (untuk panduan teknis).</p>
+
+  <h3>6.3.1 Perbedaan Sketsa dan Blueprint</h3>
+  <table>
+    <thead><tr><th>Aspek</th><th>Sketsa Visual</th><th>Blueprint (Pola)</th></tr></thead>
+    <tbody>
+      <tr><td>Tujuan</td><td>Menunjukkan estetika dan bentuk 3D produk</td><td>Menunjukkan urutan teknis simpul</td></tr>
+      <tr><td>Gaya Gambar</td><td>Perspektif, berwarna, ada bayangan</td><td>2D, hitam putih, menggunakan simbol</td></tr>
+      <tr><td>Detail</td><td>Fokus pada proporsi dan gaya</td><td>Fokus pada jumlah tali dan jenis simpul</td></tr>
+      <tr><td>Pengguna</td><td>Klien, guru, portofolio</td><td>Pengrajin (diri sendiri)</td></tr>
+    </tbody>
+  </table>
+
+  <h3>6.3.2 Langkah Membuat Blueprint Makrame</h3>
+  <ol>
+    <li><b>Siapkan kertas kotak-kotak (grid):</b> Setiap kotak mewakili satu "unit" simpul.</li>
+    <li><b>Gambar garis horizontal atas:</b> Ini adalah ring kayu atau dowel tempat tali digantung.</li>
+    <li><b>Tandai titik Lark's Head:</b> Beri tanda lingkaran kecil di garis atas untuk setiap tali.</li>
+    <li><b>Gambar pola Square Knot:</b> Gunakan simbol busur bersilangan. Ingat: 1 square knot membutuhkan <b>4 helai tali</b>.</li>
+    <li><b>Beri jarak (spacing):</b> Tentukan berapa cm jarak antar simpul (biasanya 2-4 cm).</li>
+    <li><b>Akhiri dengan Gathering Knot:</b> Gambar elips yang melilit semua tali di bagian bawah.</li>
+    <li><b>Beri label:</b> Tulis jumlah tali, diameter tali, dan panjang akhir yang diinginkan.</li>
+  </ol>
+
+  <!-- ===== 6.4 ===== -->
+  <h2>6.4 Perhitungan Bahan (Bill of Materials)</h2>
+  <p>Kesalahan paling umum pemula adalah <b>memotong tali terlalu pendek</b>. Dalam makrame, panjang tali awal harus berkali-kali lipat dari panjang produk akhir karena tali "dimakan" oleh simpul.</p>
+
+  <h3>6.4.1 Rumus Umum Panjang Tali</h3>
+  <table>
+    <thead><tr><th>Jenis Simpul</th><th>Pengali Panjang Tali</th><th>Contoh Perhitungan</th></tr></thead>
+    <tbody>
+      <tr><td>Lark's Head (tambatan)</td><td>1x panjang akhir</td><td>Produk 30 cm → tali 30 cm (dilipat 2)</td></tr>
+      <tr><td>Square Knot</td><td>4x - 6x panjang akhir</td><td>Produk 30 cm → tali 120-180 cm</td></tr>
+      <tr><td>Half Knot (Spiral)</td><td>6x - 8x panjang akhir</td><td>Produk 30 cm → tali 180-240 cm</td></tr>
+      <tr><td>Fringe (umbai panjang)</td><td>1x panjangFRINGE + 5 cm</td><td>Fringe 20 cm → tali 25 cm</td></tr>
+    </tbody>
+  </table>
+
+  <h3>6.4.2 Contoh Bill of Materials (BOM) untuk Gantungan Pot</h3>
+  <p>Berikut contoh BOM untuk proyek gantungan pot sederhana (diameter ring 10 cm, tinggi 40 cm):</p>
+  <table>
+    <thead><tr><th>No</th><th>Nama Bahan</th><th>Spesifikasi</th><th>Jumlah</th><th>Panjang per Unit</th><th>Total Panjang</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Tali katun twisted</td><td>Diameter 4mm, warna natural</td><td>8 helai</td><td>300 cm</td><td>24 meter</td></tr>
+      <tr><td>2</td><td>Cincin kayu</td><td>Diameter 10 cm</td><td>1 buah</td><td>—</td><td>1 buah</td></tr>
+      <tr><td>3</td><td>Manik kayu (opsional)</td><td>Diameter 1 cm, lubang 5mm</td><td>8 buah</td><td>—</td><td>8 buah</td></tr>
+      <tr><td>4</td><td>Lem tekstil</td><td>UHU atau sejenisnya</td><td>1 tube kecil</td><td>—</td><td>1 tube</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-warn">
+    <div class="box-title">⚠️ Kesalahan Umum Perhitungan Bahan</div>
+    <p>• <b>Tidak menambahkan cadangan:</b> Selalu tambahkan <b>10-20%</b> dari total perhitungan untuk mengantisipasi kesalahan simpul atau potongan yang tidak rata.</p>
+    <p>• <b>Mengabaikan diameter tali:</b> Tali 5mm membutuhkan pengali lebih besar daripada tali 3mm karena volume simpul lebih besar.</p>
+    <p>• <b>Lupa menghitung tali untuk Gathering Knot:</b> Simpul pengunci di bawah membutuhkan 1 helai tali tambahan sepanjang 50-100 cm untuk melilit.</p>
+  </div>
+
+  <!-- ===== 6.5 ===== -->
+  <h2>6.5 Prinsip Estetika dalam Desain Makrame</h2>
+  <p>Agar produk makrame tidak hanya kuat tetapi juga indah, siswa perlu menerapkan prinsip-prinsip desain berikut:</p>
+
+  <table>
+    <thead><tr><th>Prinsip Estetika</th><th>Penjelasan</th><th>Penerapan di Makrame</th></tr></thead>
+    <tbody>
+      <tr><td>Balance (Keseimbangan)</td><td>Kesamaan berat visual di kedua sisi</td><td>Menggunakan pola simetris kiri-kanan pada wall hanging</td></tr>
+      <tr><td>Proportion (Proporsi)</td><td>Perbandingan ukuran antar elemen</td><td>Ukuran ring tidak boleh lebih besar dari tinggi total produk</td></tr>
+      <tr><td>Rhythm (Irama)</td><td>Pengulangan elemen yang menciptakan gerakan mata</td><td>Mengulang pola square knot setiap 3 cm secara konsisten</td></tr>
+      <tr><td>Emphasis (Penekanan)</td><td>Titik fokus yang menarik perhatian</td><td>Menambahkan manik kayu berwarna di tengah pola natural</td></tr>
+      <tr><td>Unity (Kesatuan)</td><td>Keseluruhan elemen terlihat harmonis</td><td>Menggunakan satu jenis tali dan warna yang konsisten</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ===== 6.6 ===== -->
+  <h2>6.6 Landasan Teori</h2>
+
+  <h3>6.6.1 Teori Proses Desain (Bryan Lawson, 2005)</h3>
+  <p>Lawson menyatakan bahwa desain adalah proses <b>problem-solving</b> yang bersifat iteratif. Pengrajin tidak langsung mendapat solusi sempurna di percobaan pertama. Mereka membuat sketsa, menguji (prototipe), mengevaluasi, lalu merevisi. Dalam konteks makrame, prototipe mini dengan tali bekas sangat dianjurkan sebelum menggunakan tali baru.</p>
+
+  <h3>6.6.2 Teori Estetika (Felix Sumamora, 2010)</h3>
+  <p>Dalam bukunya <i>Estetika Dasar</i>, Sumamora menjelaskan bahwa keindahan dalam kerajinan tangan lahir dari <b>keteraturan dalam keragaman</b>. Makrame yang indah bukan yang paling rumit, tetapi yang memiliki ritme simpul konsisten, proporsi seimbang, dan finishing yang rapi.</p>
+
+  <h3>6.6.3 Teori K3 dalam Perancangan</h3>
+  <p>Perancangan yang baik juga memperhitungkan keselamatan. Misalnya: merancang produk dengan <b>fringe (umbai) tidak terlalu panjang</b> jika ditujukan untuk kamar anak (risiko terjerat), atau memilih <b>ring kayu tanpa splinter</b> untuk menghindari luka.</p>
+
+  <div class="box box-ref">
+    <div class="box-title">📚 Referensi Teoretis</div>
+    <p>Lawson, B. (2005). <i>How Designers Think: The Design Process Demystified</i> (4th ed.). Oxford: Architectural Press.</p>
+    <p>Sumamora, F. (2010). <i>Estetika Dasar</i>. Bandung: ITB Press.</p>
+    <p>Wong, W. (2016). <i>Principles of Form and Design</i> (2nd ed.). New York: Wiley.</p>
+    <p>Wibowo, A. P. (2020). <i>Kerajinan Tangan dan Kewirausahaan</i>. Bandung: Yrama Widya.</p>
+  </div>
+
+  <!-- ===== KESIMPULAN ===== -->
+  <h2>Kesimpulan</h2>
+  <p>Pertemuan keenam ini mengajarkan siswa bahwa sebelum tangan bekerja, <b>otak dan mata harus bekerja lebih dulu</b>. Merancang produk makrame melibatkan tahapan sistematis: dari ideasi, sketsa visual, pembuatan blueprint dengan simbol simpul, hingga perhitungan bahan yang teliti (Bill of Materials).</p>
+  <p>Penguasaan terhadap 4 simpul dasar (Lark's Head, Square Knot, Half Knot, Gathering Knot) adalah fondasi teknis, sementara pemahaman prinsip estetika (balance, proportion, rhythm) adalah fondasi artistik. Dengan kombinasi keduanya, siswa dapat merancang produk yang tidak hanya kuat secara struktur, tetapi juga indah secara visual.</p>
+  <p>Perencanaan yang matang di tahap ini akan membuat tahap produksi (Pertemuan 7) berjalan lancar, efisien, dan minim kesalahan. Ingat: <b>15 menit merancang bisa menghemat 2 jam kerja sia-sia</b>.</p>
+
+  <!-- ===== DAFTAR PUSTAKA ===== -->
+  <h2>📚 Daftar Pustaka</h2>
+  <ol>
+    <li>Lawson, B. (2005). <i>How Designers Think: The Design Process Demystified</i> (4th ed.). Oxford: Architectural Press.</li>
+    <li>Sumamora, F. (2010). <i>Estetika Dasar</i>. Bandung: ITB Press.</li>
+    <li>Theresia, S. (2018). <i>Teknik Kerajinan Tekstil</i>. Jakarta: Direktorat Pembinaan SMK.</li>
+    <li>Wibowo, A. P. (2020). <i>Kerajinan Tangan dan Kewirausahaan</i>. Bandung: Yrama Widya.</li>
+    <li>Wong, W. (2016). <i>Principles of Form and Design</i> (2nd ed.). New York: Wiley.</li>
+  </ol>
+
+</div>
+
+<!-- ===== NAV ANTAR PERTEMUAN ===== -->
+<div class="ch-nav">
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="5.html">← Pertemuan 5: Referensi & Pengolahan Bahan</a>
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-gold" href="7.html">Pertemuan 7: Pembuatan Produk Makrame →</a>
+</div>
+
+<!-- ============================================================
+     UJI FORMATIF
+============================================================ -->
+<div class="test-section" id="ujian">
+  <div class="test-inner">
+    <h2>📋 Uji Formatif Pertemuan 6</h2>
+    <p class="test-sub">Membuat Desain Produk dan Kerajinan Pengolahan Bahan – Makrame Tali Katun<br>10 PG (skor 10/soal) + 5 Essay (skor 20/soal) = <b>200 poin</b></p>
+
+    <form id="formUjian" action="https://formsubmit.co/oktavianimelsa26@gmail.com" method="POST">
+      <!-- formSubmit config -->
+      <input type="hidden" name="_subject" value="📩 Hasil Uji Formatif Pertemuan 6 — Prakarya Kelas 9">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" id="nextUrl">
+
+      <!-- DATA SISWA -->
+      <div class="test-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="grid2">
+          <div class="field">
+            <label>Nama Lengkap <span class="req-star">*</span></label>
+            <input type="text" name="Nama" id="nama" required placeholder="Contoh: Ahmad Fauzi">
+          </div>
+          <div class="field">
+            <label>NIS / NISN <span class="req-star">*</span></label>
+            <input type="text" name="NIS" id="nis" required placeholder="Contoh: 2024091234">
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Kelas <span class="req-star">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">— Pilih Kelas —</option>
+              <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+              <option>IX-D</option><option>IX-E</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Semester <span class="req-star">*</span></label>
+            <select name="Semester" required>
+              <option value="">— Pilih Semester —</option>
+              <option>Ganjil</option><option>Genap</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>📅 Tanggal Ujian <span class="req-star">*</span></label>
+            <input type="date" name="Tanggal" required>
+          </div>
+          <div class="field">
+            <label>Institusi</label>
+            <input type="text" name="Institusi" value="SMP IT ABI Center" readonly style="background:#f5f5f5">
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <div class="test-card">
+        <h3>📋 Bagian A – Pilihan Ganda (10 Soal × 10 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Pilih <b>satu</b> jawaban paling tepat untuk setiap soal.</p>
+
+        <div class="q-item"><p><span class="q-num">1.</span> Tahap yang harus dilakukan setelah mendapatkan referensi dan sebelum memotong tali adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg1" value="a" required> a. Langsung menyimpul</label>
+            <label><input type="radio" name="pg1" value="b"> b. Membuat sketsa dan blueprint</label>
+            <label><input type="radio" name="pg1" value="c"> c. Membeli alat baru</label>
+            <label><input type="radio" name="pg1" value="d"> d. Mengecat tali</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">2.</span> Simpul dasar yang digunakan untuk menambatkan tali ke ring kayu atau dowel disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg2" value="a" required> a. Lark's Head Knot</label>
+            <label><input type="radio" name="pg2" value="b"> b. Square Knot</label>
+            <label><input type="radio" name="pg2" value="c"> c. Half Knot</label>
+            <label><input type="radio" name="pg2" value="d"> d. Gathering Knot</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">3.</span> Simpul yang menghasilkan pola spiral jika diulang terus-menerus ke satu arah adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg3" value="a" required> a. Square Knot</label>
+            <label><input type="radio" name="pg3" value="b"> b. Half Knot</label>
+            <label><input type="radio" name="pg3" value="c"> c. Lark's Head Knot</label>
+            <label><input type="radio" name="pg3" value="d"> d. Overhand Knot</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">4.</span> Rumus umum panjang tali awal untuk membuat Square Knot adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg4" value="a" required> a. 1-2 kali panjang akhir</label>
+            <label><input type="radio" name="pg4" value="b"> b. 2-3 kali panjang akhir</label>
+            <label><input type="radio" name="pg4" value="c"> c. 4-6 kali panjang akhir</label>
+            <label><input type="radio" name="pg4" value="d"> d. 10-15 kali panjang akhir</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">5.</span> Gambar teknis bersimbol yang menunjukkan urutan simpul makrame dari atas ke bawah disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg5" value="a" required> a. Sketsa visual</label>
+            <label><input type="radio" name="pg5" value="b"> b. Blueprint / Pattern Diagram</label>
+            <label><input type="radio" name="pg5" value="c"> c. Foto produk</label>
+            <label><input type="radio" name="pg5" value="d"> d. Mind map</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">6.</span> Prinsip estetika yang berkaitan dengan kesamaan berat visual di sisi kiri dan kanan produk disebut...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg6" value="a" required> a. Balance (Keseimbangan)</label>
+            <label><input type="radio" name="pg6" value="b"> b. Contrast (Kontras)</label>
+            <label><input type="radio" name="pg6" value="c"> c. Rhythm (Irama)</label>
+            <label><input type="radio" name="pg6" value="d"> d. Emphasis (Penekanan)</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">7.</span> Alat yang digunakan untuk menancapkan tali ke papan saat merancang atau membuat makrame adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg7" value="a" required> a. Paku biasa</label>
+            <label><input type="radio" name="pg7" value="b"> b. Paku payung / Tusuk konde</label>
+            <label><input type="radio" name="pg7" value="c"> c. Staples</label>
+            <label><input type="radio" name="pg7" value="d"> d. Lem tembak</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">8.</span> Simpul yang digunakan untuk mengikat erat sekumpulan tali di bagian bawah (sebagai pengunci fringe) adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg8" value="a" required> a. Square Knot</label>
+            <label><input type="radio" name="pg8" value="b"> b. Half Knot</label>
+            <label><input type="radio" name="pg8" value="c"> c. Gathering / Wrapping Knot</label>
+            <label><input type="radio" name="pg8" value="d"> d. Lark's Head Knot</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">9.</span> Dalam Bill of Materials (BOM), informasi yang WAJIB dicantumkan adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg9" value="a" required> a. Nama toko tempat membeli</label>
+            <label><input type="radio" name="pg9" value="b"> b. Daftar bahan, ukuran, dan jumlah</label>
+            <label><input type="radio" name="pg9" value="c"> c. Foto pengrajin</label>
+            <label><input type="radio" name="pg9" value="d"> d. Riwayat hidup pengrajin</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">10.</span> Tujuan membuat prototipe skala kecil sebelum membuat produk asli adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg10" value="a" required> a. Menghabiskan waktu</label>
+            <label><input type="radio" name="pg10" value="b"> b. Menguji kekuatan pola dan desain dengan biaya murah</label>
+            <label><input type="radio" name="pg10" value="c"> c. Meniru produk orang lain</label>
+            <label><input type="radio" name="pg10" value="d"> d. Menghindari penggunaan alat</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B: ESSAY -->
+      <div class="test-card">
+        <h3>✍️ Bagian B – Essay (5 Soal × 20 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Jawab dengan lengkap, jelas, dan gunakan bahasa sendiri.</p>
+
+        <div class="q-item">
+          <p><span class="q-num">1.</span> Jelaskan 5 tahapan merancang produk kerajinan makrame dari ideasi hingga prototipe! Mengapa setiap tahap penting?</p>
+          <textarea name="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">2.</span> Bandingkan 4 simpul dasar makrame (Lark's Head, Square Knot, Half Knot, Gathering Knot) dalam hal fungsi dan karakteristik visualnya!</p>
+          <textarea name="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">3.</span> Sebuah gantungan pot makrame memiliki tinggi akhir 40 cm dengan dominasi pola Square Knot. Hitunglah perkiraan panjang tali yang dibutuhkan per helai (asumsikan 8 helai tali)! Jelaskan rumus perhitungannya!</p>
+          <textarea name="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">4.</span> Jelaskan perbedaan antara sketsa visual dan blueprint dalam desain produk kerajinan! Kapan masing-masing digunakan dan siapa target pembacanya?</p>
+          <textarea name="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">5.</span> Terapkan 3 prinsip estetika (Balance, Proportion, Rhythm) dalam rancangan sebuah wall hanging makrame sederhana! Berikan contoh konkret penerapannya!</p>
+          <textarea name="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+      </div>
+
+      <!-- SKOR -->
+      <div class="score-box">
+        <div class="big" id="skorTotal">0</div>
+        <div class="detail" id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100</div>
+        <div class="detail" style="margin-top:.5rem;font-size:.85rem">Skor maksimal: 200 poin</div>
+      </div>
+
+      <div class="form-msg" id="formMsg"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="test-btns">
+        <button type="submit" class="btn btn-gold" id="btnKirim">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+        <button type="button" class="btn btn-blue" onclick="hitungSkor()">📊 Hitung Skor PG</button>
+        <button type="button" class="btn btn-green" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+        <button type="button" class="btn btn-amber" onclick="unduhSkor()">📄 Unduh Skor Saja</button>
+        <button type="button" class="btn btn-red" onclick="resetForm()">🔄 Mulai Ulang</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:var(--navy);color:#b9c6d6;text-align:center;padding:2rem 1.2rem;font-size:.9rem">
+  © 2026 Melsa Oktaviani, S.Pd., Gr. — SMP IT ABI Center<br>
+  📧 <a href="mailto:oktavianimelsa26@gmail.com" style="color:var(--gold)">oktavianimelsa26@gmail.com</a> |
+  <a href="index.html" style="color:var(--gold)">Beranda</a> |
+  <a href="respon-pembaca.html" target="_blank" style="color:var(--gold)">Respon Pembaca</a>
+  <p style="font-style:italic;margin-top:.8rem;color:#8fa3b8">"Rancang dengan akal, buat dengan hati, simpul dengan sabar."</p>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT: SKORING, PDF, FORM
+============================================================ -->
+<script>
+// Kunci jawaban PG
+const kunci = {pg1:'b',pg2:'a',pg3:'b',pg4:'c',pg5:'b',pg6:'a',pg7:'b',pg8:'c',pg9:'b',pg10:'b'};
+
+function hitungSkor(){
+  let skorA = 0;
+  for(let i=1;i<=10;i++){
+    const sel = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(sel && sel.value === kunci['pg'+i]) skorA += 10;
+  }
+  let skorB = 0;
+  const total = skorA + skorB;
+  document.getElementById('skorTotal').textContent = total;
+  document.getElementById('skorDetail').textContent =
+    `Bagian A (PG): ${skorA}/100 | Bagian B (Essay): ${skorB}/100 (dinilai guru)`;
+  return total;
+}
+
+function resetForm(){
+  if(!confirm('Yakin ingin mengosongkan semua jawaban?')) return;
+  document.getElementById('formUjian').reset();
+  document.getElementById('skorTotal').textContent = '0';
+  document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): 0/100';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  const total = hitungSkor();
+  const nama = document.getElementById('nama').value || '(Belum diisi)';
+  const nis  = document.getElementById('nis').value  || '(Belum diisi)';
+  const kelas= document.getElementById('kelas').value|| '(Belum diisi)';
+  const blob = new Blob([
+    `HASIL UJI FORMATIF — PERTEMUAN 6\n` +
+    `Prakarya Kelas 9: Membuat Desain Produk Makrame Tali Katun\n` +
+    `============================================\n` +
+    `Nama    : ${nama}\n` +
+    `NIS     : ${nis}\n` +
+    `Kelas   : ${kelas}\n` +
+    `Tanggal : ${new Date().toLocaleDateString('id-ID')}\n` +
+    `--------------------------------------------\n` +
+    `Skor PG (Bagian A)    : ${total}/100\n` +
+    `Skor Essay (Bagian B) : Dinilai guru\n` +
+    `Total                 : ${total} + essay\n` +
+    `============================================\n` +
+    `Catatan: Skor essay akan dinilai oleh Ibu Melsa Oktaviani, S.Pd., Gr.\n`
+  ], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `Skor_Uji_Formatif_Pertemuan6_${nama.replace(/\s+/g,'_')}.txt`;
+  a.click();
+}
+
+document.getElementById('formUjian').addEventListener('submit', function(e){
+  document.getElementById('nextUrl').value = location.href;
+
+  let pgLengkap = true;
+  for(let i=1;i<=10;i++){
+    if(!document.querySelector(`input[name="pg${i}"]:checked`)){pgLengkap=false;break;}
+  }
+  if(!pgLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 10 soal pilihan ganda terlebih dahulu!');
+    return;
+  }
+  let essayLengkap = true;
+  for(let i=1;i<=5;i++){
+    const ta = document.querySelector(`textarea[name="essay${i}"]`);
+    if(!ta || ta.value.trim().length < 10){essayLengkap=false;break;}
+  }
+  if(!essayLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon isi semua 5 soal essay dengan jawaban yang memadai (min. 10 karakter)!');
+    return;
+  }
+  hitungSkor();
+  const skorInput = document.createElement('input');
+  skorInput.type = 'hidden';
+  skorInput.name = 'Skor_PG_Otomatis';
+  skorInput.value = document.getElementById('skorTotal').textContent + ' / 100 (PG)';
+  this.appendChild(skorInput);
+});
+</script>
+
+</body>
+</html>

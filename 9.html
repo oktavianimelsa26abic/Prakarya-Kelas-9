@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 9 — Pembuatan Produk Makrame Tali Katun (Lanjutan) | Prakarya Kelas 9</title>
+<meta name="description" content="Materi Pertemuan 9: Pembuatan Produk Makrame Tali Katun Lanjutan — Prakarya Kelas 9, Melsa Oktaviani, S.Pd., Gr.">
+<style>
+  :root{--navy:#12263f;--navy2:#1d3557;--gold:#e8a33d;--terra:#c96f4a;--cream:#faf6ef;--ink:#2b2b2b;--line:#e3ddd2;--green:#2e7d32;--blue:#1565c0;--red:#b71c1c;--amber:#f9a825}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+  a{color:var(--navy2)}
+  header{position:sticky;top:0;z-index:100;background:var(--navy);box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.2rem;flex-wrap:wrap;gap:.5rem}
+  nav .brand{color:#fff;font-weight:700}
+  nav .brand span{color:var(--gold)}
+  nav ul{display:flex;list-style:none;gap:1rem;flex-wrap:wrap}
+  nav ul a{color:#dfe7f0;text-decoration:none;font-size:.9rem}
+  nav ul a:hover{color:var(--gold)}
+  .ch-hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 55%,#2a4a6b);color:#fff;padding:3.5rem 1.2rem 2.5rem;text-align:center}
+  .ch-hero .badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:.3rem 1rem;border-radius:20px;font-size:.85rem;margin-bottom:1rem}
+  .ch-hero h1{font-size:2rem;line-height:1.3;max-width:800px;margin:0 auto .8rem}
+  .ch-hero p{max-width:700px;margin:0 auto 1.5rem;color:#cfd9e6;font-size:1rem}
+  .ch-hero .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#f0b858}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-amber{background:var(--amber);color:#333}
+  .content{max-width:900px;margin:auto;padding:2.5rem 1.2rem}
+  .content h2{color:var(--navy);font-size:1.5rem;margin:2.2rem 0 1rem;padding-bottom:.4rem;border-bottom:3px solid var(--gold)}
+  .content h3{color:var(--navy2);font-size:1.15rem;margin:1.6rem 0 .7rem}
+  .content h4{color:var(--terra);margin:1.2rem 0 .5rem}
+  .content p{margin-bottom:1rem;text-align:justify}
+  .content ul,.content ol{margin:0 0 1rem 1.6rem}
+  .content li{margin-bottom:.4rem}
+  .box{border-radius:10px;padding:1.2rem 1.4rem;margin:1.4rem 0;border-left:5px solid}
+  .box-key{background:#e3f2fd;border-color:var(--blue)}
+  .box-case{background:#fff3e0;border-color:var(--terra)}
+  .box-tip{background:#e8f5e9;border-color:var(--green)}
+  .box-warn{background:#fce4ec;border-color:var(--red)}
+  .box-ref{background:#f3e5f5;border-color:#7b1fa2}
+  .box h4{margin-top:0}
+  .box-title{font-weight:700;display:flex;align-items:center;gap:.4rem;margin-bottom:.5rem}
+  table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.92rem;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.07);border-radius:8px;overflow:hidden}
+  thead{background:var(--navy2);color:#fff}
+  th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+  tbody tr:hover{background:#f9f4eb}
+  td:first-child{font-weight:600;color:var(--navy)}
+  .video-wrap{margin:1.5rem 0;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+  .video-wrap iframe{width:100%;aspect-ratio:16/9;border:none;display:block}
+  .video-note{font-size:.82rem;color:#777;padding:.5rem .8rem;background:#f5f5f5}
+  .ch-nav{max-width:900px;margin:auto;padding:2rem 1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-top:2px solid var(--line)}
+  .test-section{background:var(--navy);color:#fff;padding:3rem 1.2rem;margin-top:2rem}
+  .test-inner{max-width:900px;margin:auto}
+  .test-inner h2{color:var(--gold);font-size:1.6rem;text-align:center;margin-bottom:.4rem}
+  .test-inner .test-sub{text-align:center;color:#b9c6d6;margin-bottom:2rem;font-size:.95rem}
+  .test-card{background:#fff;color:var(--ink);border-radius:12px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+  .test-card h3{color:var(--navy);margin-bottom:1rem;font-size:1.1rem}
+  .field{margin-bottom:1rem}
+  .field label{display:block;font-weight:600;margin-bottom:.3rem;font-size:.9rem}
+  .field input,.field select,.field textarea{width:100%;padding:.6rem .8rem;border:2px solid var(--line);border-radius:6px;font-size:.95rem;font-family:inherit;transition:.2s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);outline:none}
+  .field textarea{min-height:100px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .q-item{padding:1rem;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem;background:#fafafa}
+  .q-item .q-num{font-weight:700;color:var(--navy2)}
+  .q-item .opts{margin-top:.6rem}
+  .q-item .opts label{display:block;padding:.35rem .6rem;border-radius:5px;cursor:pointer;font-size:.92rem;transition:.15s}
+  .q-item .opts label:hover{background:#f0e6d6}
+  .q-item .opts input{margin-right:.5rem}
+  .score-box{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;border-radius:12px;padding:1.5rem;text-align:center;margin:1.5rem 0}
+  .score-box .big{font-size:3rem;font-weight:800;color:var(--gold)}
+  .score-box .detail{font-size:.9rem;color:#b9c6d6;margin-top:.4rem}
+  .test-btns{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}
+  .test-btns .btn{font-size:.88rem;padding:.6rem 1.2rem}
+  .req-star{color:var(--red)}
+  .form-msg{padding:1rem;border-radius:8px;margin:1rem 0;font-weight:600;display:none}
+  .form-msg.ok{background:#e8f5e9;color:var(--green);border:1px solid var(--green)}
+  .form-msg.err{background:#fce4ec;color:var(--red);border:1px solid var(--red)}
+  @media(max-width:700px){
+    .grid2{grid-template-columns:1fr}
+    .ch-hero h1{font-size:1.5rem}
+    .test-btns{flex-direction:column;align-items:center}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav>
+    <div class="brand">🧵 Prakarya <span>Kelas 9</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="ch-hero">
+  <span class="badge">Pertemuan 9 — Bab 2</span>
+  <h1>Pembuatan Produk Makrame Tali Katun (Lanjutan)</h1>
+  <p>Menyempurnakan karya: menguasai teknik lanjutan, troubleshooting masalah umum, menambahkan aksen dekoratif, dan menyelesaikan produk makrame yang siap dipresentasikan.</p>
+  <div class="btns">
+    <a class="btn btn-outline" href="8.html">← UTS (Pertemuan 8)</a>
+    <a class="btn btn-gold" href="#sub1">Mulai Membaca</a>
+    <a class="btn btn-outline" href="10.html">Pertemuan Berikutnya →</a>
+  </div>
+</div>
+
+<!-- ===== MATERI ===== -->
+<div class="content">
+
+  <h2>Pendahuluan</h2>
+  <p>Pertemuan 9 adalah kelanjutan dari tahap produksi yang dimulai di Pertemuan 7. Setelah siswa memahami dasar-dasar menyimpul dan membuat produk sederhana, kini saatnya mereka <b>menyempurnakan keterampilan</b> dan <b>menyelesaikan produk yang lebih kompleks</b>. Pertemuan ini berfokus pada teknik lanjutan, pemecahan masalah (troubleshooting), dan penambahan elemen dekoratif yang membuat produk makrame terlihat profesional.</p>
+  <p>Dalam dunia kerajinan, perbedaan antara produk "biasa" dan "luar biasa" sering terletak pada <b>detail</b>: kerapian simpul, konsistensi pola, dan sentuhan finishing yang matang. Pertemuan 9 mengajarkan siswa untuk tidak hanya menyelesaikan produk, tetapi juga <b>mengkritisi dan meningkatkan kualitas</b> karya mereka sendiri.</p>
+  <p>Menurut <b>Ericsson (2006)</b> dalam teori <i>Deliberate Practice</i>, keahlian tidak datang dari sekadar mengulang aktivitas, tetapi dari praktik yang disengaja dengan fokus pada peningkatan spesifik. Dalam konteks makrame, ini berarti siswa harus secara aktif mengidentifikasi kelemahan (misalnya: simpul tidak rata) dan berlatih memperbaikinya.</p>
+
+  <!-- VIDEO -->
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID_9" title="Teknik Lanjutan Makrame dan Troubleshooting" allowfullscreen loading="lazy"></iframe>
+    <div class="video-note">🎬 Video Tutorial: Teknik Lanjutan Makrame, Troubleshooting, dan Finishing Profesional — Sumber: YouTube / Kanal Pendidikan</div>
+  </div>
+
+  <!-- KEY CONCEPTS -->
+  <div class="box box-key">
+    <div class="box-title">🔑 Konsep Kunci</div>
+    <p><b>Teknik Lanjutan (Advanced Techniques):</b> Kombinasi dan modifikasi simpul dasar untuk menciptakan pola yang lebih kompleks dan estetis.</p>
+    <p><b>Troubleshooting:</b> Proses mengidentifikasi dan memperbaiki masalah yang muncul selama produksi (simpul longgar, pola miring, tali terbelit).</p>
+    <p><b>Dekorasi &amp; Aksen:</b> Penambahan elemen non-struktural (manik, tassel, fringe) untuk meningkatkan nilai estetika produk.</p>
+    <p><b>Deliberate Practice:</b> Praktik yang disengaja dengan fokus pada peningkatan spesifik, bukan sekadar pengulangan.</p>
+  </div>
+
+  <!-- ===== 9.1 ===== -->
+  <h2 id="sub1">9.1 Teknik Lanjutan dalam Makrame</h2>
+  <p>Setelah menguasai 4 simpul dasar, siswa dapat mulai mengeksplorasi teknik lanjutan yang menggabungkan simpul-simpul tersebut menjadi pola yang lebih kompleks.</p>
+
+  <h3>9.1.1 Pola Diamond (Belah Ketupat)</h3>
+  <p>Pola diamond adalah salah satu pola paling populer dalam makrame. Pola ini dibuat dengan menggabungkan Square Knot yang disusun secara diagonal.</p>
+  <ol>
+    <li>Mulai dengan 8 helai tali (dilipat 2, total 16 ujung).</li>
+    <li>Buat Square Knot di 4 tali paling kiri.</li>
+    <li>Lewati 2 tali tengah, buat Square Knot di 4 tali berikutnya.</li>
+    <li>Ulangi hingga baris pertama selesai.</li>
+    <li>Untuk baris kedua, geser posisi Square Knot ke kanan 2 tali.</li>
+    <li>Lanjutkan hingga membentuk pola belah ketupat.</li>
+  </ol>
+
+  <h3>9.1.2 Pola Chevron (Huruf V)</h3>
+  <p>Pola chevron menciptakan efek visual seperti huruf V terbalik yang sangat menarik untuk wall hanging.</p>
+  <ol>
+    <li>Gunakan 12 helai tali (dilipat 2, total 24 ujung).</li>
+    <li>Buat Half Knot dari kiri ke tengah (6 tali).</li>
+    <li>Buat Half Knot dari kanan ke tengah (6 tali).</li>
+    <li>Kedua sisi bertemu di tengah membentuk V.</li>
+    <li>Ulangi pola ini dengan jarak 3-4 cm.</li>
+  </ol>
+
+  <h3>9.1.3 Spiral Tube (Tabung Spiral)</h3>
+  <p>Teknik ini menghasilkan tabung tiga dimensi yang cocok untuk gantungan pot atau hiasan gantung.</p>
+  <ol>
+    <li>Gunakan 4 helai tali (dilipat 2, total 8 ujung).</li>
+    <li>Buat Half Knot berulang-ulang ke satu arah.</li>
+    <li>Setelah 10-15 simpul, pola akan mulai melingkar membentuk tabung.</li>
+    <li>Lanjutkan hingga mencapai panjang yang diinginkan.</li>
+  </ol>
+
+  <h3>9.1.4 Perbandingan Teknik Lanjutan</h3>
+  <table>
+    <thead><tr><th>Teknik</th><th>Tingkat Kesulitan</th><th>Waktu Pengerjaan</th><th>Cocok untuk</th></tr></thead>
+    <tbody>
+      <tr><td>Diamond Pattern</td><td>⭐⭐⭐ Sedang</td><td>3-4 jam</td><td>Wall hanging, tas makrame</td></tr>
+      <tr><td>Chevron Pattern</td><td>⭐⭐ Sedang</td><td>2-3 jam</td><td>Wall hanging, hiasan dinding</td></tr>
+      <tr><td>Spiral Tube</td><td>⭐⭐ Mudah</td><td>1-2 jam</td><td>Gantungan pot, tali gantung</td></tr>
+      <tr><td>Alternating Square Knot</td><td>⭐⭐⭐ Sedang</td><td>3-4 jam</td><td>Tas, hiasan dinding besar</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Menguasai Teknik Lanjutan</div>
+    <p>• <b>Kuasai dasar dulu:</b> Jangan loncat ke teknik lanjutan sebelum Square Knot dan Half Knot benar-benar rapi.</p>
+    <p>• <b>Latihan di kertas:</b> Gambar pola di kertas kotak-kotak sebelum mulai menyimpul.</p>
+    <p>• <b>Gunakan tali berbeda warna:</b> Untuk latihan, gunakan 2 warna tali agar mudah membedakan tali kiri dan kanan.</p>
+    <p>• <b>Foto progres:</b> Ambil foto setiap 30 menit untuk memantau perkembangan dan mengidentifikasi kesalahan dini.</p>
+  </div>
+
+  <!-- ===== 9.2 ===== -->
+  <h2>9.2 Troubleshooting: Mengatasi Masalah Umum</h2>
+  <p>Dalam produksi makrame, berbagai masalah dapat muncul. Siswa perlu belajar mengidentifikasi dan memperbaiki masalah ini secara mandiri.</p>
+
+  <h3>9.2.1 Tabel Troubleshooting</h3>
+  <table>
+    <thead><tr><th>Masalah</th><th>Penyebab</th><th>Solusi</th><th>Pencegahan</th></tr></thead>
+    <tbody>
+      <tr><td>Simpul longgar</td><td>Tarikan tidak konsisten</td><td>Bongkar dan ulang dengan tarikan lebih kencang</td><td>Latihan tarikan konsisten di tali bekas</td></tr>
+      <tr><td>Pola miring</td><td>Jumlah tali kiri-kanan tidak seimbang</td><td>Hitung ulang tali, bongkar bagian yang miring</td><td>Gunakan paku payung untuk menancapkan tali inti</td></tr>
+      <tr><td>Tali terbelit</td><td>Tali terlalu panjang, tidak diikat saat bekerja</td><td>Urai pelan-pelan, gunakan jarum pentul untuk memisahkan</td><td>Ikat ujung tali dengan karet gelang saat bekerja</td></tr>
+      <tr><td>Fringe tidak rata</td><td>Pemotongan tidak menggunakan panduan</td><td>Potong ulang dengan alas karton sebagai panduan</td><td>Gunakan penggaris dan gunting tajam</td></tr>
+      <tr><td>Produk terlalu kaku</td><td>Tarikan simpul terlalu kencang</td><td>Rendam dalam air hangat, pijat perlahan</td><td>Latihan tarikan sedang (tidak terlalu kencang/longgar)</td></tr>
+      <tr><td>Warna tali luntur</td><td>Tali berkualitas rendah</td><td>Cuci dengan air dingin, jemur di tempat teduh</td><td>Beli tali dari supplier terpercaya</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-case">
+    <div class="box-title">📖 Studi Kasus 1: Mengatasi Pola Miring</div>
+    <p>Siswa bernama Andi membuat wall hanging dengan pola Diamond. Setelah 2 jam bekerja, ia menyadari polanya miring ke kiri. Ia panik dan ingin membuang karyanya. Namun, setelah berkonsultasi dengan guru, ia belajar bahwa:</p>
+    <ol>
+      <li>Ia lupa menancapkan tali inti ke papan, sehingga tali bergeser saat ditarik.</li>
+      <li>Ia dapat memperbaiki dengan membongkar 10 cm terakhir dan mulai lagi dengan tali yang ditancapkan.</li>
+    </ol>
+    <p><b>Pembelajaran:</b> Masalah dalam makrame hampir selalu bisa diperbaiki. Kuncinya adalah <b>kesabaran</b> dan <b>metode yang sistematis</b>.</p>
+  </div>
+
+  <!-- ===== 9.3 ===== -->
+  <h2>9.3 Menambahkan Aksen Dekoratif</h2>
+  <p>Setelah struktur utama produk selesai, siswa dapat menambahkan elemen dekoratif untuk meningkatkan nilai estetika dan personalisasi.</p>
+
+  <h3>9.3.1 Jenis Aksen Dekoratif</h3>
+  <table>
+    <thead><tr><th>Jenis Aksen</th><th>Deskripsi</th><th>Cara Pemasangan</th><th>Efek Visual</th></tr></thead>
+    <tbody>
+      <tr><td>Manik Kayu</td><td>Manik bulat dari kayu alami</td><td>Masukkan ke ujung tali sebelum membuat Gathering Knot</td><td>Bohemian, natural, rustic</td></tr>
+      <tr><td>Manik Keramik</td><td>Manik buatan tangan dari tanah liat</td><td>Masukkan ke tali, ikat dengan simpul kecil di atas dan bawah</td><td>Artisan, etnik, unik</td></tr>
+      <tr><td>Tassel (Rumbai)</td><td>Untaian tali pendek di bagian bawah</td><td>Potong tali dengan panjang seragam, sisir hingga berumbai</td><td>Elegan, klasik, dinamis</td></tr>
+      <tr><td>Fringe Panjang</td><td>Ujung tali yang diurai hingga menjadi serat</td><td>Sisir ujung tali dengan sisir logam, potong rata</td><td>Modern, minimalis, tekstural</td></tr>
+      <tr><td>Bulu/Bulu Buatan</td><td>Elemen dekoratif dari bulu</td><td>Ikatkan ke tali dengan lem tekstil atau simpul</td><td>Bohemian, playful, unik</td></tr>
+      <tr><td>Cat/Acrylic</td><td>Pewarnaan sebagian produk</td><td>Celup ujung tali atau kuas cat akrilik ke simpul tertentu</td><td>Colorful, modern, custom</td></tr>
+    </tbody>
+  </table>
+
+  <h3>9.3.2 Tips Menambahkan Aksen</h3>
+  <ul>
+    <li><b>Keseimbangan:</b> Jangan terlalu banyak aksen. Pilih 1-2 jenis aksen utama agar produk tidak terlihat ramai.</li>
+    <li><b>Konsistensi warna:</b> Sesuaikan warna aksen dengan warna tali. Manik kayu natural cocok dengan tali natural.</li>
+    <li><b>Fungsionalitas:</b> Pastikan aksen tidak mengganggu fungsi produk. Misalnya, manik tidak boleh terlalu besar hingga membuat gantungan pot tidak stabil.</li>
+    <li><b>Keamanan:</b> Gunakan lem yang aman dan pastikan manik terikat kuat agar tidak lepas (terutama untuk produk yang akan digunakan anak-anak).</li>
+  </ul>
+
+  <!-- ===== 9.4 ===== -->
+  <h2>9.4 Finishing Profesional</h2>
+  <p>Finishing adalah tahap yang membedakan produk amatir dan profesional. Berikut adalah checklist finishing yang harus dilakukan siswa:</p>
+
+  <h3>9.4.1 Checklist Finishing Profesional</h3>
+  <table>
+    <thead><tr><th>Tahap</th><th>Aktivitas</th><th>Alat yang Dibutuhkan</th><th>Indikator Keberhasilan</th></tr></thead>
+    <tbody>
+      <tr><td>1. Pemeriksaan Simpul</td><td>Cek setiap simpul, kencangkan yang longgar</td><td>Tangan, mata teliti</td><td>Tidak ada simpul yang longgar atau bergeser</td></tr>
+      <tr><td>2. Pemotongan Ujung</td><td>Potong ujung tali dengan panjang seragam</td><td>Gunting tajam, penggaris, karton</td><td>Semua ujung tali rata, perbedaan maksimal 0.5 cm</td></tr>
+      <tr><td>3. Penyisiran Fringe</td><td>Sisir ujung tali hingga berumbai rapi</td><td>Sisir logam bergigi rapat</td><td>Fringe lurus, tidak ada yang kusut</td></tr>
+      <tr><td>4. Pemasangan Aksen</td><td>Tambahkan manik, tassel, atau elemen lain</td><td>Manik, lem tekstil, jarum</td><td>Aksen terpasang kuat, posisi simetris</td></tr>
+      <tr><td>5. Pembersihan</td><td>Hilangkan serabut tali, debu, atau noda</td><td>Roller pakaian, kain lembap</td><td>Produk bersih, tidak ada serabut liar</td></tr>
+      <tr><td>6. Penguncian Akhir</td><td>Oleskan lem di Gathering Knot</td><td>Lem tekstil, kuas kecil</td><td>Simpul akhir tidak terurai saat ditarik</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box box-tip">
+    <div class="box-title">💡 Tips Finishing Sempurna</div>
+    <p>• <b>Gunakan alas karton:</b> Letakkan produk di atas karton, gambar garis panduan, lalu potong ujung tali mengikuti garis.</p>
+    <p>• <b>Sisir dari bawah ke atas:</b> Untuk mengurai fringe, sisir dari ujung ke atas agar tidak merusak simpul.</p>
+    <p>• <b>Lem secukupnya:</b> Oleskan lem tipis-tipis. Lem berlebihan akan mengeras dan terlihat tidak natural.</p>
+    <p>• <b>Foto sebelum &amp; sesudah:</b> Dokumentasikan progres finishing untuk portofolio dan jurnal visual.</p>
+  </div>
+
+  <!-- ===== 9.5 ===== -->
+  <h2>9.5 Evaluasi Diri dan Perbaikan Kualitas</h2>
+  <p>Sebelum produk dinyatakan selesai, siswa harus melakukan evaluasi diri menggunakan rubrik kualitas berikut:</p>
+
+  <h3>9.5.1 Rubrik Evaluasi Diri</h3>
+  <table>
+    <thead><tr><th>Aspek</th><th>Kriteria Baik (80-100)</th><th>Kriteria Cukup (60-79)</th><th>Kriteria Kurang (&lt;60)</th></tr></thead>
+    <tbody>
+      <tr><td>Kerapian Simpul</td><td>Semua simpul rata, kencang, dan konsisten</td><td>Sebagian besar simpul rapi, ada 1-2 yang longgar</td><td>Banyak simpul longgar atau tidak konsisten</td></tr>
+      <tr><td>Kesimetrisan Pola</td><td>Pola simetris sempurna, tidak miring</td><td>Pola cukup simetris, ada sedikit kemiringan</td><td>Pola jelas miring atau tidak simetris</td></tr>
+      <tr><td>Finishing</td><td>Fringe rapi, panjang seragam, tidak ada serabut liar</td><td>Fringe cukup rapi, ada sedikit ketidakseragaman</td><td>Fringe tidak rata, banyak serabut liar</td></tr>
+      <tr><td>Kekuatan</td><td>Produk mampu menahan beban 2 kg tanpa masalah</td><td>Produk cukup kuat, ada sedikit simpul yang perlu dikencangkan</td><td>Produk rapuh, simpul mudah lepas</td></tr>
+      <tr><td>Estetika</td><td>Produk menarik, aksen tepat, warna harmonis</td><td>Produk cukup menarik, aksen kurang tepat</td><td>Produk kurang menarik, tidak ada aksen</td></tr>
+    </tbody>
+  </table>
+
+  <h3>9.5.2 Langkah Perbaikan</h3>
+  <p>Jika evaluasi diri menunjukkan aspek yang perlu diperbaiki, siswa dapat mengikuti langkah berikut:</p>
+  <ol>
+    <li><b>Identifikasi masalah spesifik:</b> Misalnya, "Square Knot di baris ke-3 longgar."</li>
+    <li><b>Bongkar bagian yang bermasalah:</b> Gunakan jarum pentul untuk mengurai simpul dengan hati-hati.</li>
+    <li><b>Latihan di tali bekas:</b> Sebelum memperbaiki produk asli, latihan teknik yang bermasalah di tali bekas.</li>
+    <li><b>Perbaiki dengan fokus:</b> Kerjakan perbaikan dengan konsentrasi penuh, jangan terburu-buru.</li>
+    <li><b>Evaluasi ulang:</b> Setelah perbaikan, cek kembali menggunakan rubrik.</li>
+  </ol>
+
+  <!-- ===== 9.6 ===== -->
+  <h2>9.6 Landasan Teori</h2>
+
+  <h3>9.6.1 Teori Deliberate Practice (Ericsson, 2006)</h3>
+  <p>K. Anders Ericsson menyatakan bahwa keahlian tidak datang dari sekadar "10.000 jam latihan", tetapi dari <b>deliberate practice</b> — latihan yang disengaja dengan karakteristik:</p>
+  <ul>
+    <li><b>Fokus pada peningkatan spesifik:</b> Bukan mengulang apa yang sudah bisa, tetapi menargetkan kelemahan.</li>
+    <li><b>Umpan balik segera:</b> Mendapat feedback dari guru, teman, atau self-assessment.</li>
+    <li><b>Keluar dari zona nyaman:</b> Mengerjakan tugas yang sedikit di atas kemampuan saat ini.</li>
+  </ul>
+  <p>Dalam makrame, deliberate practice berarti siswa secara aktif mengidentifikasi simpul yang belum rapi dan berlatih memperbaikinya, bukan hanya membuat produk baru.</p>
+
+  <h3>9.6.2 Teori Flow (Csikszentmihalyi, 1990)</h3>
+  <p>Mihaly Csikszentmihalyi memperkenalkan konsep <b>flow</b> — keadaan di mana seseorang sepenuhnya terlibat dalam aktivitas dengan fokus dan kenikmatan tinggi. Dalam kerajinan, flow dapat tercapai ketika:</p>
+  <ul>
+    <li>Tantangan seimbang dengan keterampilan (tidak terlalu mudah, tidak terlalu sulit).</li>
+    <li>Ada tujuan yang jelas (misalnya: menyelesaikan 10 baris Square Knot).</li>
+    <li>Ada umpan balik segera (melihat progres simpul secara real-time).</li>
+  </ul>
+  <p>Pertemuan 9 ini dirancang untuk membantu siswa mencapai keadaan flow melalui tugas yang menantang namun achievable.</p>
+
+  <h3>9.6.3 Filosofi Wabi-Sabi (Estetika Jepang)</h3>
+  <p>Wabi-sabi adalah filosofi Jepang yang menerima ketidaksempurnaan sebagai bagian dari keindahan. Dalam konteks makrame:</p>
+  <ul>
+    <li>Tidak perlu sempurna 100% — sedikit ketidakrataan bisa menjadi karakter produk handmade.</li>
+    <li>Fokus pada proses, bukan hanya hasil akhir.</li>
+    <li>Hargai keunikan setiap karya — tidak ada dua produk makrame yang benar-benar identik.</li>
+  </ul>
+
+  <div class="box box-ref">
+    <div class="box-title">📚 Referensi Teoretis</div>
+    <p>Csikszentmihalyi, M. (1990). <i>Flow: The Psychology of Optimal Experience</i>. New York: Harper & Row.</p>
+    <p>Ericsson, K. A. (2006). The Influence of Experience and Deliberate Practice on the Development of Superior Expert Performance. In K. A. Ericsson et al. (Eds.), <i>The Cambridge Handbook of Expertise and Expert Performance</i>. Cambridge: Cambridge University Press.</p>
+    <p>Koren, L. (1994). <i>Wabi-Sabi for Artists, Designers, Poets & Philosophers</i>. Berkeley: Imperfect Publishing.</p>
+    <p>Wibowo, A. P. (2020). <i>Kerajinan Tangan dan Kewirausahaan</i>. Bandung: Yrama Widya.</p>
+  </div>
+
+  <!-- ===== KESIMPULAN ===== -->
+  <h2>Kesimpulan</h2>
+  <p>Pertemuan 9 ini mengajarkan siswa bahwa <b>keahlian dalam kerajinan tidak datang dari kesempurnaan instan, tetapi dari proses belajar yang disengaja</b>. Melalui penguasaan teknik lanjutan (Diamond, Chevron, Spiral Tube), troubleshooting masalah umum, dan penambahan aksen dekoratif, siswa dapat meningkatkan kualitas produk mereka dari "biasa" menjadi "luar biasa".</p>
+  <p>Finishing profesional dan evaluasi diri menggunakan rubrik kualitas adalah kunci untuk menghasilkan produk yang layak jual atau dipresentasikan. Siswa juga belajar bahwa <b>ketidaksempurnaan adalah bagian dari keindahan handmade</b> — selama proses pembelajarannya bermakna dan keterampilan terus berkembang.</p>
+  <p>Dengan selesainya tahap produksi lanjutan ini, siswa siap memasuki Pertemuan 10: penyusunan laporan pembuatan produk, yang akan mendokumentasikan seluruh proses dari awal hingga akhir.</p>
+
+  <!-- ===== DAFTAR PUSTAKA ===== -->
+  <h2>📚 Daftar Pustaka</h2>
+  <ol>
+    <li>Csikszentmihalyi, M. (1990). <i>Flow: The Psychology of Optimal Experience</i>. New York: Harper & Row.</li>
+    <li>Ericsson, K. A. (2006). The Influence of Experience and Deliberate Practice on the Development of Superior Expert Performance. In K. A. Ericsson et al. (Eds.), <i>The Cambridge Handbook of Expertise and Expert Performance</i>. Cambridge: Cambridge University Press.</li>
+    <li>Koren, L. (1994). <i>Wabi-Sabi for Artists, Designers, Poets & Philosophers</i>. Berkeley: Imperfect Publishing.</li>
+    <li>Theresia, S. (2018). <i>Teknik Kerajinan Tekstil</i>. Jakarta: Direktorat Pembinaan SMK.</li>
+    <li>Wibowo, A. P. (2020). <i>Kerajinan Tangan dan Kewirausahaan</i>. Bandung: Yrama Widya.</li>
+  </ol>
+
+</div>
+
+<!-- ===== NAV ANTAR PERTEMUAN ===== -->
+<div class="ch-nav">
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="8.html">← UTS (Pertemuan 8)</a>
+  <a class="btn btn-outline" style="border-color:var(--navy);color:var(--navy)" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-gold" href="10.html">Pertemuan 10: Laporan Pembuatan Produk →</a>
+</div>
+
+<!-- ============================================================
+     UJI FORMATIF
+============================================================ -->
+<div class="test-section" id="ujian">
+  <div class="test-inner">
+    <h2>📋 Uji Formatif Pertemuan 9</h2>
+    <p class="test-sub">Pembuatan Produk Makrame Tali Katun (Lanjutan)<br>10 PG (skor 10/soal) + 5 Essay (skor 20/soal) = <b>200 poin</b></p>
+
+    <form id="formUjian" action="https://formsubmit.co/oktavianimelsa26@gmail.com" method="POST">
+      <!-- formSubmit config -->
+      <input type="hidden" name="_subject" value="📩 Hasil Uji Formatif Pertemuan 9 — Prakarya Kelas 9">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" id="nextUrl">
+
+      <!-- DATA SISWA -->
+      <div class="test-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="grid2">
+          <div class="field">
+            <label>Nama Lengkap <span class="req-star">*</span></label>
+            <input type="text" name="Nama" id="nama" required placeholder="Contoh: Ahmad Fauzi">
+          </div>
+          <div class="field">
+            <label>NIS / NISN <span class="req-star">*</span></label>
+            <input type="text" name="NIS" id="nis" required placeholder="Contoh: 2024091234">
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Kelas <span class="req-star">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">— Pilih Kelas —</option>
+              <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+              <option>IX-D</option><option>IX-E</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Semester <span class="req-star">*</span></label>
+            <select name="Semester" required>
+              <option value="">— Pilih Semester —</option>
+              <option>Ganjil</option><option>Genap</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>📅 Tanggal Ujian <span class="req-star">*</span></label>
+            <input type="date" name="Tanggal" required>
+          </div>
+          <div class="field">
+            <label>Institusi</label>
+            <input type="text" name="Institusi" value="SMP IT ABI Center" readonly style="background:#f5f5f5">
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <div class="test-card">
+        <h3>📋 Bagian A – Pilihan Ganda (10 Soal × 10 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Pilih <b>satu</b> jawaban paling tepat untuk setiap soal.</p>
+
+        <div class="q-item"><p><span class="q-num">1.</span> Pola diamond dalam makrame dibuat dengan menggabungkan simpul...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg1" value="a" required> a. Lark's Head</label>
+            <label><input type="radio" name="pg1" value="b"> b. Square Knot</label>
+            <label><input type="radio" name="pg1" value="c"> c. Half Knot</label>
+            <label><input type="radio" name="pg1" value="d"> d. Gathering Knot</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">2.</span> Pola chevron menciptakan efek visual seperti...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg2" value="a" required> a. Lingkaran</label>
+            <label><input type="radio" name="pg2" value="b"> b. Huruf V terbalik</label>
+            <label><input type="radio" name="pg2" value="c"> c. Garis lurus</label>
+            <label><input type="radio" name="pg2" value="d"> d. Kotak</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">3.</span> Spiral tube dalam makrame dihasilkan dari pengulangan...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg3" value="a" required> a. Square Knot</label>
+            <label><input type="radio" name="pg3" value="b"> b. Lark's Head</label>
+            <label><input type="radio" name="pg3" value="c"> c. Half Knot ke satu arah</label>
+            <label><input type="radio" name="pg3" value="d"> d. Gathering Knot</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">4.</span> Jika simpul makrame longgar, solusi yang tepat adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg4" value="a" required> a. Membiarkan saja</label>
+            <label><input type="radio" name="pg4" value="b"> b. Membongkar dan ulang dengan tarikan lebih kencang</label>
+            <label><input type="radio" name="pg4" value="c"> c. Menambah lem berlebihan</label>
+            <label><input type="radio" name="pg4" value="d"> d. Memotong tali</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">5.</span> Penyebab utama pola makrame miring adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg5" value="a" required> a. Tali terlalu pendek</label>
+            <label><input type="radio" name="pg5" value="b"> b. Jumlah tali kiri-kanan tidak seimbang atau tali tidak ditancapkan</label>
+            <label><input type="radio" name="pg5" value="c"> c. Warna tali tidak cocok</label>
+            <label><input type="radio" name="pg5" value="d"> d. Gunting tumpul</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">6.</span> Aksen dekoratif yang cocok untuk gaya bohemian adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg6" value="a" required> a. Manik plastik warna-warni</label>
+            <label><input type="radio" name="pg6" value="b"> b. Manik kayu natural</label>
+            <label><input type="radio" name="pg6" value="c"> c. Logam mengkilap</label>
+            <label><input type="radio" name="pg6" value="d"> d. Kaca kristal</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">7.</span> Dalam finishing profesional, perbedaan panjang ujung tali yang diperbolehkan adalah...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg7" value="a" required> a. 5 cm</label>
+            <label><input type="radio" name="pg7" value="b"> b. 2 cm</label>
+            <label><input type="radio" name="pg7" value="c"> c. 0.5 cm</label>
+            <label><input type="radio" name="pg7" value="d"> d. 10 cm</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">8.</span> Teori Deliberate Practice dikemukakan oleh...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg8" value="a" required> a. Csikszentmihalyi</label>
+            <label><input type="radio" name="pg8" value="b"> b. Ericsson</label>
+            <label><input type="radio" name="pg8" value="c"> c. Piaget</label>
+            <label><input type="radio" name="pg8" value="d"> d. Vygotsky</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">9.</span> Konsep "flow" dalam psikologi merujuk pada...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg9" value="a" required> a. Keadaan bosan saat bekerja</label>
+            <label><input type="radio" name="pg9" value="b"> b. Keadaan terlibat penuh dalam aktivitas dengan fokus dan kenikmatan tinggi</label>
+            <label><input type="radio" name="pg9" value="c"> c. Keadaan stres karena tugas sulit</label>
+            <label><input type="radio" name="pg9" value="d"> d. Keadaan malas bekerja</label>
+          </div>
+        </div>
+
+        <div class="q-item"><p><span class="q-num">10.</span> Filosofi Wabi-Sabi dari Jepang mengajarkan bahwa...</p>
+          <div class="opts">
+            <label><input type="radio" name="pg10" value="a" required> a. Produk harus sempurna 100%</label>
+            <label><input type="radio" name="pg10" value="b"> b. Ketidaksempurnaan adalah bagian dari keindahan handmade</label>
+            <label><input type="radio" name="pg10" value="c"> c. Hanya produk mahal yang bernilai</label>
+            <label><input type="radio" name="pg10" value="d"> d. Kerajinan harus diproduksi massal</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B: ESSAY -->
+      <div class="test-card">
+        <h3>✍️ Bagian B – Essay (5 Soal × 20 poin)</h3>
+        <p style="font-size:.88rem;color:#777;margin-bottom:1rem">⚠️ Jawab dengan lengkap, jelas, dan gunakan bahasa sendiri.</p>
+
+        <div class="q-item">
+          <p><span class="q-num">1.</span> Jelaskan cara membuat pola diamond dan chevron dalam makrame! Apa perbedaan utama antara kedua pola tersebut?</p>
+          <textarea name="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">2.</span> Identifikasi 3 masalah umum dalam pembuatan makrame dan jelaskan solusi serta pencegahannya!</p>
+          <textarea name="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">3.</span> Jelaskan 3 jenis aksen dekoratif yang dapat ditambahkan pada produk makrame dan bagaimana cara pemasangannya!</p>
+          <textarea name="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">4.</span> Apa yang dimaksud dengan Deliberate Practice dan bagaimana penerapannya dalam pembelajaran makrame? Berikan contoh konkret!</p>
+          <textarea name="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="q-item">
+          <p><span class="q-num">5.</span> Jelaskan filosofi Wabi-Sabi dan bagaimana relevansinya dengan kerajinan handmade seperti makrame!</p>
+          <textarea name="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+      </div>
+
+      <!-- SKOR -->
+      <div class="score-box">
+        <div class="big" id="skorTotal">0</div>
+        <div class="detail" id="skorDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100</div>
+        <div class="detail" style="margin-top:.5rem;font-size:.85rem">Skor maksimal: 200 poin</div>
+      </div>
+
+      <div class="form-msg" id="formMsg"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="test-btns">
+        <button type="submit" class="btn btn-gold" id="btnKirim">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+        <button type="button" class="btn btn-blue" onclick="hitungSkor()">📊 Hitung Skor PG</button>
+        <button type="button" class="btn btn-green" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+        <button type="button" class="btn btn-amber" onclick="unduhSkor()">📄 Unduh Skor Saja</button>
+        <button type="button" class="btn btn-red" onclick="resetForm()">🔄 Mulai Ulang</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:var(--navy);color:#b9c6d6;text-align:center;padding:2rem 1.2rem;font-size:.9rem">
+  © 2026 Melsa Oktaviani, S.Pd., Gr. — SMP IT ABI Center<br>
+  📧 <a href="mailto:oktavianimelsa26@gmail.com" style="color:var(--gold)">oktavianimelsa26@gmail.com</a> |
+  <a href="index.html" style="color:var(--gold)">Beranda</a> |
+  <a href="respon-pembaca.html" target="_blank" style="color:var(--gold)">Respon Pembaca</a>
+  <p style="font-style:italic;margin-top:.8rem;color:#8fa3b8">"Kesempurnaan bukan tujuan, tetapi proses belajar yang tak pernah berhenti."</p>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT: SKORING, PDF, FORM
+============================================================ -->
+<script>
+// Kunci jawaban PG
+const kunci = {pg1:'b',pg2:'b',pg3:'c',pg4:'b',pg5:'b',pg6:'b',pg7:'c',pg8:'b',pg9:'b',pg10:'b'};
+
+function hitungSkor(){
+  let skorA = 0;
+  for(let i=1;i<=10;i++){
+    const sel = document.querySelector(`input[name="pg${i}"]:checked`);
+    if(sel && sel.value === kunci['pg'+i]) skorA += 10;
+  }
+  let skorB = 0;
+  const total = skorA + skorB;
+  document.getElementById('skorTotal').textContent = total;
+  document.getElementById('skorDetail').textContent =
+    `Bagian A (PG): ${skorA}/100 | Bagian B (Essay): ${skorB}/100 (dinilai guru)`;
+  return total;
+}
+
+function resetForm(){
+  if(!confirm('Yakin ingin mengosongkan semua jawaban?')) return;
+  document.getElementById('formUjian').reset();
+  document.getElementById('skorTotal').textContent = '0';
+  document.getElementById('skorDetail').textContent = 'Bagian A (PG): 0/100 | Bagian B (Essay): 0/100';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function unduhPDF(){
+  window.print();
+}
+
+function unduhSkor(){
+  const total = hitungSkor();
+  const nama = document.getElementById('nama').value || '(Belum diisi)';
+  const nis  = document.getElementById('nis').value  || '(Belum diisi)';
+  const kelas= document.getElementById('kelas').value|| '(Belum diisi)';
+  const blob = new Blob([
+    `HASIL UJI FORMATIF — PERTEMUAN 9\n` +
+    `Prakarya Kelas 9: Pembuatan Produk Makrame Tali Katun (Lanjutan)\n` +
+    `============================================\n` +
+    `Nama    : ${nama}\n` +
+    `NIS     : ${nis}\n` +
+    `Kelas   : ${kelas}\n` +
+    `Tanggal : ${new Date().toLocaleDateString('id-ID')}\n` +
+    `--------------------------------------------\n` +
+    `Skor PG (Bagian A)    : ${total}/100\n` +
+    `Skor Essay (Bagian B) : Dinilai guru\n` +
+    `Total                 : ${total} + essay\n` +
+    `============================================\n` +
+    `Catatan: Skor essay akan dinilai oleh Ibu Melsa Oktaviani, S.Pd., Gr.\n`
+  ], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `Skor_Uji_Formatif_Pertemuan9_${nama.replace(/\s+/g,'_')}.txt`;
+  a.click();
+}
+
+document.getElementById('formUjian').addEventListener('submit', function(e){
+  document.getElementById('nextUrl').value = location.href;
+
+  let pgLengkap = true;
+  for(let i=1;i<=10;i++){
+    if(!document.querySelector(`input[name="pg${i}"]:checked`)){pgLengkap=false;break;}
+  }
+  if(!pgLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon lengkapi semua 10 soal pilihan ganda terlebih dahulu!');
+    return;
+  }
+  let essayLengkap = true;
+  for(let i=1;i<=5;i++){
+    const ta = document.querySelector(`textarea[name="essay${i}"]`);
+    if(!ta || ta.value.trim().length < 10){essayLengkap=false;break;}
+  }
+  if(!essayLengkap){
+    e.preventDefault();
+    alert('⚠️ Mohon isi semua 5 soal essay dengan jawaban yang memadai (min. 10 karakter)!');
+    return;
+  }
+  hitungSkor();
+  const skorInput = document.createElement('input');
+  skorInput.type = 'hidden';
+  skorInput.name = 'Skor_PG_Otomatis';
+  skorInput.value = document.getElementById('skorTotal').textContent + ' / 100 (PG)';
+  this.appendChild(skorInput);
+});
+</script>
+
+</body>
+</html>
